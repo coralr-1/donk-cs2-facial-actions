@@ -18,3 +18,10 @@
 - In the matched batch, `family` specifies the comparison, `role` is `case`, `matched_control`, or `quiet_control`, and `set_id` identifies the planned comparison set. `late` means round 16 or later. `trailing` means the pre-round score difference is negative.
 - `estimated_vod_s` is the navigation estimate. `aligned_anchor_s` is the reviewed event or quiet-time position for an included window. `anchor_tick` is the original Demo tick. `action_change` is eligible only when `status` is `valid`. The two tracked stills use a consistent camera with recognizable identity and satisfy the timing range in the protocol.
 - `camera_missing` means one or both sampled moments lacked the target camera. `face_unclear` means visible action could not be decided. `event_not_bracketed` means the required event timing was unconfirmed. These statuses have a missing `action_change`. The protocol defines handling of additional review states. Counts per planned window can include overlapping events across comparison families.
+
+
+## Round-end follow-up
+
+- In the follow-up, `deciding_elimination` compares a loss that ends when donk is killed with a win that ends with donk's final kill. `survived_objective` compares wins and losses in which donk remained alive until time expiry, an explosion or a defusal.
+- `terminal_reason` contains the Demo's round-end reason. `retained_alive` describes donk at the end of the round. `same_half_pair` identifies comparisons within the same map half. `same_half_anchor` identifies whether the navigation offset used an anchor from that half.
+- The follow-up's `control_extension` has two pre-existing cases and two new controls, with an explicit `reused_window_id` for each carried-forward case. The extension samples from previously observable cases, so its coverage is reported separately.

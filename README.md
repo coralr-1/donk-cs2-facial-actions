@@ -4,6 +4,10 @@ A single-player observational research dataset covering 100 HLTV series, 246 map
 
 The original collection contains 346 frame observations, 203 frames with visible-action labels and 51 event comparisons. A second batch reviewed 75 mid-to-late-round, trailing, round-loss and engagement windows, including 34 matched event controls and 7 quiet-time controls. Seven windows were eligible for comparing visible actions. One case and its matched control were both eligible. The second batch supports a coverage analysis and a descriptive comparison of that pair.
 
+The round-end follow-up records 28 newly reviewed windows and 12 eligible pre/post observations. Three additional loss–win sets have eligible observations in both windows, including one set with a previously labeled case and a new control. Read the protocol, observed coverage and links in the [follow-up report](experiments/matched_followup_2026-12-08/README.md).
+
+[标注案例 · Annotation examples](examples/annotation_cases.md) shows five cases with timestamps, source data rows and the distinction between observed change, a valid pair with no obvious change, and a missing observation.
+
 ## Data
 
 | File | Unit and use |

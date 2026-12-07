@@ -1,17 +1,17 @@
 {
-  "version": "2026-12-08a",
+  "version": "2026-12-08b",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
       "bytes": 30
     },
     "DATA_DICTIONARY.md": {
-      "sha256": "656067c85a09ffab303d759abdc85f9107d57b95013419acadab2ee2b29a2e2e",
-      "bytes": 3787
+      "sha256": "872d4884e309cd19c3cceb68fb32668e3bd98b91f9464a337bcf8020b54fa752",
+      "bytes": 4590
     },
     "README.md": {
-      "sha256": "835dc6444aca28e9da08d3be89ab80eddba5722830131283e9ee4a939820500a",
-      "bytes": 3787
+      "sha256": "9e535dceb90bf3dea39b371a72aa4fe74519c70f75c34e29e14e016b73226119",
+      "bytes": 4384
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -58,6 +58,10 @@
       "bytes": 8768,
       "rows": 246
     },
+    "examples/annotation_cases.md": {
+      "sha256": "0749f58790e7d1ef58bf614f01f744b518cfa64956105923da1f7eb0d81f4157",
+      "bytes": 4097
+    },
     "experiments/matched_2026-12-08/README.md": {
       "sha256": "6027d05c591bf8791639c358d8da48ad7e992c1c274e4c40a9573f0e81279e46",
       "bytes": 5287
@@ -88,6 +92,64 @@
     "experiments/matched_2026-12-08/schedule_manifest.json": {
       "sha256": "69d6fbd1eed350fee5d6200e625f4d59bcb62cf54495b0fc442bec5b793aba91",
       "bytes": 157
+    },
+    "experiments/matched_followup_2026-12-08/README.md": {
+      "sha256": "2f34f7784544ff63ddc59b6f106d6e1a741d9fb0038636c0aa28391e4b5c1ced",
+      "bytes": 3687
+    },
+    "experiments/matched_followup_2026-12-08/control_extension/protocol.md": {
+      "sha256": "7e5799c5a4e3158ea25d9078499f7ff01bfdc4ccc2b54c21b2b9a720b4ac71af",
+      "bytes": 865
+    },
+    "experiments/matched_followup_2026-12-08/control_extension/results.json": {
+      "sha256": "25b8d00d31255170132c8a9a89d5e0c14723023631c213a8d8e230b91a8c8abf",
+      "bytes": 1443
+    },
+    "experiments/matched_followup_2026-12-08/control_extension/review_schedule.parquet": {
+      "sha256": "8734591eed05b2fcdd8649d13f950ca6d9f87defdce258fbd4e6a3b5fec22edc",
+      "bytes": 19018,
+      "rows": 4
+    },
+    "experiments/matched_followup_2026-12-08/control_extension/reviewed_windows.parquet": {
+      "sha256": "8040584fe463172288fcd84eb35c921bf16c9dbf7efeeb8bc46cbebfb96cdaca",
+      "bytes": 26230,
+      "rows": 4
+    },
+    "experiments/matched_followup_2026-12-08/control_extension/reviews.jsonl": {
+      "sha256": "c29446a33789adb9ffdc8fcd12eed2e9741eb90d710f753581b59568a6dc5716",
+      "bytes": 2128,
+      "rows": 4
+    },
+    "experiments/matched_followup_2026-12-08/control_extension/schedule_manifest.json": {
+      "sha256": "9a95103a92e11769d8f98e2a371fac5672b2c376de250e356282f6a43b99562f",
+      "bytes": 138
+    },
+    "experiments/matched_followup_2026-12-08/protocol.md": {
+      "sha256": "ef9fdf0ba098efb31235feb40b7ed63f5806762937438700118c73008ebd9c20",
+      "bytes": 2068
+    },
+    "experiments/matched_followup_2026-12-08/results.json": {
+      "sha256": "cbc7caef5fac13aa187021296555b37dfa7fab74fb3b0e9c68d88a736f9bca87",
+      "bytes": 3920
+    },
+    "experiments/matched_followup_2026-12-08/review_schedule.parquet": {
+      "sha256": "b720575bb6546ba50ee7cbed68aaa08d1a69f9673e86972d3a24a9fa2d544564",
+      "bytes": 20352,
+      "rows": 26
+    },
+    "experiments/matched_followup_2026-12-08/reviewed_windows.parquet": {
+      "sha256": "293b39208a6004192a1c4dd3ea077be371986e4a4f7dfe9bdd618b802cf1357c",
+      "bytes": 29596,
+      "rows": 26
+    },
+    "experiments/matched_followup_2026-12-08/reviews.jsonl": {
+      "sha256": "73367578abee7ac558dd985dd31933e4cd8ae48ff3f942b2bbbbd6ad497b2467",
+      "bytes": 12129,
+      "rows": 26
+    },
+    "experiments/matched_followup_2026-12-08/schedule_manifest.json": {
+      "sha256": "e7a338647a174b26235c389a5128d85cc934a349f216fc5e1a1f77fc309af918",
+      "bytes": 139
     },
     "experiments/pilot_2026-12-08/results.json": {
       "sha256": "6c973f787a6cc6a41a5f7946888707fc2ba32975155a0e9b2cd1323ac70e356c",

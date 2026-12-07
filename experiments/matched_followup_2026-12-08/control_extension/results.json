@@ -1,0 +1,71 @@
+{
+  "schedule": {
+    "protocol_version": "2026-12-08c",
+    "row_count": 4,
+    "sha256": "8734591eed05b2fcdd8649d13f950ca6d9f87defdce258fbd4e6a3b5fec22edc"
+  },
+  "window_status": {
+    "valid": 3,
+    "camera_missing": 1
+  },
+  "named_pre_frames": 3,
+  "named_post_frames": 3,
+  "visible_changes": 0,
+  "coverage": [
+    {
+      "family": "deciding_elimination",
+      "role": "case",
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "family": "deciding_elimination",
+      "role": "matched_control",
+      "status": "camera_missing",
+      "windows": 1
+    },
+    {
+      "family": "deciding_elimination",
+      "role": "matched_control",
+      "status": "valid",
+      "windows": 1
+    }
+  ],
+  "context_coverage": [
+    {
+      "late": false,
+      "trailing": true,
+      "won": 0,
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 1,
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "late": true,
+      "trailing": true,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 1
+    }
+  ],
+  "contrasts": [
+    {
+      "family": "deciding_elimination",
+      "control": "matched_control",
+      "planned_sets": 2,
+      "complete_sets": 1,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 1,
+      "paired_risk_difference": 0.0,
+      "exact_mcnemar_p": null
+    }
+  ]
+}
