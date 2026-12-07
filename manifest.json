@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08f",
+  "version": "2026-12-08g",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 5355
     },
     "README.md": {
-      "sha256": "1648cd9ae72568a94f7a9f7d3ab6c4d6a5c50960d62d271012db30f10daf017e",
-      "bytes": 4884
+      "sha256": "996791f0d72b77b8518e0f2bfdf090411d997d965e05d11cd22a72ff03cf0cec",
+      "bytes": 4886
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -59,8 +59,8 @@
       "rows": 246
     },
     "examples/annotation_cases.md": {
-      "sha256": "7d8a7dbbdc52ece7f6b508404728e5d47629b53b6d597e5ddd71de9a42939348",
-      "bytes": 11521
+      "sha256": "ccf6f0d35bd1ac41e90e2850a5753823b31c9935358934c41329ccadb4a004c4",
+      "bytes": 14400
     },
     "examples/images/aurora-matched.png": {
       "sha256": "cc292e8eeef7c458ba6a1cc92d748a8388de7f7fbb93c3b0eafdfe33e1af211c",
@@ -129,9 +129,9 @@
       "height": 557
     },
     "examples/in_play_facecam.jsonl": {
-      "sha256": "b0deb3b59a9a76eee53a2ef7316dea94cb2372ec4ee3cbd2f685d5d1a4d4d169",
-      "bytes": 63457,
-      "rows": 58
+      "sha256": "2f5ec711617f0e17055ac19966744889ac9392eb926eefd90c7b1122ecf06c3e",
+      "bytes": 125160,
+      "rows": 115
     },
     "examples/real_still_annotations.json": {
       "sha256": "257fd3900248c98b60a0043d1dbf49cd64722f9934d1a82907faec8a85fb10fd",
