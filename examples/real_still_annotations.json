@@ -1,0 +1,144 @@
+{
+  "subject": "donk",
+  "annotation_method": "manual_visual_single_still",
+  "include_in_round_analysis": false,
+  "coordinate_convention": "bbox_xyxy in source pixels, origin top left, right and bottom exclusive",
+  "figure": {
+    "path": "images/donk-real-still-annotations.png",
+    "license_id": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Display crops and scale; added outlines, reference letters and observation text."
+  },
+  "samples": [
+    {
+      "id": "stills_01_mvp",
+      "caption": "01  赛事领奖",
+      "context": "BetBoom Dacha Dubai 2023 领奖",
+      "image": "images/donk-mvp-source.png",
+      "creator": "Aunkere",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Donk_MVP_BetBoom_Dacha_Dubai_2023_(cropped).png",
+      "original_video": "https://www.youtube.com/watch?v=vLqzWyTVC9s",
+      "license_id": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "crop_xyxy": [
+        146,
+        12,
+        666,
+        648
+      ],
+      "regions": [
+        {
+          "marker": "A",
+          "region": "mouth",
+          "bbox_xyxy": [
+            427,
+            187,
+            506,
+            257
+          ],
+          "labels": {
+            "lip_state": "open",
+            "teeth_visible": true
+          },
+          "observation_zh": "双唇分开，可见牙齿。"
+        }
+      ],
+      "source_size_px": [
+        950,
+        950
+      ],
+      "action_change": null
+    },
+    {
+      "id": "stills_02_dacha",
+      "caption": "02  赛事现场",
+      "context": "BetBoom Dacha Dubai 2023 现场视频",
+      "image": "images/donk-dacha-source.png",
+      "creator": "Aunkere",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Donkdacha.png",
+      "original_video": "https://www.youtube.com/watch?v=vLqzWyTVC9s",
+      "license_id": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "crop_xyxy": [
+        0,
+        0,
+        269,
+        333
+      ],
+      "regions": [
+        {
+          "marker": "A",
+          "region": "mouth",
+          "bbox_xyxy": [
+            88,
+            140,
+            142,
+            167
+          ],
+          "labels": {
+            "lip_state": "closed",
+            "teeth_visible": false
+          },
+          "observation_zh": "双唇闭合，未见牙齿。"
+        }
+      ],
+      "source_size_px": [
+        269,
+        333
+      ],
+      "action_change": null
+    },
+    {
+      "id": "stills_03_media_day",
+      "caption": "03  战队媒体日",
+      "context": "Team Spirit 媒体日，2025 年 1 月 19 日",
+      "image": "images/donk-media-day-source.jpg",
+      "creator": "TS.BigFARGO",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Team_spirit_19.01.202531303_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_(cropped).jpg",
+      "license_id": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "crop_xyxy": [
+        130,
+        65,
+        1274,
+        1463
+      ],
+      "regions": [
+        {
+          "marker": "A",
+          "region": "mouth",
+          "bbox_xyxy": [
+            577,
+            868,
+            828,
+            979
+          ],
+          "labels": {
+            "lip_state": "closed",
+            "teeth_visible": false
+          },
+          "observation_zh": "双唇闭合，嘴部可判读。"
+        },
+        {
+          "marker": "B",
+          "region": "jawline_occlusion",
+          "bbox_xyxy": [
+            778,
+            958,
+            1039,
+            1143
+          ],
+          "labels": {
+            "jawline_visibility": "partially_occluded"
+          },
+          "observation_zh": "手部遮住部分下颌边缘。"
+        }
+      ],
+      "source_size_px": [
+        1406,
+        1703
+      ],
+      "action_change": null
+    }
+  ]
+}

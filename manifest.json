@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08c",
+  "version": "2026-12-08d",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 5355
     },
     "README.md": {
-      "sha256": "0fcab1fa27ddb216fb74e88dcfb878706b7d689268a6ca312d310db1628ed9e1",
-      "bytes": 4668
+      "sha256": "69edb8de9283a43f12788a2172c7ae8f64ba1bae4943030f39763a14c4e23359",
+      "bytes": 5012
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -59,14 +59,38 @@
       "rows": 246
     },
     "examples/annotation_cases.md": {
-      "sha256": "aed3a541e0df11e32c25007d7f0e5e12de7d79c6ad8a011ef81c401af0aa3cab",
-      "bytes": 6595
+      "sha256": "1727f0649592a81f225e58282d76d445eb9ee84dbf48f00af32039c9968c334a",
+      "bytes": 8750
     },
     "examples/images/aurora-matched.png": {
       "sha256": "cc292e8eeef7c458ba6a1cc92d748a8388de7f7fbb93c3b0eafdfe33e1af211c",
       "bytes": 78300,
       "width": 1360,
       "height": 557
+    },
+    "examples/images/donk-dacha-source.png": {
+      "sha256": "155e5fbe9a33180e2fcb42e84122ee1014277c50f359cffc49faf743977a858f",
+      "bytes": 122074,
+      "width": 269,
+      "height": 333
+    },
+    "examples/images/donk-media-day-source.jpg": {
+      "sha256": "063313fbc2ad2523cc6b4f7c6cfa8515393a9f8ffeb7776c5a71579c5514ee23",
+      "bytes": 1355469,
+      "width": 1406,
+      "height": 1703
+    },
+    "examples/images/donk-mvp-source.png": {
+      "sha256": "465386240f25d5dbc07518545d19ac23d820b75517acdf8eabdade5431ef8aec",
+      "bytes": 1328362,
+      "width": 950,
+      "height": 950
+    },
+    "examples/images/donk-real-still-annotations.png": {
+      "sha256": "cb8560d185199c8245a3429401e4a6f392cbcb89d253f31524fa10257b111459",
+      "bytes": 595999,
+      "width": 1180,
+      "height": 700
     },
     "examples/images/faze-frame-step.png": {
       "sha256": "9c53e051c6d8de9fabb0df9dee935f8cebddf9036384839fc03cfc0649bc2f18",
@@ -103,6 +127,10 @@
       "bytes": 82248,
       "width": 1360,
       "height": 557
+    },
+    "examples/real_still_annotations.json": {
+      "sha256": "257fd3900248c98b60a0043d1dbf49cd64722f9934d1a82907faec8a85fb10fd",
+      "bytes": 3924
     },
     "experiments/matched_2026-12-08/README.md": {
       "sha256": "6027d05c591bf8791639c358d8da48ad7e992c1c274e4c40a9573f0e81279e46",

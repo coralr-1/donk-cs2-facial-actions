@@ -1,6 +1,26 @@
-# donk 录像标注案例
+# donk 面部动作标注案例
 
-每例的顶部示意图根据标注表绘制，展示结算前后时间、比分、镜头或动作证据及记录值。录像链接跳到整秒，小数秒用于在播放器中逐帧复核。病例与对照的比较先检查两个窗口是否各自满足身份、机位和时间范围。动作标签描述采样画面中的头部或嘴部变化。
+![donk 实拍面部动作手工标注，三幅照片标出嘴部开合及下颌遮挡](images/donk-real-still-annotations.png)
+
+## 实拍图片标注
+
+青色 A 框标出嘴部。黄色 B 框标出手遮住下颌边缘的区域。三张图分别记录采样当下可见的动作和遮挡。单帧无法判读前后变化，`action_change` 留空，三张图均列在教学示例中。
+
+| 图 | 场景 | 手工标注 | 原图 |
+|---|---|---|---|
+| 01 | BetBoom Dacha Dubai 2023 领奖 | 双唇分开，可见牙齿 | [原始图文件](images/donk-mvp-source.png) |
+| 02 | 同赛事现场视频 | 双唇闭合，未见牙齿 | [原始图文件](images/donk-dacha-source.png) |
+| 03 | 2025 年 1 月 19 日 Team Spirit 媒体日 | 双唇闭合，嘴部可判读，下颌边缘部分遮挡 | [原始图文件](images/donk-media-day-source.jpg) |
+
+[标注 JSON](real_still_annotations.json)记录原图像素坐标、区域标签、来源和许可。图 01、02 来源于 Aunkere 的赛事现场视频，原图以 CC BY 3.0 授权。 [图 01 来源](https://commons.wikimedia.org/wiki/File:Donk_MVP_BetBoom_Dacha_Dubai_2023_(cropped).png) · [图 02 来源](https://commons.wikimedia.org/wiki/File:Donkdacha.png) · [原视频](https://www.youtube.com/watch?v=vLqzWyTVC9s) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+图 03 由 TS.BigFARGO 拍摄，原图以 CC BY-SA 4.0 授权。合图使用显示裁切与缩放，并添加标注框和文字，以 CC BY-SA 4.0 发布。 [图 03 来源](https://commons.wikimedia.org/wiki/File:Team_spirit_19.01.202531303_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_(cropped).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## 比赛回合前后标注
+
+赛中用同一位选手在同一机位的前后画面判读变化。以 G2 Mirage 第 21 回合为例，donk 的头从侧向转回较正位置，记录为 `action_change = true`。赛事截图的公开再发布授权尚未核实，可在官方转播查看实际画面。 [结算前约 6188 秒](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=6188s) · [结算后约 6190 秒](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=6190s)
+
+下方各例的顶部示意图根据标注表绘制，展示结算前后时间、比分、镜头或动作证据及记录值。录像链接跳到整秒，小数秒用于在播放器中逐帧复核。病例与对照的比较先检查两个窗口是否各自满足身份、机位和时间范围。动作标签描述采样画面中的头部或嘴部变化。
 
 | 标注值 | 记录条件 |
 |---|---|
