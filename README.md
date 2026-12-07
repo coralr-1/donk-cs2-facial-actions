@@ -6,7 +6,9 @@ The original collection contains 346 frame observations, 203 frames with visible
 
 The round-end follow-up records 28 newly reviewed windows and 12 eligible pre/post observations. Three additional loss–win sets have eligible observations in both windows, including one set with a previously labeled case and a new control. Read the protocol, observed coverage and links in the [follow-up report](experiments/matched_followup_2026-12-08/README.md).
 
-[标注案例 · Annotation examples](examples/annotation_cases.md) shows five cases with timestamps, source data rows and the distinction between observed change, a valid pair with no obvious change, and a missing observation.
+The [same-half survivor cohort](experiments/same_half_survivor_2026-12-08/README.md) adds 29 newly reviewed windows. Its fixed queue yielded two complete loss–win sets matched by map, half, side and trailing status; donk survives both events. Six windows have eligible action labels. The analysis reports coverage and descriptive results.
+
+[带图标注案例 · Illustrated annotation examples](examples/annotation_cases.md) shows seven cases with original diagrams, timestamps, broadcast links and source data rows.
 
 ## Data
 
@@ -25,7 +27,7 @@ The round-end follow-up records 28 newly reviewed windows and 12 eligible pre/po
 | [experiments/pilot_2026-12-08/results.json](experiments/pilot_2026-12-08/results.json) | Earlier exploratory analysis summary |
 | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | Keys, endpoints, screening rules and missingness |
 
-The event rows in the matched batch use `window_id`. Join the two batches only after checking the round key, event tick and broadcast times for overlaps. Tables without eligible footage retain missing values for action change. Action codes describe visible features at the sampled times. Neither participant self-report nor a reference assessment was collected.
+The event rows in the matched batch use `window_id`. Join batches only after checking the round key, event tick and broadcast times for overlaps. Tables without eligible footage retain missing values for action change. Action codes describe visible features at the sampled times. Neither participant self-report nor a reference assessment was collected.
 
 ## Reproduce the matched analysis
 

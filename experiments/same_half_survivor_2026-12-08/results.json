@@ -1,0 +1,133 @@
+{
+  "schedule": {
+    "protocol_version": "2026-12-08d",
+    "row_count": 28,
+    "sha256": "c8fb6db89260ea9c9967dc3074bd5df86254489ff85eedd3982bd6265ccb843c"
+  },
+  "window_status": {
+    "camera_missing": 22,
+    "valid": 6
+  },
+  "named_pre_frames": 7,
+  "named_post_frames": 7,
+  "visible_changes": 1,
+  "coverage": [
+    {
+      "family": "survived_round_end",
+      "role": "case",
+      "status": "camera_missing",
+      "windows": 11
+    },
+    {
+      "family": "survived_round_end",
+      "role": "case",
+      "status": "valid",
+      "windows": 3
+    },
+    {
+      "family": "survived_round_end",
+      "role": "matched_control",
+      "status": "camera_missing",
+      "windows": 11
+    },
+    {
+      "family": "survived_round_end",
+      "role": "matched_control",
+      "status": "valid",
+      "windows": 3
+    }
+  ],
+  "context_coverage": [
+    {
+      "late": false,
+      "trailing": false,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 1
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 3
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 0,
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 3
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 1,
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 7
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 0,
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 6
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 1,
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "late": true,
+      "trailing": true,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 1
+    },
+    {
+      "late": true,
+      "trailing": true,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 1
+    }
+  ],
+  "contrasts": [
+    {
+      "family": "survived_round_end",
+      "control": "matched_control",
+      "planned_sets": 14,
+      "complete_sets": 2,
+      "case_only_change": 1,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 1,
+      "paired_risk_difference": 0.5,
+      "exact_mcnemar_p": null
+    }
+  ]
+}

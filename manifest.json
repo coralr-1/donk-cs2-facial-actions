@@ -1,17 +1,17 @@
 {
-  "version": "2026-12-08b",
+  "version": "2026-12-08c",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
       "bytes": 30
     },
     "DATA_DICTIONARY.md": {
-      "sha256": "872d4884e309cd19c3cceb68fb32668e3bd98b91f9464a337bcf8020b54fa752",
-      "bytes": 4590
+      "sha256": "4bdc1efcf2340871df9476af9c5fdfb5b03499a7c6d5bb2a33f741d471d515c9",
+      "bytes": 5355
     },
     "README.md": {
-      "sha256": "9e535dceb90bf3dea39b371a72aa4fe74519c70f75c34e29e14e016b73226119",
-      "bytes": 4384
+      "sha256": "0fcab1fa27ddb216fb74e88dcfb878706b7d689268a6ca312d310db1628ed9e1",
+      "bytes": 4668
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -59,8 +59,50 @@
       "rows": 246
     },
     "examples/annotation_cases.md": {
-      "sha256": "0749f58790e7d1ef58bf614f01f744b518cfa64956105923da1f7eb0d81f4157",
-      "bytes": 4097
+      "sha256": "aed3a541e0df11e32c25007d7f0e5e12de7d79c6ad8a011ef81c401af0aa3cab",
+      "bytes": 6595
+    },
+    "examples/images/aurora-matched.png": {
+      "sha256": "cc292e8eeef7c458ba6a1cc92d748a8388de7f7fbb93c3b0eafdfe33e1af211c",
+      "bytes": 78300,
+      "width": 1360,
+      "height": 557
+    },
+    "examples/images/faze-frame-step.png": {
+      "sha256": "9c53e051c6d8de9fabb0df9dee935f8cebddf9036384839fc03cfc0649bc2f18",
+      "bytes": 57844,
+      "width": 1360,
+      "height": 387
+    },
+    "examples/images/heroic-visible-change.png": {
+      "sha256": "1d4bffb89b862ecc56b01c4f9e5c59338692c4addee9180804a4451da991a970",
+      "bytes": 53863,
+      "width": 1360,
+      "height": 387
+    },
+    "examples/images/huns-linked-control.png": {
+      "sha256": "8cfbd3a67cdb403bc03d6946c6b8910dc95f626d9c737f4897ecb7ec31b10d7d",
+      "bytes": 80917,
+      "width": 1360,
+      "height": 557
+    },
+    "examples/images/mouz-camera-missing.png": {
+      "sha256": "e2e797a574e9eceed58368be04f4ed9fdaf384b4ae3bc98c95bf17f2450d2f26",
+      "bytes": 56710,
+      "width": 1360,
+      "height": 387
+    },
+    "examples/images/survivor-g2.png": {
+      "sha256": "ea6eb1ba672a2f0f0ee673186f2c75e6119fadcf997683b57ead9592f6292fc4",
+      "bytes": 82001,
+      "width": 1360,
+      "height": 557
+    },
+    "examples/images/survivor-mouz.png": {
+      "sha256": "d44f934ed44924874c90d4640a6b99045fdfe3287ca3314533b5ec9ff74c24b8",
+      "bytes": 82248,
+      "width": 1360,
+      "height": 557
     },
     "experiments/matched_2026-12-08/README.md": {
       "sha256": "6027d05c591bf8791639c358d8da48ad7e992c1c274e4c40a9573f0e81279e46",
@@ -154,6 +196,64 @@
     "experiments/pilot_2026-12-08/results.json": {
       "sha256": "6c973f787a6cc6a41a5f7946888707fc2ba32975155a0e9b2cd1323ac70e356c",
       "bytes": 13633
+    },
+    "experiments/same_half_survivor_2026-12-08/README.md": {
+      "sha256": "225adcdae104ea1977ee3846671e89dc169956e3bfcfe1e5eafedc17988a9392",
+      "bytes": 2968
+    },
+    "experiments/same_half_survivor_2026-12-08/control_extension/protocol.md": {
+      "sha256": "7352b9553804c694b35c51161d21585207f981d1493c6ebc041fe2d94af40694",
+      "bytes": 464
+    },
+    "experiments/same_half_survivor_2026-12-08/control_extension/results.json": {
+      "sha256": "ef6cb605bf786ab8d20e65b92cdf8980f54e4b8b47872ffa2149d600868aa300",
+      "bytes": 1192
+    },
+    "experiments/same_half_survivor_2026-12-08/control_extension/review_schedule.parquet": {
+      "sha256": "ff0c60b47dcdb264b3ec810c1be394a1aa6a1cca04d2ed211e26293560481fe2",
+      "bytes": 19425,
+      "rows": 2
+    },
+    "experiments/same_half_survivor_2026-12-08/control_extension/reviewed_windows.parquet": {
+      "sha256": "a1dd8000dc99bf9690318dfd4f87dada423657abe7f52f9e6eca6020a82fd286",
+      "bytes": 26213,
+      "rows": 2
+    },
+    "experiments/same_half_survivor_2026-12-08/control_extension/reviews.jsonl": {
+      "sha256": "2cc53f62757d87c80657537bada0cec6bdc1b85935bf7bf6e05eb553fe75e19f",
+      "bytes": 987,
+      "rows": 2
+    },
+    "experiments/same_half_survivor_2026-12-08/control_extension/schedule_manifest.json": {
+      "sha256": "128d8bbf33626918f2424ab077858e12473ec746958851376c44f4eb3e673d7e",
+      "bytes": 138
+    },
+    "experiments/same_half_survivor_2026-12-08/protocol.md": {
+      "sha256": "ef3915244e8a91045af17a5b2bbca09e38ad6ac35920ef37a9e227bf7a16cb8f",
+      "bytes": 1595
+    },
+    "experiments/same_half_survivor_2026-12-08/results.json": {
+      "sha256": "70fcf3098579c44faef49b7052e053517a48ab31c72009f5321e2dbdb4445749",
+      "bytes": 2564
+    },
+    "experiments/same_half_survivor_2026-12-08/review_schedule.parquet": {
+      "sha256": "c8fb6db89260ea9c9967dc3074bd5df86254489ff85eedd3982bd6265ccb843c",
+      "bytes": 22123,
+      "rows": 28
+    },
+    "experiments/same_half_survivor_2026-12-08/reviewed_windows.parquet": {
+      "sha256": "a98f97777c5fca022a03db3c40ec5d6461ea0e96402f941d6faa6aa93003ac35",
+      "bytes": 31436,
+      "rows": 28
+    },
+    "experiments/same_half_survivor_2026-12-08/reviews.jsonl": {
+      "sha256": "c1f656964d815f1f79b09ecbeb35c8b72a758e86e214c0f1fc1311a981d9de7f",
+      "bytes": 12231,
+      "rows": 28
+    },
+    "experiments/same_half_survivor_2026-12-08/schedule_manifest.json": {
+      "sha256": "fe70724671a7e63a1651bb4249befed7c8bbf81bd774fc62f4947200ab0ed17a",
+      "bytes": 139
     },
     "requirements.txt": {
       "sha256": "b8ce271d6a6cac344598969fd205a815ae4b099c107fae46b06d1c174962f17c",

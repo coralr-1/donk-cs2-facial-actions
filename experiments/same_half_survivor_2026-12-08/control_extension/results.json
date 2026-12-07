@@ -1,0 +1,58 @@
+{
+  "schedule": {
+    "protocol_version": "2026-12-08e",
+    "row_count": 2,
+    "sha256": "ff0c60b47dcdb264b3ec810c1be394a1aa6a1cca04d2ed211e26293560481fe2"
+  },
+  "window_status": {
+    "valid": 1,
+    "camera_missing": 1
+  },
+  "named_pre_frames": 1,
+  "named_post_frames": 1,
+  "visible_changes": 0,
+  "coverage": [
+    {
+      "family": "survived_round_end",
+      "role": "case",
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "family": "survived_round_end",
+      "role": "matched_control",
+      "status": "camera_missing",
+      "windows": 1
+    }
+  ],
+  "context_coverage": [
+    {
+      "late": false,
+      "trailing": false,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 1
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 0,
+      "status": "valid",
+      "windows": 1
+    }
+  ],
+  "contrasts": [
+    {
+      "family": "survived_round_end",
+      "control": "matched_control",
+      "planned_sets": 1,
+      "complete_sets": 0,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 0,
+      "paired_risk_difference": null,
+      "exact_mcnemar_p": null
+    }
+  ]
+}

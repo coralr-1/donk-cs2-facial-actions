@@ -25,3 +25,10 @@
 - In the follow-up, `deciding_elimination` compares a loss that ends when donk is killed with a win that ends with donk's final kill. `survived_objective` compares wins and losses in which donk remained alive until time expiry, an explosion or a defusal.
 - `terminal_reason` contains the Demo's round-end reason. `retained_alive` describes donk at the end of the round. `same_half_pair` identifies comparisons within the same map half. `same_half_anchor` identifies whether the navigation offset used an anchor from that half.
 - The follow-up's `control_extension` has two pre-existing cases and two new controls, with an explicit `reused_window_id` for each carried-forward case. The extension samples from previously observable cases, so its coverage is reported separately.
+
+
+## Same-half survivor cohort
+
+- `survived_round_end` matches one loss and one win on map, Demo part, half, side, broadcast and pre-round trailing status. Both rows require donk to survive the round. The termination reason is kept on each row.
+- `active_near_end` indicates recorded donk involvement in firing or damage during the final 8 seconds. `activity_gap_s` is the elapsed time between the last such activity and the end. `navigation` records whether a previous event or map chapter guided the search for the VOD event.
+- Results are reported for the fixed cohort and its one-control extension. `reused_window_id` identifies the observed case carried into the extension. The diagrams summarize the annotation rows and link to original organizer broadcasts.
