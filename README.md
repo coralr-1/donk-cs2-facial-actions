@@ -8,7 +8,7 @@ The round-end follow-up records 28 newly reviewed windows and 12 eligible pre/po
 
 The [same-half survivor cohort](experiments/same_half_survivor_2026-12-08/README.md) adds 29 newly reviewed windows. Its fixed queue yielded two complete loss–win sets matched by map, half, side and trailing status; donk survives both events. Six windows have eligible action labels. The analysis reports coverage and descriptive results.
 
-[实拍标注案例 · Photo annotation examples](examples/annotation_cases.md) opens with three licensed images of donk labeled for mouth opening and occlusion. It includes the source images and [pixel-coordinate annotations](examples/real_still_annotations.json). Seven additional round examples provide broadcast timestamps, diagrams and source data rows.
+[实战标注案例 · In-play facecam examples](examples/annotation_cases.md) opens with six official broadcast windows. The [per-frame index](examples/in_play_facecam.jsonl) records 12 screenshot annotations, including 11 strict in-play records. It provides source times, face boxes and live-round evidence.
 
 ## Data
 
@@ -42,6 +42,6 @@ python scripts/analyze_matched_review.py --directory experiments/matched_2026-12
 
 ## Sources and use
 
-For research use, cite the upstream CS2 S-Tier Demos collections by zhangx1ang, the HLTV match pages, and the original organizer broadcasts. The upstream data terms specify noncommercial research and teaching. This archive contains derived tables, annotation text, broadcast time links and three separately licensed still-image examples. The [example page](examples/annotation_cases.md#实拍图片标注) documents image-specific credits and licenses. Source recordings and broadcast media are available through their respective rights holders and referenced sources. [Upstream mirror and citation](https://github.com/weyoung-open-lab/cs2-s-tier-demos) · [Upstream terms](https://github.com/weyoung-open-lab/cs2-s-tier-demos/blob/main/TERMS.md) · [ESL broadcast licensing](https://eslfaceitgroup.com/mediarights/)
+For research use, cite the upstream CS2 S-Tier Demos collections by zhangx1ang, the HLTV match pages, and the original organizer broadcasts. The upstream data terms specify noncommercial research and teaching. This archive contains derived tables, annotation text, broadcast time links and three separately licensed still-image examples. The [example page](examples/still_annotation_examples.md) documents image-specific credits and licenses. Source recordings and broadcast media are available through their respective rights holders and referenced sources. [Upstream mirror and citation](https://github.com/weyoung-open-lab/cs2-s-tier-demos) · [Upstream terms](https://github.com/weyoung-open-lab/cs2-s-tier-demos/blob/main/TERMS.md) · [ESL broadcast licensing](https://eslfaceitgroup.com/mediarights/)
 
 File hashes and row counts for the distributed data are in [manifest.json](manifest.json).

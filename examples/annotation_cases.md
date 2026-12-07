@@ -1,20 +1,19 @@
-# donk 面部动作标注案例
+# donk 实战选手镜头标注
 
-![donk 实拍面部动作手工标注，三幅照片标出嘴部开合及下颌遮挡](images/donk-real-still-annotations.png)
+## 对战中真人画面
 
-## 实拍图片标注
+这批的原图来自官方赛事转播。逐张以实名选手小窗和回合 HUD 验证，在 donk 与至少一位对手同时存活时将截图纳入对战组。下表链接直达官方播放器与时间位置。
 
-青色 A 框标出嘴部。黄色 B 框标出手遮住下颌边缘的区域。三张图分别记录采样当下可见的动作和遮挡。单帧无法判读前后变化，`action_change` 留空，三张图均列在教学示例中。
-
-| 图 | 场景 | 手工标注 | 原图 |
+| 对局 | 第一帧 | 第二帧 | 截图标注 |
 |---|---|---|---|
-| 01 | BetBoom Dacha Dubai 2023 领奖 | 双唇分开，可见牙齿 | [原始图文件](images/donk-mvp-source.png) |
-| 02 | 同赛事现场视频 | 双唇闭合，未见牙齿 | [原始图文件](images/donk-dacha-source.png) |
-| 03 | 2025 年 1 月 19 日 Team Spirit 媒体日 | 双唇闭合，嘴部可判读，下颌边缘部分遮挡 | [原始图文件](images/donk-media-day-source.jpg) |
+| BLAST Premier Spring Final 2024 · g2 R19 | [36493.607 秒](https://www.youtube.com/watch?v=x4UNf8k__kk&t=36493s) | [36499.577 秒](https://www.youtube.com/watch?v=x4UNf8k__kk&t=36499s) | 头转向画面左侧，嘴部未见明显张开。回合剩 0:36，击杀栏显示 donk 击杀 HooXi 和 NiKo。 |
+| BLAST Premier World Final 2024 · faze R2 | [14160.677 秒](https://www.youtube.com/watch?v=U6rj27ZUi8I&t=14160s) | [14163.014 秒](https://www.youtube.com/watch?v=U6rj27ZUi8I&t=14163s) | 左向侧脸，嘴部未见明显张开。回合剩 0:27，击杀栏显示 donk 击杀 broky，对手仍存活。 |
+| BLAST Rivals Spring 2025 · flyquest R3 | [2801.006 秒](https://www.youtube.com/watch?v=K7dKSITqnGc&t=2801s) | [2803.554 秒](https://www.youtube.com/watch?v=K7dKSITqnGc&t=2803s) | 右下小窗显示头朝画面左侧，嘴部未见明显张开。第二帧为最后一位对手阵亡后的边界帧。 |
+| BLAST tv Austin Major 2025 · mouz R2 | [5710.000 秒](https://www.youtube.com/watch?v=w6nw37lnFbQ&t=5710s) | [5712.005 秒](https://www.youtube.com/watch?v=w6nw37lnFbQ&t=5712s) | 头朝画面左侧。侧脸位于窗口边缘，下唇细节不清。回合剩 0:22，击杀栏显示 donk 击杀 xertioN，Spinx 仍存活。 |
+| BLAST Rivals Fall 2025 · vitality R24 | [3560.002 秒](https://www.youtube.com/watch?v=ShaapH9gQZY&t=3560s) | [3561.556 秒](https://www.youtube.com/watch?v=ShaapH9gQZY&t=3561s) | 右向侧脸，嘴部未见明显张开。回合剩 0:27，击杀栏增加 ZywOo 和 mezii，Vitality 仍有活人。 |
+| Intel Extreme Masters Rio 2026 · red-canids R5 | [3728.572 秒](https://www.youtube.com/watch?v=8UuPdGKJACk&t=3728s) | [3729.557 秒](https://www.youtube.com/watch?v=8UuPdGKJACk&t=3729s) | 脸部近正面略朝画面右侧，嘴部未见明显张开。回合剩 1:32，击杀栏已显示 donk 击杀 drop，HUD 为 4v3。 |
 
-[标注 JSON](real_still_annotations.json)记录原图像素坐标、区域标签、来源和许可。图 01、02 来源于 Aunkere 的赛事现场视频，原图以 CC BY 3.0 授权。 [图 01 来源](https://commons.wikimedia.org/wiki/File:Donk_MVP_BetBoom_Dacha_Dubai_2023_(cropped).png) · [图 02 来源](https://commons.wikimedia.org/wiki/File:Donkdacha.png) · [原视频](https://www.youtube.com/watch?v=vLqzWyTVC9s) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-
-图 03 由 TS.BigFARGO 拍摄，原图以 CC BY-SA 4.0 授权。合图使用显示裁切与缩放，并添加标注框和文字，以 CC BY-SA 4.0 发布。 [图 03 来源](https://commons.wikimedia.org/wiki/File:Team_spirit_19.01.202531303_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_(cropped).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+[逐图索引 JSONL](in_play_facecam.jsonl)含 12 条标注、实战判定、脸框坐标和录像出处。其中 11 条属于严格对战组，覆盖 6 个系列赛。本地项目另存完整帧、裁脸和逐张带框图。赛事图片公开再发布的授权尚待核实。
 
 ## 比赛回合前后标注
 
@@ -76,3 +75,5 @@ Spirit 对 MOUZ，Dust2 第 18 回合。Spirit 7:10 落后，donk 击杀 PR，�
 ![The Huns Dust2 旧失分病例与新增同半场赢分对照](images/huns-linked-control.png)
 
 2026 PGL Astana，Spirit 对 The Huns，Dust2。复用第 8 回合 869.051 / 870.115 秒的病例，Spirit 从 3:4 变为 3:5。补采第 9 回合的 972.050 / 973.049 秒，donk 完成最后一杀，Spirit 从 3:5 变为 4:5。两窗口的前后均使用当回合内同一具名小窗，动作值均为 `false`。`recovered_control_01_case` 用 `reused_window_id` 回连 `round_loss_12_case`，因此复用病例只计作一个独立窗口。 [病例](https://www.youtube.com/watch?v=BndocpduWU0&t=869s) · [新增对照](https://www.youtube.com/watch?v=BndocpduWU0&t=972s) · [补采数据行](../experiments/matched_followup_2026-12-08/control_extension/reviews.jsonl)
+
+[补充单帧标注示例及来源许可](still_annotation_examples.md)
