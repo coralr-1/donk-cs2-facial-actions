@@ -1,0 +1,295 @@
+{
+  "schedule": {
+    "protocol_version": "2026-12-08a",
+    "seed": 120812,
+    "row_count": 75,
+    "sha256": "391e63b6a605d505bf2c98322b1eb5297f3df6c49ebe39941873150d5eb06dec"
+  },
+  "window_status": {
+    "camera_missing": 63,
+    "valid": 7,
+    "event_not_bracketed": 4,
+    "face_unclear": 1
+  },
+  "named_pre_frames": 16,
+  "named_post_frames": 9,
+  "visible_changes": 0,
+  "coverage": [
+    {
+      "family": "first_fire_no_damage",
+      "role": "case",
+      "status": "camera_missing",
+      "windows": 9
+    },
+    {
+      "family": "first_fire_no_damage",
+      "role": "case",
+      "status": "face_unclear",
+      "windows": 1
+    },
+    {
+      "family": "first_fire_no_damage",
+      "role": "case",
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "family": "first_fire_no_damage",
+      "role": "matched_control",
+      "status": "camera_missing",
+      "windows": 10
+    },
+    {
+      "family": "first_fire_no_damage",
+      "role": "matched_control",
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "family": "first_fire_no_damage",
+      "role": "quiet_control",
+      "status": "camera_missing",
+      "windows": 2
+    },
+    {
+      "family": "round_loss",
+      "role": "case",
+      "status": "camera_missing",
+      "windows": 13
+    },
+    {
+      "family": "round_loss",
+      "role": "case",
+      "status": "event_not_bracketed",
+      "windows": 2
+    },
+    {
+      "family": "round_loss",
+      "role": "case",
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "family": "round_loss",
+      "role": "matched_control",
+      "status": "camera_missing",
+      "windows": 14
+    },
+    {
+      "family": "round_loss",
+      "role": "matched_control",
+      "status": "event_not_bracketed",
+      "windows": 2
+    },
+    {
+      "family": "round_loss",
+      "role": "quiet_control",
+      "status": "camera_missing",
+      "windows": 3
+    },
+    {
+      "family": "round_loss",
+      "role": "quiet_control",
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "family": "side_rear_death",
+      "role": "case",
+      "status": "camera_missing",
+      "windows": 5
+    },
+    {
+      "family": "side_rear_death",
+      "role": "case",
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "family": "side_rear_death",
+      "role": "matched_control",
+      "status": "camera_missing",
+      "windows": 6
+    },
+    {
+      "family": "side_rear_death",
+      "role": "quiet_control",
+      "status": "camera_missing",
+      "windows": 1
+    }
+  ],
+  "context_coverage": [
+    {
+      "late": false,
+      "trailing": false,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 7
+    },
+    {
+      "late": false,
+      "trailing": false,
+      "won": 0,
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "late": false,
+      "trailing": false,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 7
+    },
+    {
+      "late": false,
+      "trailing": false,
+      "won": 1,
+      "status": "face_unclear",
+      "windows": 1
+    },
+    {
+      "late": false,
+      "trailing": false,
+      "won": 1,
+      "status": "valid",
+      "windows": 2
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 18
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 0,
+      "status": "event_not_bracketed",
+      "windows": 2
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 0,
+      "status": "valid",
+      "windows": 3
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 13
+    },
+    {
+      "late": false,
+      "trailing": true,
+      "won": 1,
+      "status": "event_not_bracketed",
+      "windows": 2
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 1
+    },
+    {
+      "late": true,
+      "trailing": false,
+      "won": 1,
+      "status": "valid",
+      "windows": 1
+    },
+    {
+      "late": true,
+      "trailing": true,
+      "won": 0,
+      "status": "camera_missing",
+      "windows": 13
+    },
+    {
+      "late": true,
+      "trailing": true,
+      "won": 1,
+      "status": "camera_missing",
+      "windows": 4
+    }
+  ],
+  "contrasts": [
+    {
+      "family": "first_fire_no_damage",
+      "control": "matched_control",
+      "planned_sets": 12,
+      "complete_sets": 1,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 1,
+      "paired_risk_difference": 0.0,
+      "exact_mcnemar_p": null
+    },
+    {
+      "family": "first_fire_no_damage",
+      "control": "quiet_control",
+      "planned_sets": 2,
+      "complete_sets": 0,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 0,
+      "paired_risk_difference": null,
+      "exact_mcnemar_p": null
+    },
+    {
+      "family": "round_loss",
+      "control": "matched_control",
+      "planned_sets": 16,
+      "complete_sets": 0,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 0,
+      "paired_risk_difference": null,
+      "exact_mcnemar_p": null
+    },
+    {
+      "family": "round_loss",
+      "control": "quiet_control",
+      "planned_sets": 4,
+      "complete_sets": 0,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 0,
+      "paired_risk_difference": null,
+      "exact_mcnemar_p": null
+    },
+    {
+      "family": "side_rear_death",
+      "control": "matched_control",
+      "planned_sets": 6,
+      "complete_sets": 0,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 0,
+      "paired_risk_difference": null,
+      "exact_mcnemar_p": null
+    },
+    {
+      "family": "side_rear_death",
+      "control": "quiet_control",
+      "planned_sets": 1,
+      "complete_sets": 0,
+      "case_only_change": 0,
+      "control_only_change": 0,
+      "both_change": 0,
+      "neither_change": 0,
+      "paired_risk_difference": null,
+      "exact_mcnemar_p": null
+    }
+  ]
+}

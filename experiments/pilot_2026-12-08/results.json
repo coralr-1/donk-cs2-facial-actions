@@ -1,0 +1,555 @@
+{
+  "counts": {
+    "series": 100,
+    "maps": 246,
+    "rounds": 5399,
+    "frames_reviewed": 346,
+    "frames_with_actions": 203,
+    "rounds_reviewed": 180,
+    "rounds_with_actions": 109,
+    "paired_rounds": 51,
+    "series_with_pairs": 49,
+    "evaluated_pairs": 44,
+    "positive_changes": 3,
+    "self_reports": 0
+  },
+  "sample_gap_s": {
+    "0.0": 1.0,
+    "0.25": 1.0,
+    "0.5": 2.0,
+    "0.75": 3.0,
+    "1.0": 11.0
+  },
+  "reviewed_match_count": 100,
+  "paired_missing_outcome_bounds": [
+    0.058823529411764705,
+    0.19607843137254902
+  ],
+  "early_round_selection": {
+    "reviewed": {
+      "early_n": 738,
+      "early_events": 129,
+      "late_n": 4661,
+      "late_events": 51,
+      "risk_ratio": 15.975051809341624,
+      "bootstrap_ci_95": [
+        11.298260180947537,
+        23.724641615550702
+      ],
+      "bootstrap_draws_with_finite_ratio": 10000
+    },
+    "paired": {
+      "early_n": 738,
+      "early_events": 29,
+      "late_n": 4661,
+      "late_events": 22,
+      "risk_ratio": 8.325264843557527,
+      "bootstrap_ci_95": [
+        4.669374935841101,
+        15.73632719429235
+      ],
+      "bootstrap_draws_with_finite_ratio": 10000
+    }
+  },
+  "reaction_estimates": [
+    {
+      "stratum": "all",
+      "level": "all",
+      "pairs": 51,
+      "evaluable": 44,
+      "missing": 7,
+      "visible_change": 3,
+      "proportion": 0.0681818182,
+      "exact_ci_low": 0.0142876684,
+      "exact_ci_high": 0.1865620101
+    },
+    {
+      "stratum": "sensitivity",
+      "level": "first_evaluable_pair_per_series",
+      "pairs": 42,
+      "evaluable": 42,
+      "missing": 0,
+      "visible_change": 3,
+      "proportion": 0.0714285714,
+      "exact_ci_low": 0.0149796917,
+      "exact_ci_high": 0.1948311982
+    },
+    {
+      "stratum": "sensitivity",
+      "level": "same_quality_category",
+      "pairs": 50,
+      "evaluable": 43,
+      "missing": 7,
+      "visible_change": 2,
+      "proportion": 0.0465116279,
+      "exact_ci_low": 0.005683257,
+      "exact_ci_high": 0.1581114583
+    },
+    {
+      "stratum": "sensitivity",
+      "level": "gap_at_most_3s",
+      "pairs": 43,
+      "evaluable": 36,
+      "missing": 7,
+      "visible_change": 2,
+      "proportion": 0.0555555556,
+      "exact_ci_low": 0.0068003007,
+      "exact_ci_high": 0.1866367065
+    },
+    {
+      "stratum": "sensitivity",
+      "level": "same_quality_category_and_gap_at_most_3s",
+      "pairs": 43,
+      "evaluable": 36,
+      "missing": 7,
+      "visible_change": 2,
+      "proportion": 0.0555555556,
+      "exact_ci_low": 0.0068003007,
+      "exact_ci_high": 0.1866367065
+    },
+    {
+      "stratum": "face_anchor_kind",
+      "level": "donk_death",
+      "pairs": 17,
+      "evaluable": 13,
+      "missing": 4,
+      "visible_change": 1,
+      "proportion": 0.0769230769,
+      "exact_ci_low": 0.0019456285,
+      "exact_ci_high": 0.3602974353
+    },
+    {
+      "stratum": "face_anchor_kind",
+      "level": "donk_last_kill",
+      "pairs": 17,
+      "evaluable": 15,
+      "missing": 2,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.2180193609
+    },
+    {
+      "stratum": "face_anchor_kind",
+      "level": "round_win_final_kill",
+      "pairs": 17,
+      "evaluable": 16,
+      "missing": 1,
+      "visible_change": 2,
+      "proportion": 0.125,
+      "exact_ci_low": 0.0155136038,
+      "exact_ci_high": 0.3834762368
+    },
+    {
+      "stratum": "map_score_state",
+      "level": "leading",
+      "pairs": 16,
+      "evaluable": 13,
+      "missing": 3,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.247052638
+    },
+    {
+      "stratum": "map_score_state",
+      "level": "tied",
+      "pairs": 23,
+      "evaluable": 20,
+      "missing": 3,
+      "visible_change": 1,
+      "proportion": 0.05,
+      "exact_ci_low": 0.0012650895,
+      "exact_ci_high": 0.2487327628
+    },
+    {
+      "stratum": "map_score_state",
+      "level": "trailing",
+      "pairs": 12,
+      "evaluable": 11,
+      "missing": 1,
+      "visible_change": 2,
+      "proportion": 0.1818181818,
+      "exact_ci_low": 0.0228311983,
+      "exact_ci_high": 0.5177558524
+    },
+    {
+      "stratum": "prior_streak",
+      "level": "lost_2_or_more",
+      "pairs": 6,
+      "evaluable": 6,
+      "missing": 0,
+      "visible_change": 1,
+      "proportion": 0.1666666667,
+      "exact_ci_low": 0.0042107445,
+      "exact_ci_high": 0.641234579
+    },
+    {
+      "stratum": "prior_streak",
+      "level": "other",
+      "pairs": 35,
+      "evaluable": 31,
+      "missing": 4,
+      "visible_change": 2,
+      "proportion": 0.064516129,
+      "exact_ci_low": 0.0079109835,
+      "exact_ci_high": 0.2142161572
+    },
+    {
+      "stratum": "prior_streak",
+      "level": "won_2_or_more",
+      "pairs": 10,
+      "evaluable": 7,
+      "missing": 3,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.4096163972
+    },
+    {
+      "stratum": "series_maps_state",
+      "level": "leading",
+      "pairs": 2,
+      "evaluable": 1,
+      "missing": 1,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.975
+    },
+    {
+      "stratum": "series_maps_state",
+      "level": "tied",
+      "pairs": 46,
+      "evaluable": 40,
+      "missing": 6,
+      "visible_change": 3,
+      "proportion": 0.075,
+      "exact_ci_low": 0.0157421799,
+      "exact_ci_high": 0.2038647487
+    },
+    {
+      "stratum": "series_maps_state",
+      "level": "trailing",
+      "pairs": 3,
+      "evaluable": 3,
+      "missing": 0,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.7075982262
+    },
+    {
+      "stratum": "equipment_disadvantage",
+      "level": "False",
+      "pairs": 37,
+      "evaluable": 32,
+      "missing": 5,
+      "visible_change": 2,
+      "proportion": 0.0625,
+      "exact_ci_low": 0.0076607363,
+      "exact_ci_high": 0.2080694299
+    },
+    {
+      "stratum": "equipment_disadvantage",
+      "level": "True",
+      "pairs": 14,
+      "evaluable": 12,
+      "missing": 2,
+      "visible_change": 1,
+      "proportion": 0.0833333333,
+      "exact_ci_low": 0.0021075932,
+      "exact_ci_high": 0.3847961652
+    },
+    {
+      "stratum": "won",
+      "level": "0",
+      "pairs": 11,
+      "evaluable": 10,
+      "missing": 1,
+      "visible_change": 1,
+      "proportion": 0.1,
+      "exact_ci_low": 0.0025285785,
+      "exact_ci_high": 0.445016117
+    },
+    {
+      "stratum": "won",
+      "level": "1",
+      "pairs": 40,
+      "evaluable": 34,
+      "missing": 6,
+      "visible_change": 2,
+      "proportion": 0.0588235294,
+      "exact_ci_low": 0.0072049174,
+      "exact_ci_high": 0.1967732093
+    },
+    {
+      "stratum": "year",
+      "level": "2024",
+      "pairs": 17,
+      "evaluable": 16,
+      "missing": 1,
+      "visible_change": 2,
+      "proportion": 0.125,
+      "exact_ci_low": 0.0155136038,
+      "exact_ci_high": 0.3834762368
+    },
+    {
+      "stratum": "year",
+      "level": "2025",
+      "pairs": 15,
+      "evaluable": 11,
+      "missing": 4,
+      "visible_change": 1,
+      "proportion": 0.0909090909,
+      "exact_ci_low": 0.0022989722,
+      "exact_ci_high": 0.412779917
+    },
+    {
+      "stratum": "year",
+      "level": "2026",
+      "pairs": 19,
+      "evaluable": 17,
+      "missing": 2,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.195064323
+    },
+    {
+      "stratum": "side_rear_fast_death_no_fire_candidate",
+      "level": "False",
+      "pairs": 16,
+      "evaluable": 13,
+      "missing": 3,
+      "visible_change": 1,
+      "proportion": 0.0769230769,
+      "exact_ci_low": 0.0019456285,
+      "exact_ci_high": 0.3602974353
+    },
+    {
+      "stratum": "side_rear_fast_death_no_fire_candidate",
+      "level": "unknown_or_ineligible",
+      "pairs": 1,
+      "evaluable": 0,
+      "missing": 1,
+      "visible_change": 0,
+      "proportion": null,
+      "exact_ci_low": null,
+      "exact_ci_high": null
+    },
+    {
+      "stratum": "donk_fired_first_no_damage_candidate",
+      "level": "False",
+      "pairs": 3,
+      "evaluable": 2,
+      "missing": 1,
+      "visible_change": 1,
+      "proportion": 0.5,
+      "exact_ci_low": 0.0125791171,
+      "exact_ci_high": 0.9874208829
+    },
+    {
+      "stratum": "donk_fired_first_no_damage_candidate",
+      "level": "True",
+      "pairs": 2,
+      "evaluable": 2,
+      "missing": 0,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.841886117
+    },
+    {
+      "stratum": "donk_fired_first_no_damage_candidate",
+      "level": "unknown_or_ineligible",
+      "pairs": 12,
+      "evaluable": 9,
+      "missing": 3,
+      "visible_change": 0,
+      "proportion": 0.0,
+      "exact_ci_low": 0.0,
+      "exact_ci_high": 0.3362671169
+    }
+  ],
+  "coverage_models": [
+    {
+      "design": "grouped_5fold",
+      "outcome": "reviewed",
+      "model": "prevalence",
+      "rounds": 5399,
+      "events": 180,
+      "auroc": 0.5,
+      "average_precision": 0.033627783,
+      "brier": 0.0322433594
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "reviewed",
+      "model": "round_order",
+      "rounds": 5399,
+      "events": 180,
+      "auroc": 0.8032895322,
+      "average_precision": 0.1366209832,
+      "brier": 0.0291008037
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "reviewed",
+      "model": "pre_round_context",
+      "rounds": 5399,
+      "events": 180,
+      "auroc": 0.8572668713,
+      "average_precision": 0.2994730541,
+      "brier": 0.0261539308
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "reviewed",
+      "model": "full_context",
+      "rounds": 5399,
+      "events": 180,
+      "auroc": 0.9107196385,
+      "average_precision": 0.3850183715,
+      "brier": 0.0253992985
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "paired",
+      "model": "prevalence",
+      "rounds": 5399,
+      "events": 51,
+      "auroc": 0.5,
+      "average_precision": 0.0095288229,
+      "brier": 0.0093597776
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "paired",
+      "model": "round_order",
+      "rounds": 5399,
+      "events": 51,
+      "auroc": 0.723977895,
+      "average_precision": 0.0287435358,
+      "brier": 0.009233445
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "paired",
+      "model": "pre_round_context",
+      "rounds": 5399,
+      "events": 51,
+      "auroc": 0.8000112891,
+      "average_precision": 0.0599153179,
+      "brier": 0.0091772992
+    },
+    {
+      "design": "grouped_5fold",
+      "outcome": "paired",
+      "model": "full_context",
+      "rounds": 5399,
+      "events": 51,
+      "auroc": 0.9317591143,
+      "average_precision": 0.2226863735,
+      "brier": 0.0086654879
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "reviewed",
+      "model": "prevalence",
+      "rounds": 1554,
+      "events": 49,
+      "auroc": 0.5,
+      "average_precision": 0.0315315315,
+      "brier": 0.030543739
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "reviewed",
+      "model": "round_order",
+      "rounds": 1554,
+      "events": 49,
+      "auroc": 0.8457047935,
+      "average_precision": 0.1490066866,
+      "brier": 0.0270065263
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "reviewed",
+      "model": "pre_round_context",
+      "rounds": 1554,
+      "events": 49,
+      "auroc": 0.9082175063,
+      "average_precision": 0.3292856813,
+      "brier": 0.0238242151
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "reviewed",
+      "model": "full_context",
+      "rounds": 1554,
+      "events": 49,
+      "auroc": 0.9555088481,
+      "average_precision": 0.3865210939,
+      "brier": 0.023553736
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "paired",
+      "model": "prevalence",
+      "rounds": 1554,
+      "events": 19,
+      "auroc": 0.5,
+      "average_precision": 0.0122265122,
+      "brier": 0.012092266
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "paired",
+      "model": "round_order",
+      "rounds": 1554,
+      "events": 19,
+      "auroc": 0.7454311675,
+      "average_precision": 0.0377455017,
+      "brier": 0.0118541786
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "paired",
+      "model": "pre_round_context",
+      "rounds": 1554,
+      "events": 19,
+      "auroc": 0.8267100977,
+      "average_precision": 0.0673826937,
+      "brier": 0.0117555701
+    },
+    {
+      "design": "2024_2025_to_2026",
+      "outcome": "paired",
+      "model": "full_context",
+      "rounds": 1554,
+      "events": 19,
+      "auroc": 0.9491856678,
+      "average_precision": 0.2703972257,
+      "brier": 0.010681139
+    }
+  ],
+  "input_sha256": {
+    "rounds_analysis.parquet": "f105d95f48ef2d17e1a3534a306edd577b60315379adfb06c50b80a237b05418",
+    "series.parquet": "e55b9878814f5b98aa3a98590243f07c1f22f79b2fe911ca521589228c5c717c",
+    "face_frame_samples.parquet": "7ac48601602a4fd94c3c7ef14962ea27aab2fd515bac4f47857bbd7aa91b69ab",
+    "face_event_pairs.parquet": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
+    "donk_death_context.parquet": "b776afa4505759bb7ac62c5211c8ff37aba4825474b7fad2028bfe84aef7c227"
+  },
+  "seed": 1208,
+  "bootstrap_draws": 10000,
+  "versions": {
+    "python": "3.12.15",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

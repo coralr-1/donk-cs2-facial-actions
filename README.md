@@ -1,0 +1,41 @@
+# donk CS2 facial-action observations
+
+A single-player observational research dataset covering 100 HLTV series, 246 maps and 5,399 Team Spirit rounds played by donk from 2024 to 2026. The release includes derived match and round metrics, public broadcast references and manual annotations of visible head and mouth actions.
+
+The original collection contains 346 frame observations, 203 frames with visible-action labels and 51 event comparisons. A second batch reviewed 75 mid-to-late-round, trailing, round-loss and engagement windows, including 34 matched event controls and 7 quiet-time controls. Seven windows were eligible for comparing visible actions. One case and its matched control were both eligible. The second batch supports a coverage analysis and a descriptive comparison of that pair.
+
+## Data
+
+| File | Unit and use |
+|---|---|
+| [data/series.parquet](data/series.parquet) | One row per series, keyed by HLTV `match_id` |
+| [data/maps.parquet](data/maps.parquet) | One row per map, keyed by `map_uid` |
+| [data/rounds_analysis.parquet](data/rounds_analysis.parquet) | One row per donk round, keyed by `map_uid, real_round` |
+| [data/vod_maps.parquet](data/vod_maps.parquet) | Map-level broadcast links and navigation anchors |
+| [data/face_observations.jsonl](data/face_observations.jsonl) | Original frame observations with player-camera identity, quality and visible-action text |
+| [data/face_frame_samples.parquet](data/face_frame_samples.parquet) | Original sampled frames as timestamps, notes and links |
+| [data/face_round_labels.jsonl](data/face_round_labels.jsonl) | Original manually recorded event comparisons |
+| [data/face_event_pairs.parquet](data/face_event_pairs.parquet) | Event comparisons with Demo ticks and links to the sampled moments |
+| [data/face_series_progress.parquet](data/face_series_progress.parquet) | Coverage and timeline provenance by series |
+| [experiments/matched_2026-12-08](experiments/matched_2026-12-08) | Frozen sampling list, timed annotation records, analysis table and results |
+| [experiments/pilot_2026-12-08/results.json](experiments/pilot_2026-12-08/results.json) | Earlier exploratory analysis summary |
+| [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | Keys, endpoints, screening rules and missingness |
+
+The event rows in the matched batch use `window_id`. Join the two batches only after checking the round key, event tick and broadcast times for overlaps. Tables without eligible footage retain missing values for action change. Action codes describe visible features at the sampled times. Neither participant self-report nor a reference assessment was collected.
+
+## Reproduce the matched analysis
+
+Run from the root with Python 3.12. The script checks the frozen schedule hash and rebuilds the results from the reviewed timestamps and annotations.
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/analyze_matched_review.py --directory experiments/matched_2026-12-08
+```
+
+[中文实验记录](experiments/matched_2026-12-08/README.md)
+
+## Sources and use
+
+For research use, cite the upstream CS2 S-Tier Demos collections by zhangx1ang, the HLTV match pages, and the original organizer broadcasts. The upstream data terms specify noncommercial research and teaching. This archive contains derived tables, annotation text and broadcast time links. Source recordings and broadcast media are available through their respective rights holders and referenced sources. [Upstream mirror and citation](https://github.com/weyoung-open-lab/cs2-s-tier-demos) · [Upstream terms](https://github.com/weyoung-open-lab/cs2-s-tier-demos/blob/main/TERMS.md) · [ESL broadcast licensing](https://eslfaceitgroup.com/mediarights/)
+
+File hashes and row counts for the distributed data are in [manifest.json](manifest.json).
