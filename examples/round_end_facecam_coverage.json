@@ -1,34 +1,36 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 737,
-  "new_accepted_unique_images": 371,
+  "new_reviewed_candidates": 917,
+  "new_accepted_unique_images": 432,
   "review_status_counts": {
-    "accepted_manual": 378,
-    "no_verified_individual_camera": 38,
+    "accepted_manual": 439,
+    "no_verified_individual_camera": 45,
     "montage_crossfade": 3,
-    "different_player": 288,
+    "different_player": 392,
     "subtitles_obscure_facecam": 9,
     "monitor_obscures_face": 3,
-    "replay_noncontinuous": 18
+    "replay_noncontinuous": 20,
+    "player_controls_obscure_facecam": 3,
+    "face_partly_obscured": 3
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 204,
-    "after_round_end": 167
+    "before_round_end": 246,
+    "after_round_end": 186
   },
-  "new_rounds_with_images": 51,
-  "rounds_with_both_sides": 35,
-  "rounds_with_continuous_both_sides": 34,
+  "new_rounds_with_images": 55,
+  "rounds_with_both_sides": 37,
+  "rounds_with_continuous_both_sides": 36,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 286,
-    "post_round_closeup": 69,
-    "post_round_teamshot": 16
+    "gameplay_playercam": 335,
+    "post_round_closeup": 76,
+    "post_round_teamshot": 21
   },
   "new_images_by_mouth_signal": {
-    "unclear": 244,
-    "open": 37,
-    "no_obvious_opening": 90
+    "unclear": 264,
+    "open": 38,
+    "no_obvious_opening": 130
   },
   "duplicates_excluded": [
     "2373771_de_dust2_r2_0UGkrQ6scFc_3368p000",
@@ -39,7 +41,7 @@
     "2394888_de_mirage_r5_lx9UGUZxr-I_533p000",
     "2398756_de_anubis_r14_UTCvI0LwSbI_4956p000"
   ],
-  "combined_annotated_images": 523,
+  "combined_annotated_images": 584,
   "match_series_count": 97,
-  "missing_from_target": 9477
+  "missing_from_target": 9416
 }
