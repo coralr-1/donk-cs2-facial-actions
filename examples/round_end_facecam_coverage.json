@@ -1,45 +1,51 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 2883,
-  "new_accepted_unique_images": 1132,
+  "new_reviewed_candidates": 3458,
+  "new_accepted_unique_images": 1284,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 1233,
-    "face_partly_obscured": 34,
+    "accepted_manual": 1398,
+    "face_partly_obscured": 59,
     "no_verified_individual_camera": 183,
-    "player_viewport_changed_during_capture": 25,
+    "player_viewport_changed_during_capture": 31,
     "round_end_or_camera_transition": 2,
     "round_end_boundary_ambiguous": 1,
     "montage_crossfade": 6,
     "subtitles_obscure_facecam": 9,
     "static_portrait_or_audience": 6,
+    "different_player_or_no_verified_facecam": 320,
+    "overlapping_capture_checked_elsewhere": 24,
+    "audience_camera": 15,
+    "tactical_timeout_outside_sampling_window": 7,
+    "player_controls_visible": 7,
+    "round_end_playercam_fades_out": 6,
     "monitor_obscures_face": 18,
     "replay_noncontinuous": 75,
     "next_round_freeze_time": 5,
     "alternate_capture_higher_resolution_reviewed": 9
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 588,
-    "after_round_end": 544
+    "before_round_end": 626,
+    "after_round_end": 658
   },
-  "new_rounds_with_images": 77,
-  "rounds_with_both_sides": 51,
-  "rounds_with_continuous_both_sides": 50,
+  "new_rounds_with_images": 81,
+  "rounds_with_both_sides": 53,
+  "rounds_with_continuous_both_sides": 52,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 901,
-    "post_round_closeup": 148,
-    "post_round_teamshot": 83
+    "gameplay_playercam": 974,
+    "post_round_closeup": 201,
+    "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
-    "unclear": 708,
-    "open": 90,
-    "no_obvious_opening": 334
+    "unclear": 797,
+    "open": 133,
+    "no_obvious_opening": 354
   },
-  "dense_sequences": 19,
-  "dense_sequence_frame_references": 580,
+  "dense_sequences": 27,
+  "dense_sequence_frame_references": 745,
   "dense_sequences_with_at_least_11_each_side_same_playercam": 6,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
@@ -142,9 +148,22 @@
     "2370722_de_mirage_r17_sCdEw2uvXmU_2286p707",
     "2394977_de_dust2_r20_bTAESxrgHOI_2834p810",
     "2394977_de_dust2_r20_bTAESxrgHOI_2835p404",
-    "2394977_de_dust2_r20_bTAESxrgHOI_2836p197"
+    "2394977_de_dust2_r20_bTAESxrgHOI_2836p197",
+    "2376879_de_anubis_r28_GuhAzualkcg_new_g2-r28_37752p261",
+    "2376879_de_anubis_r28_GuhAzualkcg_new_g2-r28_37753p931",
+    "2376879_de_anubis_r28_GuhAzualkcg_new_g2-r28_37754p646",
+    "2376879_de_anubis_r28_GuhAzualkcg_new_g2-r28_37756p217",
+    "2376879_de_anubis_r28_GuhAzualkcg_new_g2-r28_37761p727",
+    "2382249_de_train_r20_zVJErtv8QuI_new_furia-r20_2813p477",
+    "2382249_de_train_r20_zVJErtv8QuI_new_furia-r20_2814p227",
+    "2382249_de_train_r20_zVJErtv8QuI_new_furia-r20_2815p744",
+    "2373779_de_vertigo_r20_kMuQS-qjC3o_new_heroic-r20_6039p233",
+    "2373779_de_vertigo_r20_kMuQS-qjC3o_new_heroic-r20_6039p711",
+    "2373779_de_vertigo_r20_kMuQS-qjC3o_new_heroic-r20_6040p731",
+    "2373779_de_vertigo_r20_kMuQS-qjC3o_new_heroic-r20_6041p217",
+    "2384153_de_ancient_r12_ic6xciKAVSA_new_vp-r12_17144p294"
   ],
-  "combined_annotated_images": 1284,
+  "combined_annotated_images": 1436,
   "match_series_count": 97,
-  "missing_from_target": 8716
+  "missing_from_target": 8564
 }
