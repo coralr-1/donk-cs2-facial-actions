@@ -1,5 +1,9 @@
 # donk CS2 facial-action observations
 
+**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-08as)**
+
+公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。浏览页支持按结算阶段、输赢、落后、口部动作和地图筛选，导出筛选结果 CSV，并从逐图时间跳到原转播。下载包含 JSONL、Parquet、字典和校验清单。
+
 A single-player observational research dataset covering 100 HLTV series, 246 maps and 5,399 Team Spirit rounds played by donk from 2024 to 2026. The release includes derived match and round metrics, public broadcast references and manual annotations of visible head and mouth actions.
 
 The original collection contains 346 frame observations, 203 frames with visible-action labels and 51 event comparisons. A second batch reviewed 75 mid-to-late-round, trailing, round-loss and engagement windows, including 34 matched event controls and 7 quiet-time controls. Seven windows were eligible for comparing visible actions. One case and its matched control were both eligible. The second batch supports a coverage analysis and a descriptive comparison of that pair.
