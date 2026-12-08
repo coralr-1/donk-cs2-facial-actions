@@ -1,6 +1,6 @@
 # 真人小窗与回合结算标注 · Round-end facecam annotations
 
-回合结算采集共有 245 张 donk 转播真人截图的逐图标注，含 130 张结算前与 115 张结算后。30 个回合两侧均有截图，其中 29 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
+回合结算采集共有 279 张 donk 转播真人截图的逐图标注，含 152 张结算前与 127 张结算后。30 个回合两侧均有截图，其中 29 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
 
 [逐帧索引 · JSONL](round_end_facecam.jsonl) · [覆盖统计](round_end_facecam_coverage.json)
 
@@ -14,10 +14,10 @@
 
 ## 学术研究剪辑中的回合前后
 
-PGL Astana 2025 决赛，Spirit 对 Astralis，Nuke R23。结算前比分 12:10，donk 具名小窗的口部无法判读。结算后特写可见双臂抬起、张口、牙齿和上扬的嘴角。36 张图均取自同一回合。原赛事转播由 PGL 制作，研究剪辑来自 NJU-LINK 的 AVSCapBench，数据集发布许可为 CC BY-NC-SA 4.0。 [研究剪辑 175](https://huggingface.co/datasets/NJU-LINK/AVSCapBench/blob/07103541b01018d5f3a0a7b2d42faf9390ee2237/videos/175.mp4) · [AVSCapBench 论文](https://arxiv.org/abs/2607.12820) · [原转播结算前](https://www.youtube.com/watch?v=Px3E0ffCtjg&t=5643s) · [原转播结算后](https://www.youtube.com/watch?v=Px3E0ffCtjg&t=5655s)
+PGL Astana 2025 决赛，Spirit 对 Astralis，Nuke R23。结算前比分 12:10，donk 具名小窗的口部无法判读。结算后特写可见双臂抬起、张口、牙齿和上扬的嘴角。两批共 70 张图，均取自同一回合。第二批取样点错开 0.25 秒，保留每帧的剪辑时间。原赛事转播由 PGL 制作，研究剪辑来自 NJU-LINK 的 AVSCapBench，数据集发布许可为 CC BY-NC-SA 4.0。 [研究剪辑 175](https://huggingface.co/datasets/NJU-LINK/AVSCapBench/blob/07103541b01018d5f3a0a7b2d42faf9390ee2237/videos/175.mp4) · [AVSCapBench 论文](https://arxiv.org/abs/2607.12820) · [原转播结算前](https://www.youtube.com/watch?v=Px3E0ffCtjg&t=5643s) · [原转播结算后](https://www.youtube.com/watch?v=Px3E0ffCtjg&t=5655s)
 
 For `edited_broadcast_clip` records, `source_clip_time_s` and `vod_s` refer to the clip timeline. The clip places a post-round shot before the gameplay. The round-end time bracket and time offset are null for these records. `source_verification_url` locates the corresponding round phase in the original broadcast.
 
 `before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes the gameplay playercam from a close-up shown immediately after the round. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. Where both sides establish a time bracket, the index includes the last reviewed time before and the first reviewed time after the round end. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations.
 
-The collection target is 10,000 images. The round-end index contains 245 unique frames in addition to 152 previously verified in-play images, for 397 images in the local archive. Images remain in the local research archive.
+The collection target is 10,000 images. The round-end index contains 279 unique frames in addition to 152 previously verified in-play images, for 431 images in the local archive. Images remain in the local research archive.
