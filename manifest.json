@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08aw",
+  "version": "2026-12-08ax",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "e4e9b383ee13b0377509c73b37d8e61a96ebed6d6599e464dd52d92b85b89f65",
-      "bytes": 6153
+      "sha256": "c163f670b3536d8282ff43bbbb890ef3b5031b94d983e0157353291dd63681cd",
+      "bytes": 6318
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -323,8 +323,8 @@
       "rows": 297
     },
     "docs/index.html": {
-      "sha256": "1426516c3f719391c8658e00faa9569f43235891c5fcd56be5239154d3f32b5a",
-      "bytes": 25357465
+      "sha256": "e7f2cf4c3c4afb78d4dcdcd94a1b5e034902533cb877fe546cb59cb3e631a240",
+      "bytes": 25357927
     },
     "docs/images/donk-real-still-annotations.png": {
       "sha256": "cb8560d185199c8245a3429401e4a6f392cbcb89d253f31524fa10257b111459",
@@ -360,6 +360,33 @@
       "sha256": "68848bcf455608c70644d4c4504623e4ea8530c2b461c51878214c1e1393acee",
       "bytes": 2017062,
       "rows": 5043
+    },
+    "docs/targeted-emotion.html": {
+      "sha256": "93242ea8503803a7de7b951ce258d7632e498e82a36e5822683547c5ddb44c50",
+      "bytes": 28827
+    },
+    "examples/targeted_emotion/README.md": {
+      "sha256": "9c9a4bf1ae3a9aa4f8dc62c21dbb81ba40a74cd8c3dce82ca1ee8a86bac8eed9",
+      "bytes": 3559
+    },
+    "examples/targeted_emotion/coverage.json": {
+      "sha256": "6a6966d6990f7a44ee94b53051fadc14dd31778c2915004033b8e602df65282d",
+      "bytes": 1187
+    },
+    "examples/targeted_emotion/episodes.jsonl": {
+      "sha256": "07cf57054f5e9c3a0316f98fe40b8b09780baf6abca74a31ceef722a3bf1d996",
+      "bytes": 17977,
+      "rows": 15
+    },
+    "examples/targeted_emotion/frames.jsonl": {
+      "sha256": "ea565b62ecb5f31927ce84b43ee68ccdc3527f7a73a681f205a39dd73e08466e",
+      "bytes": 110868,
+      "rows": 69
+    },
+    "examples/targeted_emotion/window_audit.jsonl": {
+      "sha256": "b42ac09805eced08a5049af335d438404fe97c0cf9e0b3c10bd202cb6b2b2c2e",
+      "bytes": 28105,
+      "rows": 95
     }
   }
 }
