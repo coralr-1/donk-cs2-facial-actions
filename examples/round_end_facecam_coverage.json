@@ -1,12 +1,12 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 13112,
-  "new_accepted_unique_images": 4689,
+  "new_reviewed_candidates": 13329,
+  "new_accepted_unique_images": 4896,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 5641,
+    "accepted_manual": 5850,
     "face_partly_obscured": 64,
     "no_verified_individual_camera": 183,
     "player_viewport_changed_during_capture": 31,
@@ -26,29 +26,29 @@
     "next_round_freeze_time": 5,
     "alternate_capture_higher_resolution_reviewed": 9,
     "different_player_transition_or_no_verified_facecam": 3788,
-    "hud_anchor_without_verified_donk_facecam": 12
+    "hud_anchor_without_verified_donk_facecam": 20
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 2983,
-    "after_round_end": 1706
+    "before_round_end": 3162,
+    "after_round_end": 1734
   },
-  "new_rounds_with_images": 141,
-  "rounds_with_both_sides": 90,
-  "rounds_with_continuous_both_sides": 89,
+  "new_rounds_with_images": 147,
+  "rounds_with_both_sides": 92,
+  "rounds_with_continuous_both_sides": 91,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 4379,
+    "gameplay_playercam": 4586,
     "post_round_closeup": 201,
     "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
-    "open": 381,
-    "unclear": 1574,
-    "no_obvious_opening": 2734
+    "open": 390,
+    "unclear": 1631,
+    "no_obvious_opening": 2875
   },
-  "dense_sequences": 130,
-  "dense_sequence_frame_references": 4893,
-  "dense_sequences_with_at_least_11_each_side_same_playercam": 42,
+  "dense_sequences": 136,
+  "dense_sequence_frame_references": 5100,
+  "dense_sequences_with_at_least_11_each_side_same_playercam": 43,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
     "2384153_de_ancient_r23_ic6xciKAVSA_18930p627",
@@ -1001,9 +1001,11 @@
     "2399751_de_cache_r1_Xd2g9rTfGYw_pts_85p202",
     "2399751_de_cache_r1_Xd2g9rTfGYw_pts_85p335",
     "2384156_de_nuke_r14_Cj4PI_L0C7I_pts_5828p267",
-    "2380053_de_dust2_r1_LlphHF_j52A_pts_100p226"
+    "2380053_de_dust2_r1_LlphHF_j52A_pts_100p226",
+    "2372739_de_ancient_r19_x4UNf8k__kk_pts_36499p550",
+    "2389640_de_dust2_r10_0EQLBOYgNaY_pts_1388p188"
   ],
-  "combined_annotated_images": 4841,
+  "combined_annotated_images": 5048,
   "match_series_count": 97,
-  "missing_from_target": 5159
+  "missing_from_target": 4952
 }
