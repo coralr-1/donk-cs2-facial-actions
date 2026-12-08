@@ -1,0 +1,136 @@
+{
+  "protocol": "face_and_round_context_v1",
+  "frames": 10258,
+  "labels": {
+    "excited": "激动",
+    "pleased": "愉快",
+    "relieved": "松了一口气",
+    "tense": "紧张",
+    "focused": "专注",
+    "composed": "平静",
+    "frustrated": "受挫",
+    "severe_frustration_candidate": "强烈挫败（疑似心态崩溃）",
+    "unknown": "证据不足"
+  },
+  "strength_labels": {
+    "convergent": "面部与情境线索一致",
+    "tentative": "低把握推断",
+    "insufficient": "证据不足"
+  },
+  "event_window_seconds_each_side": 5,
+  "by_label": {
+    "unknown": 5256,
+    "focused": 4268,
+    "composed": 610,
+    "tense": 62,
+    "excited": 44,
+    "pleased": 3,
+    "severe_frustration_candidate": 6,
+    "relieved": 9
+  },
+  "by_strength": {
+    "insufficient": 5256,
+    "tentative": 4949,
+    "convergent": 53
+  },
+  "by_alignment": {
+    "no_same_source_credentialed_anchor": 132,
+    "manual_event_interval": 897,
+    "same_round_hud_estimate": 9147,
+    "wide_alignment_interval": 12,
+    "edited_clip_no_kill_alignment": 70
+  },
+  "frames_with_nearby_kills": 8356,
+  "frames_with_confirmed_event_side": {
+    "before": 4229,
+    "after": 3038
+  },
+  "breakdown_candidate_episodes": 1,
+  "hud_to_manual_event_calibration": [
+    {
+      "video_id": "x4UNf8k__kk",
+      "map_uid": "2372739_de_ancient",
+      "real_round": 19,
+      "event_kind": "donk_last_kill",
+      "hud_minus_event_estimate_s": 0.222
+    },
+    {
+      "video_id": "0UGkrQ6scFc",
+      "map_uid": "2373771_de_dust2",
+      "real_round": 2,
+      "event_kind": "round_win_final_kill",
+      "hud_minus_event_estimate_s": 0.15
+    },
+    {
+      "video_id": "kMuQS-qjC3o",
+      "map_uid": "2373779_de_vertigo",
+      "real_round": 20,
+      "event_kind": "round_win_final_kill",
+      "hud_minus_event_estimate_s": 0.0
+    },
+    {
+      "video_id": "jMztxDDUOcg",
+      "map_uid": "2375356_de_ancient",
+      "real_round": 1,
+      "event_kind": "donk_death",
+      "hud_minus_event_estimate_s": 0.316
+    },
+    {
+      "video_id": "pgbESbkvZS4",
+      "map_uid": "2376877_de_anubis",
+      "real_round": 2,
+      "event_kind": "round_win_final_kill",
+      "hud_minus_event_estimate_s": -0.25
+    },
+    {
+      "video_id": "GuhAzualkcg",
+      "map_uid": "2376879_de_anubis",
+      "real_round": 6,
+      "event_kind": "donk_death",
+      "hud_minus_event_estimate_s": 0.809
+    },
+    {
+      "video_id": "_qDmzafiNDM",
+      "map_uid": "2378903_de_mirage",
+      "real_round": 13,
+      "event_kind": "round_win_final_kill",
+      "hud_minus_event_estimate_s": 1.044
+    },
+    {
+      "video_id": "Dc98p_8-rso",
+      "map_uid": "2380072_de_nuke",
+      "real_round": 2,
+      "event_kind": "round_win_final_kill",
+      "hud_minus_event_estimate_s": 0.329
+    },
+    {
+      "video_id": "BndocpduWU0",
+      "map_uid": "2394121_de_dust2",
+      "real_round": 4,
+      "event_kind": "donk_last_kill",
+      "hud_minus_event_estimate_s": 0.5
+    },
+    {
+      "video_id": "fmHU01rVThM",
+      "map_uid": "2395001_de_anubis",
+      "real_round": 11,
+      "event_kind": "donk_death",
+      "hud_minus_event_estimate_s": 0.182
+    },
+    {
+      "video_id": "5XRoifLuVvQ",
+      "map_uid": "2396021_de_dust2",
+      "real_round": 1,
+      "event_kind": "donk_death",
+      "hud_minus_event_estimate_s": -0.184
+    }
+  ],
+  "input_sha256": {
+    "rounds_analysis.parquet": "f105d95f48ef2d17e1a3534a306edd577b60315379adfb06c50b80a237b05418",
+    "events.parquet": "1a394424090f8c8ca5d8c318d7579a4df5362bc6585fe6bb994f449a8875c976",
+    "raw_kills.parquet": "68e4c2ccee199803239b9b110cd3c8092d5e863d175708868fffe13a8a8fa3f3",
+    "face_event_pairs.parquet": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
+    "round_facecam_scale/all_annotations.jsonl": "9e71316a23fc455d7fec7384a3f2a3e269813e8cd09935be043c5c41b41f8d54",
+    "round_facecam_scale/frame_affect_annotations.jsonl": "020e2e5287ac8c0505b752985e2fae09b689c4b0b8a9e6fdd9130d6e264bf991"
+  }
+}

@@ -1,17 +1,17 @@
 {
-  "version": "2026-12-08at",
+  "version": "2026-12-08au",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
       "bytes": 30
     },
     "DATA_DICTIONARY.md": {
-      "sha256": "1e113e915d8666f1eedc151c36479781ce1c46091242097f6e056591de7f5a67",
-      "bytes": 5844
+      "sha256": "06e361f37d7a4ca29126606ead1d67d4f13d0861b07689cca6a2d36082ac2e22",
+      "bytes": 7097
     },
     "README.md": {
-      "sha256": "689460c6048d6f3c6458b91673e2acbbc4f17ce8b32de545a7b2228d95e3ec3c",
-      "bytes": 6034
+      "sha256": "2f90a50bba0f63444ab6719080790e50feb1adb850ad6be0add18d0127c9110a",
+      "bytes": 6138
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -323,8 +323,8 @@
       "rows": 297
     },
     "docs/index.html": {
-      "sha256": "9d8cacbbe82ea279ea7c5101af5e1fd4ba430c5c47564969af0573479c90e755",
-      "bytes": 12736820
+      "sha256": "65486eb94d7383e96be4fb4836964ab1f6f4dc90c6eee329c91ba90d4a57f763",
+      "bytes": 22485224
     },
     "docs/images/donk-real-still-annotations.png": {
       "sha256": "cb8560d185199c8245a3429401e4a6f392cbcb89d253f31524fa10257b111459",
@@ -341,6 +341,19 @@
     "examples/frame_affect_annotations.jsonl": {
       "sha256": "020e2e5287ac8c0505b752985e2fae09b689c4b0b8a9e6fdd9130d6e264bf991",
       "bytes": 2878153,
+      "rows": 10258
+    },
+    "CONTEXT_EMOTIONS.md": {
+      "sha256": "79e239dcb18f502c4d413b66f5592e41a7fc16aedcc5e85238958695a1d2454d",
+      "bytes": 3694
+    },
+    "examples/contextual_emotion_coverage.json": {
+      "sha256": "baeafcbd2de1ce36d60dd98cc49a639fa7db9d1386ef520d1780fca86aec3c97",
+      "bytes": 3988
+    },
+    "examples/contextual_emotions.jsonl": {
+      "sha256": "de75f642c21a4dc902c605f56600455cda27b0d2f623b5e992a7f8002213a0ee",
+      "bytes": 10778488,
       "rows": 10258
     }
   }
