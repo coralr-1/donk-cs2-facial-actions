@@ -1,6 +1,6 @@
 # 真人小窗与回合结算标注 · Round-end facecam annotations
 
-回合结算采集共有 1,284 张 donk 转播真人截图的逐图标注，含 626 张结算前与 658 张结算后。53 个回合两侧均有截图，其中 52 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
+回合结算采集共有 1,876 张 donk 转播真人截图的逐图标注，含 998 张结算前与 878 张结算后。53 个回合两侧均有截图，其中 52 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
 
 [逐帧索引 · JSONL](round_end_facecam.jsonl) · [连续序列索引 · JSONL](round_end_sequences.jsonl) · [覆盖统计](round_end_facecam_coverage.json)
 
@@ -19,7 +19,15 @@
 
 ## 回合前后连续序列
 
-本批复核 8 个回合的 575 张候选图，新增 152 张，结算前 38 张、后 114 张。新增 8 个序列引用 165 张，其中 13 张引用此前已入库的近邻图。累计 27 个序列引用 745 张，6 个回合在同一具名小窗中结算前后各有至少 11 张。
+本批复核 16 个回合的 1,577 张原始转播帧，新增 592 张具名真人小窗。结算前 372 张、后 220 张。累计 43 个序列引用 1,455 张，其中 15 个序列在同一具名小窗中结算前后各有至少 11 张。
+
+| 回合 | 结算前 | 结算后 |
+|---|---|---|
+| MOUZ Ancient R7 | 8605.719 秒，Spirit 1:5，donk 58 HP，口部无法判读。[录像](https://www.youtube.com/watch?v=Kga4y3VD6n0&t=8605s) | 8605.853 秒，Spirit 1:6，donk 58 HP，口部无法判读。[录像](https://www.youtube.com/watch?v=Kga4y3VD6n0&t=8605s) |
+| TYLOO Anubis R20 | 3213.851 秒，Spirit 10:9，donk 39 HP，未见明显张口。[录像](https://www.youtube.com/watch?v=y1Le5Y_9IbI&t=3213s) | 3213.985 秒，比分变为 10:10，donk 0 HP，未见明显张口。[录像](https://www.youtube.com/watch?v=y1Le5Y_9IbI&t=3213s) |
+| Wildcard Nuke R21 | 6833.406 秒，Spirit 11:9，donk 100 HP，未见明显张口。[录像](https://www.youtube.com/watch?v=jMztxDDUOcg&t=6833s) | 6833.540 秒，转播显示炸弹引爆，随后 Wildcard 加一分，donk 小窗仍显示 100 HP。[录像](https://www.youtube.com/watch?v=jMztxDDUOcg&t=6833s) |
+
+上一批复核 8 个回合的 575 张候选图，新增 152 张，结算前 38 张、后 114 张。新增 8 个序列引用 165 张，其中 13 张引用此前已入库的近邻图。该批完成时有 27 个序列引用 745 张，6 个回合在同一具名小窗中结算前后各有至少 11 张。
 
 | 本批案例 | 结算前 | 结算后 |
 |---|---|---|
@@ -89,6 +97,6 @@ PGL Astana 2025 决赛，Spirit 对 Astralis，Nuke R23。结算前比分 12:10�
 
 For `edited_broadcast_clip` records, `source_clip_time_s` and `vod_s` refer to the clip timeline. The clip places a post-round shot before the gameplay. The round-end time bracket and time offset are null for these records. `source_verification_url` locates the corresponding round phase in the original broadcast.
 
-`before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes an in-game playercam, a post-round individual close-up, and a post-round team shot with a trackable donk face. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. The round-end time bracket uses reviewed before and after frames or independently observed HUD evidence. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations. For captured playback frames with `vod_capture_range_s`, the field brackets the screenshot between two player time readings. `vod_s` is the midpoint. The frame index and round-end bounds preserve gaps between the end of a round and the nearest usable player shot.
+`before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes an in-game playercam, a post-round individual close-up, and a post-round team shot with a trackable donk face. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. The round-end time bracket uses reviewed before and after frames or independently observed HUD evidence. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations. For captured playback frames with `vod_capture_range_s`, the field brackets the screenshot between two player time readings. `vod_s` is the midpoint. Decoded source frames carry the original presentation timestamp as the numerator and denominator in `source_video_pts`, plus the broadcast format in `source_video_format`. The frame index and round-end bounds preserve gaps between the end of a round and the nearest usable player shot.
 
-The collection target is 10,000 images. The round-end index contains 1,284 unique frames in addition to 152 previously verified in-play images, for 1,436 images in the local archive. Images remain in the local research archive.
+The collection target is 10,000 images. The round-end index contains 1,876 unique frames in addition to 152 previously verified in-play images, for 2,028 images in the local archive. Images remain in the local research archive.
