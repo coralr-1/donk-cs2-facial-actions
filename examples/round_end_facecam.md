@@ -1,6 +1,6 @@
 # 真人小窗与回合结算标注 · Round-end facecam annotations
 
-回合结算采集共有 873 张 donk 转播真人截图的逐图标注，含 477 张结算前与 396 张结算后。51 个回合两侧均有截图，其中 50 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
+回合结算采集共有 1,132 张 donk 转播真人截图的逐图标注，含 588 张结算前与 544 张结算后。51 个回合两侧均有截图，其中 50 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
 
 [逐帧索引 · JSONL](round_end_facecam.jsonl) · [连续序列索引 · JSONL](round_end_sequences.jsonl) · [覆盖统计](round_end_facecam_coverage.json)
 
@@ -19,7 +19,16 @@
 
 ## 回合前后连续序列
 
-复核 9 个回合的 407 张候选截图，新增 232 张。序列合计引用 282 张，其中 50 张来自既有逐图数据。每个回合按 `vod_s` 升序保存，镜头片段、采样间隔和复用情况见 `segment`、`sampling_gap_s` 和 `reused`。逐帧动作通过 `image_id` 连接逐帧索引。同一回合中的帧在分析时应按回合分组。
+追加 10 个回合，共复核 416 张候选图，新增 259 张。结算前 111 张、后 148 张。累计 19 个序列引用 580 张，6 个回合在同一具名小窗中结算前后各有至少 11 张。
+
+| 回合 | 结算前 | 结算后 |
+|---|---|---|
+| The Huns Dust2 R13 | 24 张。1481.909 秒，Spirit 7:5，donk 12 HP，口部无法判读。[录像](https://www.youtube.com/watch?v=BndocpduWU0&t=1481s) | 32 张。1482.537 秒，Spirit 8:5，同一小窗显示 12 HP。[录像](https://www.youtube.com/watch?v=BndocpduWU0&t=1482s) |
+| FaZe Mirage R14 | 13 张具名对战小窗，Spirit 5:8。[录像](https://www.youtube.com/watch?v=sCdEw2uvXmU&t=1866s) | 24 张同类小窗，Spirit 6:8，donk 63 HP。[录像](https://www.youtube.com/watch?v=sCdEw2uvXmU&t=1867s) |
+
+在 BLAST Open London 2025 对 FURIA、Liquid 与 G2 的三场小组赛中，已抽查的对战画面使用静态人像，某些暂停显示真实选手镜头。这三场仍待找到对战期间的合格画面。 [BLAST 赛事总表](https://blast.tv/cs/tournaments/open-2025-season-2/match) · [Liquid Maincast 第二图](https://www.youtube.com/watch?v=YSvMjtwSswI&t=168s) · [G2 PARI 俄语转播](https://www.youtube.com/watch?v=KHX9SmxMjKY&t=67s)
+
+上一批复核 9 个回合的 407 张候选截图，新增 232 张，序列引用 282 张。每个回合按 `vod_s` 升序保存，镜头片段、采样间隔和复用情况见 `segment`、`sampling_gap_s` 和 `reused`。逐帧动作通过 `image_id` 连接逐帧索引。同一回合中的帧在分析时应按回合分组。
 
 | 对手与回合 | 赛果 | 同一具名小窗的结算前 / 后 |
 |---|---|---|
@@ -72,4 +81,4 @@ For `edited_broadcast_clip` records, `source_clip_time_s` and `vod_s` refer to t
 
 `before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes an in-game playercam, a post-round individual close-up, and a post-round team shot with a trackable donk face. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. The round-end time bracket uses reviewed before and after frames or independently observed HUD evidence. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations. For captured playback frames with `vod_capture_range_s`, the field brackets the screenshot between two player time readings. `vod_s` is the midpoint. The frame index and round-end bounds preserve gaps between the end of a round and the nearest usable player shot.
 
-The collection target is 10,000 images. The round-end index contains 873 unique frames in addition to 152 previously verified in-play images, for 1,025 images in the local archive. Images remain in the local research archive.
+The collection target is 10,000 images. The round-end index contains 1,132 unique frames in addition to 152 previously verified in-play images, for 1,284 images in the local archive. Images remain in the local research archive.
