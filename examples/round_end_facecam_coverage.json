@@ -1,12 +1,12 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 20598,
-  "new_accepted_unique_images": 6841,
+  "new_reviewed_candidates": 22343,
+  "new_accepted_unique_images": 7078,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 9663,
+    "accepted_manual": 9900,
     "face_partly_obscured": 64,
     "no_verified_individual_camera": 183,
     "player_viewport_changed_during_capture": 31,
@@ -25,29 +25,29 @@
     "replay_noncontinuous": 75,
     "next_round_freeze_time": 5,
     "alternate_capture_higher_resolution_reviewed": 9,
-    "different_player_transition_or_no_verified_facecam": 7202,
-    "hud_anchor_without_verified_donk_facecam": 62
+    "different_player_transition_or_no_verified_facecam": 8692,
+    "hud_anchor_without_verified_donk_facecam": 80
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 4961,
-    "after_round_end": 1880
+    "before_round_end": 5179,
+    "after_round_end": 1899
   },
-  "new_rounds_with_images": 169,
-  "rounds_with_both_sides": 100,
-  "rounds_with_continuous_both_sides": 99,
+  "new_rounds_with_images": 179,
+  "rounds_with_both_sides": 101,
+  "rounds_with_continuous_both_sides": 100,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 6531,
+    "gameplay_playercam": 6768,
     "post_round_closeup": 201,
     "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
-    "open": 462,
-    "unclear": 1990,
-    "no_obvious_opening": 4389
+    "open": 474,
+    "unclear": 1999,
+    "no_obvious_opening": 4605
   },
-  "dense_sequences": 201,
-  "dense_sequence_frame_references": 8851,
+  "dense_sequences": 211,
+  "dense_sequence_frame_references": 9088,
   "dense_sequences_with_at_least_11_each_side_same_playercam": 59,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
@@ -2873,7 +2873,7 @@
     "2373779_de_vertigo_r1_kMuQS-qjC3o_expanded_pts_3488p917",
     "2373779_de_vertigo_r1_kMuQS-qjC3o_expanded_pts_3489p100"
   ],
-  "combined_annotated_images": 6993,
+  "combined_annotated_images": 7230,
   "match_series_count": 97,
-  "missing_from_target": 3007
+  "missing_from_target": 2770
 }
