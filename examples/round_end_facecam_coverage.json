@@ -1,0 +1,32 @@
+{
+  "target_unique_annotated_frames": 10000,
+  "earlier_in_play_images": 152,
+  "new_reviewed_candidates": 161,
+  "new_accepted_unique_images": 112,
+  "new_images_by_round_end_phase": {
+    "before_round_end": 57,
+    "after_round_end": 55
+  },
+  "rounds_with_both_sides": 21,
+  "new_images_by_camera_context": {
+    "gameplay_playercam": 102,
+    "post_round_closeup": 10
+  },
+  "new_images_by_mouth_signal": {
+    "unclear": 99,
+    "open": 9,
+    "no_obvious_opening": 4
+  },
+  "duplicates_excluded": [
+    "2373771_de_dust2_r2_0UGkrQ6scFc_3368p000",
+    "2375370_de_anubis_r5_uCL9b3LVSpc_5289p000",
+    "2375381_de_ancient_r2__rHMoGGOQrI_2795p000",
+    "2389659_de_anubis_r1_gjt8GM7yWyM_80p000",
+    "2391761_de_anubis_r7_YnPMPTu8Ypo_31759p000",
+    "2394888_de_mirage_r5_lx9UGUZxr-I_533p000",
+    "2398756_de_anubis_r14_UTCvI0LwSbI_4956p000"
+  ],
+  "combined_annotated_images": 264,
+  "match_series_count": 97,
+  "missing_from_target": 9736
+}
