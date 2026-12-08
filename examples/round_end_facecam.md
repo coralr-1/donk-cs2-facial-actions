@@ -1,6 +1,6 @@
 # 真人小窗与回合结算标注 · Round-end facecam annotations
 
-回合结算采集共有 3,699 张 donk 转播真人截图的逐图标注，含 2,282 张结算前与 1,417 张结算后。77 个回合两侧均有截图，其中 76 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
+回合结算采集共有 4,065 张 donk 转播真人截图的逐图标注，含 2,574 张结算前与 1,491 张结算后。80 个回合两侧均有截图，其中 79 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
 
 [逐帧索引 · JSONL](round_end_facecam.jsonl) · [连续序列索引 · JSONL](round_end_sequences.jsonl) · [覆盖统计](round_end_facecam_coverage.json)
 
@@ -18,6 +18,15 @@
 | ESL Pro League S20，Spirit–MIBR，Anubis R23 | 约 7923.881 秒，Spirit 10:12，donk 具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7923s) | 约 7924.564 秒，Spirit 追至 11:12，donk 100 HP，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7924s) |
 
 ## 回合前后连续序列
+
+第八批复核 9 个回合的 953 张原始转播候选图，新增 366 张具名真人小窗，结算前 292 张、后 74 张。Astralis Dust2 R1 同一小窗有结算前 37 张、后 17 张。MOUZ Dust2 R2 跨过比分更新的同一小窗前 12 张、后 19 张。
+
+| 回合 | 结算前 | 结算后 |
+|---|---|---|
+| MOUZ Dust2 R2 | 197.781 秒，Spirit 1:0，donk 29 HP，未见明显张口。[录像](https://www.youtube.com/watch?v=JqO4uSfsMxE&t=197s) | 199.516 秒，Spirit 2:0，donk 29 HP，可见张口及抬高下巴。[录像](https://www.youtube.com/watch?v=JqO4uSfsMxE&t=199s) |
+| TYLOO Anubis R10 | 1621.363 秒，Spirit 7:2，donk 25 HP，可见张口。[录像](https://www.youtube.com/watch?v=y1Le5Y_9IbI&t=1621s) | 1621.497 秒，Spirit 7:3，donk 25 HP，同一小窗可见张口。[录像](https://www.youtube.com/watch?v=y1Le5Y_9IbI&t=1621s) |
+
+当前 114 个序列引用 4,269 张，有 35 个序列达到同一小窗前后各至少 11 张。
 
 第七批复核 9 个回合的 1,013 张原始转播帧，新增 225 张具名真人小窗，结算前 151 张、后 74 张。MOUZ Dust2 R5 的同一小窗序列结算前 40 张、后 42 张，Eternal Fire Nuke R2 为 51 / 12 张。
 
@@ -148,4 +157,4 @@ For `edited_broadcast_clip` records, `source_clip_time_s` and `vod_s` refer to t
 
 `before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes an in-game playercam, a post-round individual close-up, and a post-round team shot with a trackable donk face. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. The round-end time bracket uses reviewed before and after frames or independently observed HUD evidence. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations. For captured playback frames with `vod_capture_range_s`, the field brackets the screenshot between two player time readings. `vod_s` is the midpoint. Decoded source frames carry the original presentation timestamp as the numerator and denominator in `source_video_pts`, plus the broadcast format in `source_video_format`. The frame index and round-end bounds preserve gaps between the end of a round and the nearest usable player shot.
 
-The collection target is 10,000 images. The round-end index contains 3,699 unique frames in addition to 152 previously verified in-play images, for 3,851 images in the local archive. Images remain in the local research archive.
+The collection target is 10,000 images. The round-end index contains 4,065 unique frames in addition to 152 previously verified in-play images, for 4,217 images in the local archive. Images remain in the local research archive.
