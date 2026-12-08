@@ -1,12 +1,12 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 6115,
-  "new_accepted_unique_images": 2190,
+  "new_reviewed_candidates": 7195,
+  "new_accepted_unique_images": 2618,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 2444,
+    "accepted_manual": 2874,
     "face_partly_obscured": 64,
     "no_verified_individual_camera": 183,
     "player_viewport_changed_during_capture": 31,
@@ -24,29 +24,30 @@
     "monitor_obscures_face": 18,
     "replay_noncontinuous": 75,
     "next_round_freeze_time": 5,
-    "alternate_capture_higher_resolution_reviewed": 9
+    "alternate_capture_higher_resolution_reviewed": 9,
+    "different_player_transition_or_no_verified_facecam": 650
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 1231,
-    "after_round_end": 959
+    "before_round_end": 1573,
+    "after_round_end": 1045
   },
-  "new_rounds_with_images": 90,
-  "rounds_with_both_sides": 58,
-  "rounds_with_continuous_both_sides": 57,
+  "new_rounds_with_images": 102,
+  "rounds_with_both_sides": 67,
+  "rounds_with_continuous_both_sides": 66,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 1880,
+    "gameplay_playercam": 2308,
     "post_round_closeup": 201,
     "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
-    "unclear": 1230,
-    "no_obvious_opening": 803,
-    "open": 157
+    "no_obvious_opening": 1133,
+    "unclear": 1283,
+    "open": 202
   },
-  "dense_sequences": 52,
-  "dense_sequence_frame_references": 1769,
-  "dense_sequences_with_at_least_11_each_side_same_playercam": 17,
+  "dense_sequences": 64,
+  "dense_sequence_frame_references": 2197,
+  "dense_sequences_with_at_least_11_each_side_same_playercam": 19,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
     "2384153_de_ancient_r23_ic6xciKAVSA_18930p627",
@@ -301,9 +302,11 @@
     "2375370_de_anubis_r23_uCL9b3LVSpc_pts_7927p304",
     "2375370_de_anubis_r23_uCL9b3LVSpc_pts_7927p438",
     "2375370_de_anubis_r23_uCL9b3LVSpc_pts_7927p572",
-    "2375370_de_anubis_r23_uCL9b3LVSpc_pts_7927p841"
+    "2375370_de_anubis_r23_uCL9b3LVSpc_pts_7927p841",
+    "2375356_de_ancient_r1_jMztxDDUOcg_pts_75p212",
+    "2395001_de_anubis_r11_fmHU01rVThM_pts_1460p347"
   ],
-  "combined_annotated_images": 2342,
+  "combined_annotated_images": 2770,
   "match_series_count": 97,
-  "missing_from_target": 7658
+  "missing_from_target": 7230
 }
