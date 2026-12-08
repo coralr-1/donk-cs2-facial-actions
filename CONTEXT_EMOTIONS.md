@@ -2,22 +2,27 @@
 
 10,258 张赛事转播截图各有具体情绪或表现状态标签。逐图保留可见面部线索、推断依据、支持度、同回合前后击杀和赛况。当前数据暂无选手情绪自评。
 
-[在线筛选](https://coralr-1.github.io/donk-cs2-facial-actions/) · [逐图推断 JSONL](examples/contextual_emotions.jsonl) · [覆盖和输入校验](examples/contextual_emotion_coverage.json) · [独立面部线索](AFFECT_LABELS.md)
+[在线筛选](https://coralr-1.github.io/donk-cs2-facial-actions/) · [逐图推断 JSONL](examples/contextual_emotions.jsonl) · [5,043 张逐图目视复核](examples/context_visual_reviews.jsonl) · [分类统计和输入校验](examples/contextual_emotion_coverage.json) · [独立面部线索](AFFECT_LABELS.md)
 
-| 推断 | 张数 | 判定依据 |
-|---|---:|---|
-| 激动 | 46 | 张口、笑容或抬手与个人击杀或赢分相符，含近邻辅助 |
-| 愉快 | 910 | 可见笑容，或仅按已赢分作很低把握推测 |
-| 松了一口气 | 102 | 曾有人数劣势且最终赢分，有无笑容影响支持度 |
-| 紧张 | 1,540 | 比分或人数压力，结合可见反应、近邻帧或单独赛况推测 |
-| 专注 | 6,629 | 存活小窗且无明显反应，或根据对战阶段推测 |
-| 平静 | 648 | 结算后无明显反应，或在个人已阵亡而回合持续时作很低把握推测 |
-| 受挫 | 377 | 截图前已阵亡或失分。缺直接面部支持时仅为赛况推测 |
-| 强烈挫败（疑似心态崩溃） | 6 | 连续出现遮额或遮眼，同时有个人阵亡、失分，以及此前连败或面对对方图点 |
+| 情绪分类 | 复核批次 · 原数量 | 复核批次 · 新数量 | 全库 · 新数量 |
+|---|---:|---:|---:|
+| 专注 | 2,170 | 3,405 | 7,864 |
+| 平静 | 18 | 1,168 | 1,798 |
+| 紧张 | 1,478 | 233 | 295 |
+| 愉快 | 907 | 135 | 138 |
+| 受挫 | 377 | 82 | 82 |
+| 激动 | 0 | 0 | 46 |
+| 松了一口气 | 93 | 20 | 29 |
+| 强烈挫败（疑似心态崩溃） | 0 | 0 | 6 |
+| 合计 | 5,043 | 5,043 | 10,258 |
 
-53 张的面部和情境线索一致，4,949 张为低把握推断，213 张由近邻帧辅助推测，5,043 张仅用赛况作很低把握估计。近邻推测使用同一镜头、同一结算阶段的相邻原始帧，各自相距不超过 0.6 秒，两侧已有标签相同且中间无跳过的候选帧。两侧截图编号可按 `image_id` 查阅。 [筛选仅赛况推测的记录](https://coralr-1.github.io/donk-cs2-facial-actions/?support=context_only)
+## 5,043 张逐图目视复核
 
-“疑似心态崩溃”是待复核的强烈反应筛查，要求同一连续镜头至少三张目视确认的遮额或遮眼，相邻观察不超过 0.45 秒，首末帧至少相差 0.55 秒。6 张来自同一片段。录像可用于复核动作和赛况，主观感受与心理支持需求仍未经评估。
+上一版 5,043 张仅用赛况推测。这次由 Codex 在 43 组按转播、地图回合、镜头和时间排好的真人裁脸图上逐张查看，复查了部分细微笑容与抬手片段的较大裁脸图和邻帧，再按观察和赛况重算情绪标签。4,926 张有同镜头 1.2 秒内的前帧或后帧，其中 4,509 张两侧都有。117 张缺可用同镜头近邻。每张保留回合前比分、人数劣势、结算前后、击杀记录、原标签、观察代码、相邻截图编号和裁脸哈希。
+
+目视记录分为未见明显变化 3,403 张、张口或口型变化 662 张、头部或视线转向 142 张、抿嘴或唇部收紧 91 张、手或手臂动作 48 张、可见笑容 8 张、画面受限 689 张。每张记录最明确的一项观察。张口或头部转向的情绪方向可不明确。面部或动作线索可判读的 4,354 张按线索重新推断，689 张因遮挡、裁切或画质问题沿用低把握赛况标签。总体有 2,389 张改类，2,654 张保留原类别。
+
+稳态小窗结合对战阶段可推断专注。已结算而无清楚情绪方向时推断平静。结算前面对明确赛况压力且可见抿嘴或口型变化时推断紧张。阵亡后见到手部动作，或阵亡及输分后可见唇部收紧时推断受挫。笑容可支持愉快，曾有人数劣势后赢分且同帧可见笑容时可推断松了一口气。6 张强烈挫败筛查仍来自同一片段，满足持续遮额、个人阵亡、回合告负和连败或对手图点等条件，供复核可见反应。选手的主观情绪和支持需求未经评估。
 
 ## 时间对齐
 
@@ -25,7 +30,9 @@
 
 ## 实战原转播复核
 
-- **对 Falcons · Anubis 第 3 回合**。Spirit 2:0 领先，画面显示 donk 的对战小窗。面部细节不足，以对战阶段作“专注”的很低把握推测。 [逐图标注](https://coralr-1.github.io/donk-cs2-facial-actions/?image=2369506-anubis-r03-348)
+- **对 Falcons · Anubis 第 3 回合**。Spirit 2:0 领先，画面显示 donk 的对战小窗。逐帧复核未见明显表情变化，结合对战阶段仍标为专注。 [逐图标注](https://coralr-1.github.io/donk-cs2-facial-actions/?image=2369506-anubis-r03-348)
+- **对 FaZe · Nuke 第 4 回合**。donk 击杀 broky 和 ropz 后赢分。真人小窗可见口型变化，笑容证据不足，从愉快改标为平静。 [复核标注](https://coralr-1.github.io/donk-cs2-facial-actions/?image=2369507_de_nuke_r4_bsnsszAV0p4_pts_369p444) · [原转播](https://www.youtube.com/watch?v=bsnsszAV0p4&t=369s)
+- **对 Astralis · Dust2 第 1 回合**。donk 被 stavn 击杀后失分，随后具名小窗可见他抬手触额。保留受挫标签并增加动作证据。 [复核标注](https://coralr-1.github.io/donk-cs2-facial-actions/?image=2382233_de_dust2_r1_FXfmhitoqMI_pts_100p584) · [原转播](https://www.youtube.com/watch?v=FXfmhitoqMI&t=100s)
 - **对 G2 · Anubis 第 28 回合**。Spirit 加时从 13:14 变为 13:15，连续第三回合失分。donk 被 malbsMd 击杀后，具名小窗连续可见手遮额或遮眼。6 张截图对应同一片段，属于待复核的强烈挫败反应。 [筛查标注](https://coralr-1.github.io/donk-cs2-facial-actions/?emotion=severe_frustration_candidate) · [原转播](https://www.youtube.com/watch?v=GuhAzualkcg&t=37757s)
 - **对 FURIA · Mirage 第 9 回合**。Spirit 在 2:6 落后时，donk 击杀 molodoy 并赢分，随后张口和抬手，HUD 显示 11 HP，标为激动。 [逐图标注](https://coralr-1.github.io/donk-cs2-facial-actions/?emotion=excited&image=2389663_de_mirage_r9_JUQ92xiQsC4_temporal_midpoints_pts_1173p456) · [原转播](https://www.youtube.com/watch?v=JUQ92xiQsC4&t=1173s)
 

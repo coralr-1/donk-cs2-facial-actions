@@ -1,5 +1,5 @@
 {
-  "protocol": "face_and_round_context_v2",
+  "protocol": "face_and_round_context_v3",
   "frames": 10258,
   "labels": {
     "excited": "激动",
@@ -15,21 +15,24 @@
     "convergent": "面部与情境线索一致",
     "tentative": "低把握推断",
     "sequence_supported": "近邻帧辅助推测",
-    "context_only": "仅赛况推测 · 很低把握"
+    "context_only": "仅赛况推测 · 很低把握",
+    "visual_rechecked": "已逐图目视复核 · 推断",
+    "visual_review_limited": "已逐图目视复核 · 画面受限，沿用赛况推测"
   },
   "event_window_seconds_each_side": 5,
   "by_label": {
-    "focused": 6629,
-    "tense": 1540,
-    "pleased": 910,
-    "composed": 648,
-    "frustrated": 377,
+    "focused": 7864,
+    "tense": 295,
+    "composed": 1798,
+    "frustrated": 82,
+    "pleased": 138,
     "excited": 46,
     "severe_frustration_candidate": 6,
-    "relieved": 102
+    "relieved": 29
   },
   "by_strength": {
-    "context_only": 5043,
+    "visual_rechecked": 4354,
+    "visual_review_limited": 689,
     "tentative": 4949,
     "sequence_supported": 213,
     "convergent": 53
@@ -47,6 +50,108 @@
     "after": 3038
   },
   "breakdown_candidate_episodes": 1,
+  "visual_review": {
+    "frames_reviewed": 5043,
+    "by_label_before": {
+      "focused": 2170,
+      "tense": 1478,
+      "pleased": 907,
+      "frustrated": 377,
+      "composed": 18,
+      "relieved": 93
+    },
+    "by_label_after": {
+      "focused": 3405,
+      "tense": 233,
+      "composed": 1168,
+      "frustrated": 82,
+      "pleased": 135,
+      "relieved": 20
+    },
+    "frames_changed_label": 2389,
+    "by_observation": {
+      "no_distinct_visible_change": 3403,
+      "visible_mouth_opening": 662,
+      "visible_lip_compression": 91,
+      "view_limited": 689,
+      "visible_head_or_gaze_shift": 142,
+      "visible_smile": 8,
+      "visible_hand_or_arm_action": 48
+    },
+    "observation_labels": {
+      "no_distinct_visible_change": "未见明显表情变化",
+      "visible_mouth_opening": "可见张口或口型变化",
+      "visible_lip_compression": "可见抿嘴或唇部收紧",
+      "visible_head_or_gaze_shift": "可见头部或视线转向",
+      "visible_hand_or_arm_action": "可见手或手臂动作",
+      "visible_smile": "可见笑容",
+      "view_limited": "模糊、遮挡或裁切限制判读"
+    },
+    "frames_with_adjacent_reference": 4926,
+    "frames_with_both_adjacent_references": 4509,
+    "label_transitions": [
+      {
+        "before": "composed",
+        "after": "composed",
+        "frames": 18
+      },
+      {
+        "before": "focused",
+        "after": "focused",
+        "frames": 2168
+      },
+      {
+        "before": "focused",
+        "after": "pleased",
+        "frames": 2
+      },
+      {
+        "before": "frustrated",
+        "after": "composed",
+        "frames": 295
+      },
+      {
+        "before": "frustrated",
+        "after": "frustrated",
+        "frames": 82
+      },
+      {
+        "before": "pleased",
+        "after": "composed",
+        "frames": 774
+      },
+      {
+        "before": "pleased",
+        "after": "pleased",
+        "frames": 133
+      },
+      {
+        "before": "relieved",
+        "after": "composed",
+        "frames": 73
+      },
+      {
+        "before": "relieved",
+        "after": "relieved",
+        "frames": 20
+      },
+      {
+        "before": "tense",
+        "after": "composed",
+        "frames": 8
+      },
+      {
+        "before": "tense",
+        "after": "focused",
+        "frames": 1237
+      },
+      {
+        "before": "tense",
+        "after": "tense",
+        "frames": 233
+      }
+    ]
+  },
   "hud_to_manual_event_calibration": [
     {
       "video_id": "x4UNf8k__kk",
@@ -133,6 +238,7 @@
     "face_event_pairs.parquet": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
     "round_facecam_scale/all_annotations.jsonl": "9e71316a23fc455d7fec7384a3f2a3e269813e8cd09935be043c5c41b41f8d54",
     "round_facecam_scale/frame_affect_annotations.jsonl": "020e2e5287ac8c0505b752985e2fae09b689c4b0b8a9e6fdd9130d6e264bf991",
-    "round_facecam_scale/round_end_sequences.jsonl": "4e0a00f8b3ca0139e423a279dec76a221ebd2e1823a56e53a5e6b76b9e458f5d"
+    "round_facecam_scale/round_end_sequences.jsonl": "4e0a00f8b3ca0139e423a279dec76a221ebd2e1823a56e53a5e6b76b9e458f5d",
+    "round_facecam_scale/context_visual_reviews.jsonl": "68848bcf455608c70644d4c4504623e4ea8530c2b461c51878214c1e1393acee"
   }
 }

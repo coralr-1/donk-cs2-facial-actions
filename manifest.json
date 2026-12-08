@@ -1,16 +1,16 @@
 {
-  "version": "2026-12-08av",
+  "version": "2026-12-08aw",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
       "bytes": 30
     },
     "DATA_DICTIONARY.md": {
-      "sha256": "3b2a313370d60e99e1307ad67b7011fea46a1d58ee25491d7c48a954bd516d9d",
-      "bytes": 7378
+      "sha256": "71610c4269ee5aa08495076966fb616cfc04059757347cb1f771b4dae07922e1",
+      "bytes": 7768
     },
     "README.md": {
-      "sha256": "4e62d2aa00b94633d8116a899f6e03746579846a2aa5c44ef0ef2a07f8c5c687",
+      "sha256": "e4e9b383ee13b0377509c73b37d8e61a96ebed6d6599e464dd52d92b85b89f65",
       "bytes": 6153
     },
     "data/face_event_pairs.parquet": {
@@ -323,8 +323,8 @@
       "rows": 297
     },
     "docs/index.html": {
-      "sha256": "0d54bd4eaee4db9362002d5171f45bbd7f75a4b8c39097c9d3eb008d42793349",
-      "bytes": 23027951
+      "sha256": "1426516c3f719391c8658e00faa9569f43235891c5fcd56be5239154d3f32b5a",
+      "bytes": 25357465
     },
     "docs/images/donk-real-still-annotations.png": {
       "sha256": "cb8560d185199c8245a3429401e4a6f392cbcb89d253f31524fa10257b111459",
@@ -344,17 +344,22 @@
       "rows": 10258
     },
     "CONTEXT_EMOTIONS.md": {
-      "sha256": "9219b3edbcd211e574cbcaf1cda5666ce0314306f614d3c53349e41527f2025c",
-      "bytes": 4371
+      "sha256": "2303500e093ddb22ff1d69c55a24f53397b6387ca8384ac3a02281bdfe244d48",
+      "bytes": 5576
     },
     "examples/contextual_emotion_coverage.json": {
-      "sha256": "0fb6a5bf44cdd3154bb46720dd1d4d51987ac04358d9117b1f03f7211bd34e07",
-      "bytes": 4187
+      "sha256": "880b9a681af938f97d389fee406a1634708d7882067362b85f45b590b4556cb5",
+      "bytes": 6934
     },
     "examples/contextual_emotions.jsonl": {
-      "sha256": "f3dc6eab24a74a1db28f2204a1b2296be446dc9f55dc5a9fa401f07104607334",
-      "bytes": 11319096,
+      "sha256": "5e73fe44a381cb6fe08a7cd2dc471747ea48c533897e07cfb8587ea903799048",
+      "bytes": 13644448,
       "rows": 10258
+    },
+    "examples/context_visual_reviews.jsonl": {
+      "sha256": "68848bcf455608c70644d4c4504623e4ea8530c2b461c51878214c1e1393acee",
+      "bytes": 2017062,
+      "rows": 5043
     }
   }
 }
