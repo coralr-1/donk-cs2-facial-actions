@@ -1,12 +1,12 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 13768,
-  "new_accepted_unique_images": 5325,
+  "new_reviewed_candidates": 14026,
+  "new_accepted_unique_images": 5561,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 6279,
+    "accepted_manual": 6517,
     "face_partly_obscured": 64,
     "no_verified_individual_camera": 183,
     "player_viewport_changed_during_capture": 31,
@@ -26,28 +26,28 @@
     "next_round_freeze_time": 5,
     "alternate_capture_higher_resolution_reviewed": 9,
     "different_player_transition_or_no_verified_facecam": 3788,
-    "hud_anchor_without_verified_donk_facecam": 30
+    "hud_anchor_without_verified_donk_facecam": 50
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 3476,
-    "after_round_end": 1849
+    "before_round_end": 3707,
+    "after_round_end": 1854
   },
-  "new_rounds_with_images": 159,
+  "new_rounds_with_images": 169,
   "rounds_with_both_sides": 100,
   "rounds_with_continuous_both_sides": 99,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 5015,
+    "gameplay_playercam": 5251,
     "post_round_closeup": 201,
     "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
-    "open": 423,
-    "unclear": 1813,
-    "no_obvious_opening": 3089
+    "open": 437,
+    "unclear": 1821,
+    "no_obvious_opening": 3303
   },
-  "dense_sequences": 148,
-  "dense_sequence_frame_references": 5529,
+  "dense_sequences": 158,
+  "dense_sequence_frame_references": 5765,
   "dense_sequences_with_at_least_11_each_side_same_playercam": 47,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
@@ -1003,9 +1003,11 @@
     "2384156_de_nuke_r14_Cj4PI_L0C7I_pts_5828p267",
     "2380053_de_dust2_r1_LlphHF_j52A_pts_100p226",
     "2372739_de_ancient_r19_x4UNf8k__kk_pts_36499p550",
-    "2389640_de_dust2_r10_0EQLBOYgNaY_pts_1388p188"
+    "2389640_de_dust2_r10_0EQLBOYgNaY_pts_1388p188",
+    "2387408_de_dust2_r9_g0dV-0z2CXQ_pts_1111p160",
+    "2387408_de_dust2_r9_g0dV-0z2CXQ_pts_1111p294"
   ],
-  "combined_annotated_images": 5477,
+  "combined_annotated_images": 5713,
   "match_series_count": 97,
-  "missing_from_target": 4523
+  "missing_from_target": 4287
 }
