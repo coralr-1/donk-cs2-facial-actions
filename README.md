@@ -8,7 +8,7 @@ The round-end follow-up records 28 newly reviewed windows and 12 eligible pre/po
 
 The [same-half survivor cohort](experiments/same_half_survivor_2026-12-08/README.md) adds 29 newly reviewed windows. Its fixed queue yielded two complete loss–win sets matched by map, half, side and trailing status; donk survives both events. Six windows have eligible action labels. The analysis reports coverage and descriptive results.
 
-[实战标注案例 · In-play facecam examples](examples/annotation_cases.md) documents 25 reviewed engagement pairs. The [per-frame index](examples/in_play_facecam.jsonl) contains 132 entries, with 131 strict in-play records from 88 series.
+[实战标注案例 · In-play facecam examples](examples/annotation_cases.md) documents 29 reviewed engagement pairs. The [per-frame index](examples/in_play_facecam.jsonl) contains 153 entries, with 152 strict in-play records from 97 series.
 
 ## Data
 

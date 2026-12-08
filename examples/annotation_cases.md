@@ -2,7 +2,7 @@
 
 ## 对战中真人画面
 
-当前从 88 个系列赛的官方比赛转播核验了 131 张严格实战帧和 25 组可确认的交火前后帧。严格实战帧同时具备 DONK 真人小窗、donk 存活和至少一位对手存活。所有链接直达官方播放器。
+在原定 100 场中，已从 97 场官方赛事转播核验 152 张严格实战帧和 29 组可确认的交火前后帧。严格实战帧同时具备 DONK 真人小窗、donk 存活和至少一位对手存活。所有链接直达官方播放器。 [场次覆盖和缺失审核](in_play_coverage.json)
 
 | 对局 | 交火 | 前帧 | 后帧 | 后帧画面证据 |
 |---|---|---|---|---|
@@ -13,17 +13,20 @@
 | BLAST Premier Spring Final 2024 · vitality · R10 | zywoo | [4833.090 秒](https://www.youtube.com/watch?v=Y20uOd_XvWw&t=4833s) | [4835.035 秒](https://www.youtube.com/watch?v=Y20uOd_XvWw&t=4835s) | donk 击杀 ZywOo 后，回合尚未结束。 |
 | Intel Extreme Masters Cologne 2024 · the-mongolz · R8 | mongolz_double | [880.202 秒](https://www.youtube.com/watch?v=VpJpO50_ICc&t=880s) | [882.203 秒](https://www.youtube.com/watch?v=VpJpO50_ICc&t=882s) | 击杀栏显示 donk 连续两杀，4v2。 |
 | ESL Pro League Season 20 · mibr · R5 | mibr_next_kill | [5288.194 秒](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=5288s) | [5289.199 秒](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=5289s) | 约 0:34，击杀栏新增 donk 击杀，MIBR 仍有 exit。 |
+| ESL Pro League Season 20 · the-mongolz · R2 | senzu | [174.198 秒](https://www.youtube.com/watch?v=nGCUNgIZXMk&t=174s) | [177.208 秒](https://www.youtube.com/watch?v=nGCUNgIZXMk&t=177s) | 击杀栏显示 donk 击杀 Senzu，当前 5v3，donk 51 HP。 |
 | ESL Pro League Season 20 · imperial · R3 | noway | [241.205 秒](https://www.youtube.com/watch?v=tAcYfSP7X0o&t=241s) | [243.197 秒](https://www.youtube.com/watch?v=tAcYfSP7X0o&t=243s) | 击杀栏显示 donk 击杀 noway，Imperial 仍有 3 人。 |
 | ESL Pro League Season 20 · natus-vincere · R11 | navi_next_kill | [1420.425 秒](https://www.youtube.com/watch?v=nrBsKtLoQko&t=1420s) | [1423.223 秒](https://www.youtube.com/watch?v=nrBsKtLoQko&t=1423s) | 击杀栏出现 donk 新击杀，存活人数变为 3v4。 |
 | BLAST Premier Fall Final 2024 · astralis · R12 | staehr | [28682.246 秒](https://www.youtube.com/watch?v=ZblrsfZiIYk&t=28682s) | [28684.077 秒](https://www.youtube.com/watch?v=ZblrsfZiIYk&t=28684s) | 击杀栏新增 donk 对 Staehr 的击杀，对手仍有活人。 |
 | BLAST Premier World Final 2024 · faze · R2 | 击杀 broky 前后 | [14160.677 秒](https://www.youtube.com/watch?v=U6rj27ZUi8I&t=14160s) | [14163.014 秒](https://www.youtube.com/watch?v=U6rj27ZUi8I&t=14163s) | 回合剩 0:27，击杀栏显示 donk 击杀 broky，对手仍存活。 |
 | BLAST Rivals Spring 2025 · wildcard · R9 | stanislaw | [10683.258 秒](https://www.youtube.com/watch?v=Qj2xJhh0ph0&t=10683s) | [10685.035 秒](https://www.youtube.com/watch?v=Qj2xJhh0ph0&t=10685s) | 击杀栏显示 donk 击杀 stanislaw，donk 77 HP。 |
+| PGL Astana 2025 · ninjas-in-pyjamas · R2 | snappi | [141.245 秒](https://www.youtube.com/watch?v=ke2a8MIZ9oM&t=141s) | [143.246 秒](https://www.youtube.com/watch?v=ke2a8MIZ9oM&t=143s) | 击杀栏出现 donk 对 Snappi 的击杀，NIP 仍有活人，donk 98 HP。 |
 | PGL Astana 2025 · furia · R1 | kscerato | [5738.072 秒](https://www.youtube.com/watch?v=zVJErtv8QuI&t=5738s) | [5740.271 秒](https://www.youtube.com/watch?v=zVJErtv8QuI&t=5740s) | 剩 1:26，donk 击杀 KSCERATO，双方仍存活。 |
 | BLAST tv Austin Major 2025 · mouz · R2 | 击杀 xertioN 前后 | [5710.000 秒](https://www.youtube.com/watch?v=w6nw37lnFbQ&t=5710s) | [5712.005 秒](https://www.youtube.com/watch?v=w6nw37lnFbQ&t=5712s) | 回合剩 0:22，击杀栏显示 donk 击杀 xertioN，Spinx 仍存活。 |
 | Intel Extreme Masters Cologne 2025 · aurora · R2 | aurora_next_kill | [3604.197 秒](https://www.youtube.com/watch?v=V2Ak38lbthA&t=3604s) | [3606.200 秒](https://www.youtube.com/watch?v=V2Ak38lbthA&t=3606s) | 约 1:25，donk 新击杀后对手仍有 2 人。 |
 | BLAST Bounty Fall 2025 · virtus-pro · R2 | icy | [16056.065 秒](https://www.youtube.com/watch?v=ic6xciKAVSA&t=16056s) | [16058.204 秒](https://www.youtube.com/watch?v=ic6xciKAVSA&t=16058s) | 击杀栏显示 donk 击杀 ICY，donk 14 HP，FL1T 等仍存活。 |
 | BLAST Bounty Fall 2025 · the-mongolz · R14 | mzinho | [5826.069 秒](https://www.youtube.com/watch?v=Cj4PI_L0C7I&t=5826s) | [5828.241 秒](https://www.youtube.com/watch?v=Cj4PI_L0C7I&t=5828s) | mzinho 掉至 0 并进击杀栏，仍有 Senzu 存活。 |
 | Intel Extreme Masters Chengdu 2025 · the-mongolz · R9 | mongolz_dust2_next | [1109.287 秒](https://www.youtube.com/watch?v=g0dV-0z2CXQ&t=1109s) | [1111.234 秒](https://www.youtube.com/watch?v=g0dV-0z2CXQ&t=1111s) | 击杀栏出现 donk 击杀，2v2，donk 95 HP。 |
+| BLAST Rivals Fall 2025 · falcons · R12 | monesy | [18336.280 秒](https://www.youtube.com/watch?v=VAgXTXUNvJI&t=18336s) | [18339.254 秒](https://www.youtube.com/watch?v=VAgXTXUNvJI&t=18339s) | 同回合约 1:12，击杀栏显示 donk 击杀 m0NESY，Falcons 还有多名选手。 |
 | BLAST Rivals Fall 2025 · vitality · R24 | 后续击杀前后 | [3560.002 秒](https://www.youtube.com/watch?v=ShaapH9gQZY&t=3560s) | [3561.556 秒](https://www.youtube.com/watch?v=ShaapH9gQZY&t=3561s) | 回合剩 0:27，击杀栏增加 ZywOo 和 mezii，Vitality 仍有活人。 |
 | StarLadder Budapest Major 2025 · mouz · R1 | brollan | [57.045 秒](https://www.youtube.com/watch?v=ypJVv5KmfdA&t=57s) | [59.233 秒](https://www.youtube.com/watch?v=ypJVv5KmfdA&t=59s) | donk 击杀 Brollan，仍有 MOUZ 选手存活，donk 37 HP。 |
 | BLAST Bounty Winter 2026 · parivision · R2 | jame | [14172.046 秒](https://www.youtube.com/watch?v=dDb1xDAgi30&t=14172s) | [14173.271 秒](https://www.youtube.com/watch?v=dDb1xDAgi30&t=14173s) | 击杀栏显示 donk 击杀 Jame，PARIVISION 仍有活人。 |
@@ -31,8 +34,9 @@
 | BLAST Open Spring 2026 · 9z · R1 | dgt | [73.214 秒](https://www.youtube.com/watch?v=1Wca4z5ELmk&t=73s) | [74.227 秒](https://www.youtube.com/watch?v=1Wca4z5ELmk&t=74s) | 击杀栏新增 donk 对 dgt 的击杀，9z 尚有两名选手。 |
 | Intel Extreme Masters Rio 2026 · red-canids · R5 | 击杀 drop 前后 | [3728.572 秒](https://www.youtube.com/watch?v=8UuPdGKJACk&t=3728s) | [3729.557 秒](https://www.youtube.com/watch?v=8UuPdGKJACk&t=3729s) | 回合剩 1:32，击杀栏已显示 donk 击杀 drop，HUD 为 4v3。 |
 | ESL Pro League Season 24 · parivision · R1 | parivision_next | [3549.245 秒](https://www.youtube.com/watch?v=LcMDVOtgvdk&t=3549s) | [3551.251 秒](https://www.youtube.com/watch?v=LcMDVOtgvdk&t=3551s) | 击杀栏更新，5v3；donk 仍在开火。 |
+| PGL Masters Bucharest 2026 · mouz · R2 | xertion | [177.278 秒](https://www.youtube.com/watch?v=urtM5q6WVYo&t=177s) | [179.229 秒](https://www.youtube.com/watch?v=urtM5q6WVYo&t=179s) | 击杀栏增加 donk 对 xertioN 的击杀，MOUZ 仍有活人。 |
 
-[逐图索引 JSONL](in_play_facecam.jsonl)记录 132 张标注及其比赛、回合、脸框、可见动作与官方录像时间。公开索引保留 1 张边界帧并以字段区分。截图、脸部裁图和带框图片保存在本地项目。
+[逐图索引 JSONL](in_play_facecam.jsonl)记录 153 张标注及其比赛、回合、脸框、可见动作与官方录像时间。公开索引保留 1 张边界帧并以字段区分。截图、脸部裁图和带框图片保存在本地项目。
 
 ## 比赛回合前后标注
 

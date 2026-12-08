@@ -1,0 +1,61 @@
+{
+  "target_series": 100,
+  "series_with_strict_images": 97,
+  "strict_image_count": 152,
+  "boundary_image_count": 1,
+  "series_with_two_or_more_strict_images": 49,
+  "verified_engagement_pairs": 29,
+  "series_with_verified_engagement_pairs": 29,
+  "missing_source_reviews": [
+    {
+      "match_id": "2384847",
+      "status": "static_portraits_in_reviewed_live_windows",
+      "opponent": "furia",
+      "video_id": "yg_-JmRxJLY",
+      "live_review_times_s": [
+        50,
+        824,
+        1080
+      ],
+      "pause_reference_s": [
+        1016,
+        1017
+      ],
+      "source_url": "https://www.youtube.com/watch?v=yg_-JmRxJLY&t=1080s"
+    },
+    {
+      "match_id": "2384848",
+      "status": "static_portraits_in_reviewed_live_windows",
+      "opponent": "liquid",
+      "video_id": "qaAzoDAOwVc",
+      "live_review_times_s": [
+        62,
+        1042,
+        1058
+      ],
+      "pause_reference_s": [
+        1014,
+        1020,
+        1521
+      ],
+      "source_url": "https://www.youtube.com/watch?v=qaAzoDAOwVc&t=1042s"
+    },
+    {
+      "match_id": "2384851",
+      "status": "static_portraits_in_reviewed_live_windows",
+      "opponent": "g2",
+      "video_id": "0ZEfIRxjRBU",
+      "live_review_times_s": [
+        50,
+        907,
+        1076,
+        1090
+      ],
+      "pause_reference_s": [
+        1010,
+        1016
+      ],
+      "source_url": "https://www.youtube.com/watch?v=0ZEfIRxjRBU&t=1076s"
+    }
+  ]
+}
