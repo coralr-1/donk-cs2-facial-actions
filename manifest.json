@@ -1,17 +1,17 @@
 {
-  "version": "2026-12-08au",
+  "version": "2026-12-08av",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
       "bytes": 30
     },
     "DATA_DICTIONARY.md": {
-      "sha256": "06e361f37d7a4ca29126606ead1d67d4f13d0861b07689cca6a2d36082ac2e22",
-      "bytes": 7097
+      "sha256": "3b2a313370d60e99e1307ad67b7011fea46a1d58ee25491d7c48a954bd516d9d",
+      "bytes": 7378
     },
     "README.md": {
-      "sha256": "2f90a50bba0f63444ab6719080790e50feb1adb850ad6be0add18d0127c9110a",
-      "bytes": 6138
+      "sha256": "4e62d2aa00b94633d8116a899f6e03746579846a2aa5c44ef0ef2a07f8c5c687",
+      "bytes": 6153
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -323,8 +323,8 @@
       "rows": 297
     },
     "docs/index.html": {
-      "sha256": "65486eb94d7383e96be4fb4836964ab1f6f4dc90c6eee329c91ba90d4a57f763",
-      "bytes": 22485224
+      "sha256": "0d54bd4eaee4db9362002d5171f45bbd7f75a4b8c39097c9d3eb008d42793349",
+      "bytes": 23027951
     },
     "docs/images/donk-real-still-annotations.png": {
       "sha256": "cb8560d185199c8245a3429401e4a6f392cbcb89d253f31524fa10257b111459",
@@ -344,16 +344,16 @@
       "rows": 10258
     },
     "CONTEXT_EMOTIONS.md": {
-      "sha256": "79e239dcb18f502c4d413b66f5592e41a7fc16aedcc5e85238958695a1d2454d",
-      "bytes": 3694
+      "sha256": "9219b3edbcd211e574cbcaf1cda5666ce0314306f614d3c53349e41527f2025c",
+      "bytes": 4371
     },
     "examples/contextual_emotion_coverage.json": {
-      "sha256": "baeafcbd2de1ce36d60dd98cc49a639fa7db9d1386ef520d1780fca86aec3c97",
-      "bytes": 3988
+      "sha256": "0fb6a5bf44cdd3154bb46720dd1d4d51987ac04358d9117b1f03f7211bd34e07",
+      "bytes": 4187
     },
     "examples/contextual_emotions.jsonl": {
-      "sha256": "de75f642c21a4dc902c605f56600455cda27b0d2f623b5e992a7f8002213a0ee",
-      "bytes": 10778488,
+      "sha256": "f3dc6eab24a74a1db28f2204a1b2296be446dc9f55dc5a9fa401f07104607334",
+      "bytes": 11319096,
       "rows": 10258
     }
   }

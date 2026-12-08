@@ -41,6 +41,7 @@
 ## Context-informed reaction labels
 
 - `contextual_emotion` is the derived frame-level hypothesis. `contextual_emotion_strength` describes support from the footage and game context. `contextual_emotion_reason` contains the rule codes. `contextual_face_evidence` lists the original appearance evidence.
+- In v2, `sequence_supported` uses agreement at adjacent reviewed frames. The source pair is in `contextual_emotion_neighbor_ids`, in chronological order. `context_only` is a very-low-confidence game-context hypothesis for a frame with no direct support for the specific category.
 - `emotion_context.nearby_kills` contains same-round Demo events with estimated intervals `relative_s` in seconds from the frame, negative before the frame. `relation` can be `before`, `after`, or `overlaps_frame`. `fully_in_window` flags intervals contained in the 5-second window on either side. Null indicates unavailable alignment. An empty list means no event interval intersects the window.
 - `emotion_context.score_before` is the pre-round map score with Spirit first. `alive_diff_interval` is an estimate of remaining Spirit players minus opponents at the frame. `round_result_visible` is present for frames after settlement. `streak_before` measures preceding consecutive results with losses negative.
 - `breakdown_review_candidate` is a review flag for a strong visible reaction following adverse events. The nested `episode_id` groups adjacent observations of the same episode. [Protocol and original broadcast cases](CONTEXT_EMOTIONS.md)

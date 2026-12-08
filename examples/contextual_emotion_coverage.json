@@ -1,5 +1,5 @@
 {
-  "protocol": "face_and_round_context_v1",
+  "protocol": "face_and_round_context_v2",
   "frames": 10258,
   "labels": {
     "excited": "激动",
@@ -9,28 +9,29 @@
     "focused": "专注",
     "composed": "平静",
     "frustrated": "受挫",
-    "severe_frustration_candidate": "强烈挫败（疑似心态崩溃）",
-    "unknown": "证据不足"
+    "severe_frustration_candidate": "强烈挫败（疑似心态崩溃）"
   },
   "strength_labels": {
     "convergent": "面部与情境线索一致",
     "tentative": "低把握推断",
-    "insufficient": "证据不足"
+    "sequence_supported": "近邻帧辅助推测",
+    "context_only": "仅赛况推测 · 很低把握"
   },
   "event_window_seconds_each_side": 5,
   "by_label": {
-    "unknown": 5256,
-    "focused": 4268,
-    "composed": 610,
-    "tense": 62,
-    "excited": 44,
-    "pleased": 3,
+    "focused": 6629,
+    "tense": 1540,
+    "pleased": 910,
+    "composed": 648,
+    "frustrated": 377,
+    "excited": 46,
     "severe_frustration_candidate": 6,
-    "relieved": 9
+    "relieved": 102
   },
   "by_strength": {
-    "insufficient": 5256,
+    "context_only": 5043,
     "tentative": 4949,
+    "sequence_supported": 213,
     "convergent": 53
   },
   "by_alignment": {
@@ -131,6 +132,7 @@
     "raw_kills.parquet": "68e4c2ccee199803239b9b110cd3c8092d5e863d175708868fffe13a8a8fa3f3",
     "face_event_pairs.parquet": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
     "round_facecam_scale/all_annotations.jsonl": "9e71316a23fc455d7fec7384a3f2a3e269813e8cd09935be043c5c41b41f8d54",
-    "round_facecam_scale/frame_affect_annotations.jsonl": "020e2e5287ac8c0505b752985e2fae09b689c4b0b8a9e6fdd9130d6e264bf991"
+    "round_facecam_scale/frame_affect_annotations.jsonl": "020e2e5287ac8c0505b752985e2fae09b689c4b0b8a9e6fdd9130d6e264bf991",
+    "round_facecam_scale/round_end_sequences.jsonl": "4e0a00f8b3ca0139e423a279dec76a221ebd2e1823a56e53a5e6b76b9e458f5d"
   }
 }

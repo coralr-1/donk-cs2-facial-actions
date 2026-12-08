@@ -1,8 +1,8 @@
 # donk CS2 facial-action observations
 
-**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-08au)**
+**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-08av)**
 
-公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。浏览页可筛选结算阶段、输赢、落后、口部动作、地图和情境情绪推断，导出 CSV，并从逐图时间跳到原转播。下载包含 JSONL、Parquet、字典和校验清单。
+公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。全部截图都有具体情绪标签和支持度。可按结算阶段、输赢、落后、口部动作、地图、情绪和标注依据筛选，并导出 CSV。下载包含 JSONL、Parquet、字典和校验清单。
 
 [逐图情境情绪推断](CONTEXT_EMOTIONS.md)结合[面部可见线索](AFFECT_LABELS.md)、截图前后击杀和回合局势，含疑似强烈挫败反应筛查和原转播案例。
 
