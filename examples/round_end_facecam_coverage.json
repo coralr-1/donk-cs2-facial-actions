@@ -1,12 +1,12 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 8095,
-  "new_accepted_unique_images": 2981,
+  "new_reviewed_candidates": 8485,
+  "new_accepted_unique_images": 3048,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 3237,
+    "accepted_manual": 3304,
     "face_partly_obscured": 64,
     "no_verified_individual_camera": 183,
     "player_viewport_changed_during_capture": 31,
@@ -25,28 +25,28 @@
     "replay_noncontinuous": 75,
     "next_round_freeze_time": 5,
     "alternate_capture_higher_resolution_reviewed": 9,
-    "different_player_transition_or_no_verified_facecam": 1187
+    "different_player_transition_or_no_verified_facecam": 1510
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 1804,
-    "after_round_end": 1177
+    "before_round_end": 1866,
+    "after_round_end": 1182
   },
-  "new_rounds_with_images": 112,
-  "rounds_with_both_sides": 76,
-  "rounds_with_continuous_both_sides": 75,
+  "new_rounds_with_images": 116,
+  "rounds_with_both_sides": 77,
+  "rounds_with_continuous_both_sides": 76,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 2671,
+    "gameplay_playercam": 2738,
     "post_round_closeup": 201,
     "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
     "open": 269,
-    "unclear": 1332,
-    "no_obvious_opening": 1380
+    "unclear": 1340,
+    "no_obvious_opening": 1439
   },
-  "dense_sequences": 74,
-  "dense_sequence_frame_references": 2560,
+  "dense_sequences": 78,
+  "dense_sequence_frame_references": 2627,
   "dense_sequences_with_at_least_11_each_side_same_playercam": 23,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
@@ -306,7 +306,7 @@
     "2375356_de_ancient_r1_jMztxDDUOcg_pts_75p212",
     "2395001_de_anubis_r11_fmHU01rVThM_pts_1460p347"
   ],
-  "combined_annotated_images": 3133,
+  "combined_annotated_images": 3200,
   "match_series_count": 97,
-  "missing_from_target": 6867
+  "missing_from_target": 6800
 }
