@@ -1,0 +1,24 @@
+{
+  "protocol": "observable_expression_v1",
+  "frames": 10258,
+  "labels": {
+    "positive_smile": "正向表情线索（微笑或笑容）",
+    "negative_frown": "负向表情线索（皱眉样）",
+    "reaction_direction_unclear": "有明显动作，情绪方向不明",
+    "no_clear_emotional_cue": "未见明显情绪线索",
+    "unclear_cue": "线索不明确",
+    "image_unassessable": "画面难以判读"
+  },
+  "by_label": {
+    "unclear_cue": 3961,
+    "image_unassessable": 428,
+    "no_clear_emotional_cue": 5070,
+    "reaction_direction_unclear": 758,
+    "positive_smile": 41
+  },
+  "by_method": {
+    "landmarks_and_existing_action_labels": 9715,
+    "visual_review": 543
+  },
+  "self_reports": 0
+}

@@ -32,3 +32,8 @@
 - `survived_round_end` matches one loss and one win on map, Demo part, half, side, broadcast and pre-round trailing status. Both rows require donk to survive the round. The termination reason is kept on each row.
 - `active_near_end` indicates recorded donk involvement in firing or damage during the final 8 seconds. `activity_gap_s` is the elapsed time between the last such activity and the end. `navigation` records whether a previous event or map chapter guided the search for the VOD event.
 - Results are reported for the fixed cohort and its one-control extension. `reused_window_id` identifies the observed case carried into the extension. The diagrams summarize the annotation rows and link to original organizer broadcasts.
+
+## Observable emotion cues
+
+- `affect_label` is the frame-level appearance code. `affect_evidence` records the visible cues or assessment limits. `affect_method` identifies a visual check or per-image landmark processing with previously reviewed action codes.
+- `affect_protocol` names the decision rule version. `self_reported_mood` is blank for the current dataset. Join both the standalone cue index and the combined Release index by `image_id`. [Protocol and cases](AFFECT_LABELS.md)
