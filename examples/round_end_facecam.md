@@ -122,6 +122,8 @@ FURIA Mirage 第 9 回合，Spirit 由 2:6 追到 3:6。1172.438 秒已显示新
 
 原定 100 场中，目前有 97 场取得合格对战镜头。伦敦站小组赛的三场仍待找到真人对战镜头。对单场回放、替代语言录像和当天完整直播的正常对战画面进行抽查，选手区均显示静态人像条。 [FURIA 全天回放](https://www.youtube.com/watch?v=Bh1RT7eBVOM&t=35000s) · [Liquid 全天回放](https://www.youtube.com/watch?v=XWsV7ubbw_w&t=24100s) · [G2 全天回放](https://www.youtube.com/watch?v=Znm1s7ofvuQ&t=35900s)
 
+补核 PARI Esports CS 的三场俄语完整转播。保留了七张比赛地图上的 97 个有图抽查点，其中 24 处是交火期间的具名 donk 静态人像，例如 FURIA Mirage 33103 秒、Liquid Dust2 8595 秒和 G2 Dust2 35208 秒。可见真人的切镜片段缺少可核验的同屏对战画面。本次新增合格小窗为 0。 [FURIA 俄语回放](https://live.vkvideo.ru/pari_esports_cs/record/57a83792-196f-455c-b2e8-ca9b46e8e5bc) · [Liquid 俄语回放](https://live.vkvideo.ru/pari_esports_cs/record/760d0075-86c6-4822-8dd2-5eeaf1810ade) · [G2 俄语回放](https://live.vkvideo.ru/pari_esports_cs/record/8829b25d-5e7b-420b-bb6b-1e0c62f3a672)
+
 当前 105 个序列引用 3,903 张，有 33 个序列达到同一小窗前后各至少 11 张。
 
 第六批复核 18 个回合的 2,024 张原始转播帧，新增 426 张具名真人小窗，结算前 265 张、后 161 张。18 条扩充序列引用 846 张，其中 420 张复用同一录像同一回合的已入库近邻图。G2 Mirage R14（46 / 24）与 R21（51 / 14）两组均处于同一张地图同半场，donk 存活至结算，分别为 Spirit 赢分与失分。
