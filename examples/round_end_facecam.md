@@ -1,6 +1,6 @@
 # 真人小窗与回合结算标注 · Round-end facecam annotations
 
-回合结算采集共有 591 张 donk 转播真人截图的逐图标注，含 332 张结算前与 259 张结算后。49 个回合两侧均有截图，其中 48 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
+回合结算采集共有 641 张 donk 转播真人截图的逐图标注，含 344 张结算前与 297 张结算后。51 个回合两侧均有截图，其中 50 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
 
 [逐帧索引 · JSONL](round_end_facecam.jsonl) · [覆盖统计](round_end_facecam_coverage.json)
 
@@ -17,9 +17,21 @@
 | BLAST Premier World Final 2024，Spirit–G2，Anubis R28 | 约 37755.436 秒，Spirit 13:14，donk 具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=GuhAzualkcg&t=37755s) | 约 37756.218 秒，G2 以 15:13 赢下地图，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=GuhAzualkcg&t=37756s) |
 | ESL Pro League S20，Spirit–MIBR，Anubis R23 | 约 7923.881 秒，Spirit 10:12，donk 具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7923s) | 约 7924.564 秒，Spirit 追至 11:12，donk 100 HP，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7924s) |
 
-## 新增对战小窗与结算后案例
+## G2 Mirage 下半场存活输赢对照
 
-本批纳入 47 张。其中 16 张处于结算前，31 张处于结算后。两侧均有画面的新增回合包括 OG Dust2 R15、Wildcard Nuke R15 和 Liquid Dust2 R21。
+新增 50 张，其中 12 张处于结算前，38 张处于结算后。G2 Mirage 的第 13、14 回合均为赢分，且与此前失分的第 21 回合在同一地图、半场和阵营。三个回合开局时 Spirit 都领先，donk 都活至结算。两次比较共用失分的第 21 回合。
+
+| 回合 | 结算前最近的具名小窗 | 结算后最近的具名小窗 |
+|---|---|---|
+| R13 赢分 | 5127.382 秒，Spirit 8:4，口部无法判读。[录像](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=5127s) | 5130.458 秒，Spirit 9:4，口部无法判读。[录像](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=5130s) |
+| R14 赢分 | 5219.390 秒，Spirit 9:4，约 −0.33 秒，未见明显张口。[录像](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=5219s) | 5220.042 秒，Spirit 10:4，约 +0.33 秒，未见明显张口。[录像](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=5220s) |
+| R21 失分 | 6188.208 秒，Spirit 12:8，口部无法判读。[录像](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=6188s) | 6191.049 秒，Spirit 12:9，口部无法判读。[录像](https://www.youtube.com/watch?v=-emWI_4Sm1s&t=6191s) |
+
+Vitality Anubis 第 8 回合失分后补到 12 张团队镜头。比分变成 4:4 后，约 +7.81 秒可见 donk 张口且手抬到耳机。 [Vitality R8 转播](https://www.youtube.com/watch?v=pgbESbkvZS4&t=31678s)
+
+## 对战小窗与结算后案例
+
+此前一批纳入 47 张。其中 16 张处于结算前，31 张处于结算后。两侧均有画面的新增回合包括 OG Dust2 R15、Wildcard Nuke R15 和 Liquid Dust2 R21。
 
 | 回合 | 结算前 | 结算后 |
 |---|---|---|
@@ -47,4 +59,4 @@ For `edited_broadcast_clip` records, `source_clip_time_s` and `vod_s` refer to t
 
 `before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes an in-game playercam, a post-round individual close-up, and a post-round team shot with a trackable donk face. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. The round-end time bracket uses reviewed before and after frames or independently observed HUD evidence. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations. For captured playback frames with `vod_capture_range_s`, the field brackets the screenshot between two player time readings. `vod_s` is the midpoint. The frame index and round-end bounds preserve gaps between the end of a round and the nearest usable player shot.
 
-The collection target is 10,000 images. The round-end index contains 591 unique frames in addition to 152 previously verified in-play images, for 743 images in the local archive. Images remain in the local research archive.
+The collection target is 10,000 images. The round-end index contains 641 unique frames in addition to 152 previously verified in-play images, for 793 images in the local archive. Images remain in the local research archive.
