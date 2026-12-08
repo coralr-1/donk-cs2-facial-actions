@@ -1,12 +1,12 @@
 {
   "target_unique_annotated_frames": 10000,
   "earlier_in_play_images": 152,
-  "new_reviewed_candidates": 30869,
-  "new_accepted_unique_images": 8907,
+  "new_reviewed_candidates": 32787,
+  "new_accepted_unique_images": 9121,
   "review_status_counts": {
     "different_player": 1243,
     "player_controls_obscure_facecam": 34,
-    "accepted_manual": 12330,
+    "accepted_manual": 12544,
     "face_partly_obscured": 64,
     "no_verified_individual_camera": 183,
     "player_viewport_changed_during_capture": 31,
@@ -25,29 +25,29 @@
     "replay_noncontinuous": 75,
     "next_round_freeze_time": 5,
     "alternate_capture_higher_resolution_reviewed": 9,
-    "different_player_transition_or_no_verified_facecam": 14718,
-    "hud_anchor_without_verified_donk_facecam": 150
+    "different_player_transition_or_no_verified_facecam": 16400,
+    "hud_anchor_without_verified_donk_facecam": 172
   },
   "new_images_by_round_end_phase": {
-    "before_round_end": 6892,
+    "before_round_end": 7106,
     "after_round_end": 2015
   },
-  "new_rounds_with_images": 204,
+  "new_rounds_with_images": 215,
   "rounds_with_both_sides": 112,
   "rounds_with_continuous_both_sides": 111,
   "new_images_from_edited_clips": 70,
   "new_images_by_camera_context": {
-    "gameplay_playercam": 8597,
+    "gameplay_playercam": 8811,
     "post_round_closeup": 201,
     "post_round_teamshot": 109
   },
   "new_images_by_mouth_signal": {
-    "open": 520,
-    "unclear": 2150,
-    "no_obvious_opening": 6237
+    "open": 542,
+    "unclear": 2175,
+    "no_obvious_opening": 6404
   },
-  "dense_sequences": 259,
-  "dense_sequence_frame_references": 11506,
+  "dense_sequences": 270,
+  "dense_sequence_frame_references": 11720,
   "dense_sequences_with_at_least_11_each_side_same_playercam": 62,
   "duplicates_excluded": [
     "2387397_de_ancient_r27_C9VupEj9Qg0_5316p713",
@@ -3474,7 +3474,7 @@
     "2393232_de_overpass_r10_8UuPdGKJACk_extended_clip_pts_7234p225",
     "2393232_de_overpass_r10_8UuPdGKJACk_extended_clip_pts_7234p359"
   ],
-  "combined_annotated_images": 9059,
+  "combined_annotated_images": 9273,
   "match_series_count": 97,
-  "missing_from_target": 941
+  "missing_from_target": 727
 }
