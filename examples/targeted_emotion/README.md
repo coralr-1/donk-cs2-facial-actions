@@ -1,29 +1,33 @@
 # donk 六类情绪定向补采
 
-已入库 69 张新的赛事转播真人截图，结算前 24 张、结算后 45 张，涉及 12 个地图回合，其中 3 个是首次收录。15 条片段记录按地图回合与标签计，若同一回合出现两种标签会生成两条记录。新增帧与原库 10,258 张可合并为 10,327 张。
+2026 年 12 月 8 日的均衡补采新增 51 张，均发生在结算后，涉及 13 个地图回合。两轮定向补采累计 120 张，结算前 24 张，结算后 96 张，涉及 23 个地图回合。与 10,258 张底库合计 10,378 张。
 
-[在线补采浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html) · [逐图 JSONL](frames.jsonl) · [片段索引](episodes.jsonl) · [筛查窗口](window_audit.jsonl) · [分类计数](coverage.json)
+[补采浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html) · [逐图 JSONL](frames.jsonl) · [片段索引](episodes.jsonl) · [筛查窗口](window_audit.jsonl) · [分类计数](coverage.json)
 
-| 分类 | 新增截图 | 含该类别的回合 | 其中首次入库回合 | 两批合计截图 |
-|---|---:|---:|---:|---:|
-| 紧张 | 22 | 4 | 2 | 317 |
-| 愉快 | 6 | 3 | 1 | 144 |
-| 受挫 | 21 | 4 | 1 | 103 |
-| 激动 | 8 | 2 | 0 | 54 |
-| 松了一口气 | 8 | 1 | 0 | 37 |
-| 强烈挫败（疑似心态崩溃） | 4 | 1 | 0 | 10 |
+| 分类 | 上轮补采 | 本轮新增 | 补采累计 | 补采覆盖回合 | 加上底库 |
+|---|---:|---:|---:|---:|---:|
+| 紧张 | 22 | 0 | 22 | 4 | 317 |
+| 愉快 | 6 | 14 | 20 | 7 | 158 |
+| 受挫 | 21 | 4 | 25 | 5 | 107 |
+| 激动 | 8 | 20 | 28 | 9 | 74 |
+| 松了一口气 | 8 | 13 | 21 | 3 | 50 |
+| 强烈挫败（疑似心态崩溃） | 4 | 0 | 4 | 1 | 10 |
 
 ## 取样与核验
 
-优先查找赛点、连败、阵亡、个人最后一杀以及人数劣势后赢分的窗口。查找清单共 95 个窗口，93 个成功解码，包含同回合的不同观察区间。15 个窗口有纳入帧，3 个窗口在逐图去重后没有剩余帧，其余解码窗口未获得可入库的目标标签。导播切人、手机剪辑或截取片段身份无法确认时不入库。确认为 donk 后，按头部、口型、抿嘴、笑容、手部动作和相邻帧变化记录表情证据，并对照 Demo 击杀、比分、连败与人数劣势。带时标的导播比分边界用于判定结算前后。击杀时间保留估计区间，时间不确定时保留先后待定。候选帧距原库同回合、同源截图不足 31 毫秒的 48 张已剔除。
+沿用主办方连续转播中的具名选手小窗和紧接结算的真人特写。核对身份、比分和原视频帧时间后，结合前后画面的笑容、嘴形、头部与手臂动作逐帧写观察，再用 Demo 的击杀、比分和存活人数差提供情境。同源同回合帧距原有样本至少 31 毫秒，同时校验文件哈希。此次重点找愉快、激动和松了一口气，也复核了连败、图点失分和个人阵亡的窗口。
 
-「疑似心态崩溃」本批补入 4 张，均属于原先 BLAST World Final 对 G2 的 Anubis 第 28 回合。两批共 10 帧，独立片段仍为 1。该标签用于复核可见的遮额或遮眼动作与回合情境，选手主观感受未经评估。
+本轮筛查 49 个标注窗口，48 个成功解码，13 个有入库帧。其中 Nuke 对 Astralis 第 23 回合，以比分从 12:10 到 13:10 对齐官方完整版，并逐帧避开底库研究剪辑里已经收录的早段庆祝。新增的「松了一口气」帧来自 3 个回合，其中两个回合首次进入定向补采；标签保留为待复核推断。
 
-此批按目标类别定向抽取。分析分布或比较指标时保留批次来源，连帧按同一地图回合或反应片段分组。
+「强烈挫败（疑似心态崩溃）」要求结算后多帧持续遮额或遮眼，叠加本人阵亡、连败或图点失分。此次没有满足原条件的新片段，整个数据仍只有 1 个反应片段、10 帧。布达佩斯 Major 对 Vitality 的 Dust2 第 21 回合，虽可见低头和手扶额侧，但队伍镜头在结算超过 8 秒后才出现，按受挫收录 4 张。筛查标签记录镜头中可见的高强度反应及情境，未采集选手自评。
+
+一次反应的多张图按同一地图回合分组。一次回合若出现不同标签，会在不同类别各计一次。数据按目标类别定向取样，保留批次以便区分自然频率和补采构成。
 
 ## 实拍标注案例
 
-- **对 G2 · Ancient 第 21 回合 · 紧张**。Spirit 8:12 面对图点。具名小窗能看到 donk 在对枪、掉血到阵亡前后嘴形变化。 [在线逐帧](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2372739_de_ancient_r21_tense) · [原转播](https://www.youtube.com/watch?v=x4UNf8k__kk&t=36742s)
-- **对 G2 · Ancient 第 21 回合 · 受挫**。同一回合失分后保留了低把握的受挫推断，头部动作与摘耳机相近，供复核。 [在线逐帧](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2372739_de_ancient_r21_frustrated) · [原转播](https://www.youtube.com/watch?v=x4UNf8k__kk&t=36764s)
-- **对 Eternal Fire · Nuke 第 2 回合 · 松了一口气**。Spirit 曾少两名存活队员，donk 四杀后赢分。连续小窗里可见结算后嘴角由收紧转为上扬。 [在线逐帧](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2380072_de_nuke_r2_relieved) · [原转播](https://www.youtube.com/watch?v=Dc98p_8-rso&t=230s)
-- **对 G2 · Anubis 第 28 回合 · 强烈挫败筛查**。第三次连续失分后，donk 在具名小窗内连续抬手遮额或遮眼。此次新增属于同一既有片段。 [在线逐帧](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2376879_de_anubis_r28_GuhAzualkcg_37756.890) · [原转播](https://www.youtube.com/watch?v=GuhAzualkcg&t=37757s)
+- **对 FURIA · Mirage 第 12 回合 · 激动**。比分 5:6，donk 三杀赢分。连续具名小窗可见张口、握拳及结算后的变化。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2389663_de_mirage_r12_excited) · [原转播](https://www.youtube.com/watch?v=JUQ92xiQsC4&t=1519s)
+- **对 Liquid · Dust2 第 21 回合 · 愉快**。donk 四杀结束地图。紧邻结算的队伍镜头可看到转头时的笑容与面颊抬起。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2378908_de_dust2_r21_pleased) · [原转播](https://www.youtube.com/watch?v=GZtuwxjTYPU&t=6193s)
+- **对 Dendele · Cache 第 1 回合 · 松了一口气**。一度少两人，donk 五杀赢下手枪局。具名小窗之后的特写里，嘴角由收紧转为上扬。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2396924_de_cache_r1_relieved) · [原转播](https://www.youtube.com/watch?v=PtYHZZKLY80&t=3052s)
+- **对 Astralis · Nuke 第 23 回合 · 松了一口气**。原转播连续记录 1v4 后比分跳到 13:10、张口庆祝和稍后出现的浅笑。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2382251_de_nuke_r23_relieved) · [原转播](https://www.youtube.com/watch?v=Px3E0ffCtjg&t=5666s)
+- **对 Vitality · Dust2 第 21 回合 · 受挫**。面对赛点且已经连失六分。结果落实后，队伍镜头捕捉到低头与手遮额侧。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2388128_de_dust2_r21_frustrated) · [原转播](https://www.youtube.com/watch?v=4dIfPa0NrjY&t=8303s)
+- **对 G2 · Anubis 第 28 回合 · 强烈挫败筛查**。第三次连续失分后，同一个具名镜头连续拍到抬手遮额或遮眼。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2376879_de_anubis_r28_GuhAzualkcg_37756.890) · [原转播](https://www.youtube.com/watch?v=GuhAzualkcg&t=37757s)

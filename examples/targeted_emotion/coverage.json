@@ -1,9 +1,9 @@
 {
   "protocol": "targeted_visual_context_v1",
-  "frames": 69,
-  "episodes": 15,
-  "map_rounds": 12,
-  "distinct_map_rounds_new_to_base": 3,
+  "frames": 120,
+  "episodes": 29,
+  "map_rounds": 23,
+  "distinct_map_rounds_new_to_base": 4,
   "label_names": {
     "tense": "紧张",
     "pleased": "愉快",
@@ -14,40 +14,66 @@
   },
   "frames_by_label": {
     "tense": 22,
-    "pleased": 6,
-    "frustrated": 21,
-    "excited": 8,
-    "relieved": 8,
+    "pleased": 20,
+    "frustrated": 25,
+    "excited": 28,
+    "relieved": 21,
     "severe_frustration_candidate": 4
   },
   "episodes_by_label": {
     "tense": 4,
-    "pleased": 3,
-    "frustrated": 4,
-    "excited": 2,
-    "relieved": 1,
+    "pleased": 7,
+    "frustrated": 5,
+    "excited": 9,
+    "relieved": 3,
     "severe_frustration_candidate": 1
   },
   "episodes_in_new_rounds_by_label": {
     "tense": 2,
     "pleased": 1,
-    "frustrated": 1,
+    "frustrated": 2,
     "excited": 0,
     "relieved": 0,
     "severe_frustration_candidate": 0
   },
   "frames_by_phase": {
-    "after_round_end": 45,
+    "after_round_end": 96,
     "before_round_end": 24
   },
   "rejected_frames": {
     "previous_frame_within_31_ms": 48
   },
-  "windows_searched": 95,
+  "latest_batch": {
+    "id": "balanced_2026-12-08",
+    "frames": 51,
+    "frames_by_label": {
+      "tense": 0,
+      "pleased": 14,
+      "frustrated": 4,
+      "excited": 20,
+      "relieved": 13,
+      "severe_frustration_candidate": 0
+    },
+    "touched_map_rounds": 13,
+    "new_map_rounds_to_cohort": 11,
+    "new_episodes_by_label": {
+      "tense": 0,
+      "pleased": 4,
+      "frustrated": 1,
+      "excited": 7,
+      "relieved": 2,
+      "severe_frustration_candidate": 0
+    },
+    "windows_searched": 49,
+    "windows_decoded": 48,
+    "windows_included": 13,
+    "rejected_frames": {}
+  },
+  "windows_searched": 144,
   "selection_stage": {
-    "not_decoded": 2,
-    "decoded_without_accepted_label": 75,
-    "included": 15,
+    "not_decoded": 3,
+    "decoded_without_accepted_label": 110,
+    "included": 28,
     "discarded_after_dedup": 3
   }
 }
