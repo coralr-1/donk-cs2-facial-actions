@@ -1,6 +1,6 @@
 # 真人小窗与回合结算标注 · Round-end facecam annotations
 
-回合结算采集共有 492 张 donk 转播真人截图的逐图标注，含 287 张结算前与 205 张结算后。42 个回合两侧均有截图，其中 41 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
+回合结算采集共有 544 张 donk 转播真人截图的逐图标注，含 316 张结算前与 228 张结算后。46 个回合两侧均有截图，其中 45 个来自连续转播。公开数据含赛事录像链接、播放器时间、回合编号、脸框坐标、回合结果及可见动作。
 
 [逐帧索引 · JSONL](round_end_facecam.jsonl) · [覆盖统计](round_end_facecam_coverage.json)
 
@@ -15,6 +15,11 @@
 | IEM Katowice 2025，Spirit–NAVI，Mirage R15 | 约 2052.013 秒，Spirit 7:7，具名小窗口部无法判读。[录像](https://www.youtube.com/watch?v=_qDmzafiNDM&t=2052s) | 约 2052.747 秒，Spirit 以 7:8 落后，donk 存活，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=_qDmzafiNDM&t=2052s) |
 | BLAST Premier World Final 2024，Spirit–Vitality，Anubis R7 | 约 31514.170 秒，Spirit 4:2，具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=pgbESbkvZS4&t=31514s) | 约 31518.712 秒，Spirit 4:3，donk 存活，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=pgbESbkvZS4&t=31518s) |
 | BLAST Premier World Final 2024，Spirit–G2，Anubis R28 | 约 37755.436 秒，Spirit 13:14，donk 具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=GuhAzualkcg&t=37755s) | 约 37756.218 秒，G2 以 15:13 赢下地图，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=GuhAzualkcg&t=37756s) |
+| ESL Pro League S20，Spirit–MIBR，Anubis R23 | 约 7923.881 秒，Spirit 10:12，donk 具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7923s) | 约 7924.564 秒，Spirit 追至 11:12，donk 100 HP，同一具名小窗未见明显张口。[录像](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7924s) |
+
+## 后段与加时赢分
+
+新增 52 张赢分回合截图。MIBR Anubis R23、Wildcard Nuke R25 和 R26 都有结算前、后 1 秒内的同类小窗。Wildcard R29 的局内截图与结算后特写之间有时间间隔和导播切换。 [MIBR 结算前后](https://www.youtube.com/watch?v=uCL9b3LVSpc&t=7923s) · [Wildcard R25 结算前后](https://www.youtube.com/watch?v=jMztxDDUOcg&t=7299s) · [Wildcard R26 结算前后](https://www.youtube.com/watch?v=jMztxDDUOcg&t=7408s)
 
 ## 落后失分与地图赛点
 
@@ -32,4 +37,4 @@ For `edited_broadcast_clip` records, `source_clip_time_s` and `vod_s` refer to t
 
 `before_round_end` and `after_round_end` refer to the end of the indexed round. `camera_context` distinguishes an in-game playercam, a post-round individual close-up, and a post-round team shot with a trackable donk face. `mouth_signal` may be `open`, `no_obvious_opening`, or `unclear`. The round-end time bracket uses reviewed before and after frames or independently observed HUD evidence. `seconds_from_end` is relative to an estimate within that bracket. A null value indicates insufficient timing evidence. The dataset records visible actions and retains uncertain observations. For captured playback frames with `vod_capture_range_s`, the field brackets the screenshot between two player time readings. `vod_s` is the midpoint. The frame index and round-end bounds preserve gaps between the end of a round and the nearest usable player shot.
 
-The collection target is 10,000 images. The round-end index contains 492 unique frames in addition to 152 previously verified in-play images, for 644 images in the local archive. Images remain in the local research archive.
+The collection target is 10,000 images. The round-end index contains 544 unique frames in addition to 152 previously verified in-play images, for 696 images in the local archive. Images remain in the local research archive.

@@ -10,7 +10,7 @@ The [same-half survivor cohort](experiments/same_half_survivor_2026-12-08/README
 
 [实战标注案例 · In-play facecam examples](examples/annotation_cases.md) documents 29 reviewed engagement pairs. The [per-frame index](examples/in_play_facecam.jsonl) contains 153 entries, with 152 strict in-play records from 97 series.
 
-[回合前后标注 · Round-end facecam examples](examples/round_end_facecam.md) records 492 annotated frames, with 287 shown before the round ended and 205 after. The set includes 70 frames from the same round in a research clip that reorders the broadcast. The [frame index](examples/round_end_facecam.jsonl) records the source timeline, camera type, round outcome and visible actions.
+[回合前后标注 · Round-end facecam examples](examples/round_end_facecam.md) records 544 annotated frames, with 316 shown before the round ended and 228 after. The set includes 70 frames from the same round in a research clip that reorders the broadcast. The [frame index](examples/round_end_facecam.jsonl) records the source timeline, camera type, round outcome and visible actions.
 
 ## Data
 
