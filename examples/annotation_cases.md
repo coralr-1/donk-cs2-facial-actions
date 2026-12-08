@@ -2,7 +2,7 @@
 
 ## 对战中真人画面
 
-当前从 75 个系列赛的官方比赛转播核验了 114 张严格实战帧和 25 组可确认的交火前后帧。严格实战帧同时具备 DONK 真人小窗、donk 存活和至少一位对手存活。所有链接直达官方播放器。
+当前从 88 个系列赛的官方比赛转播核验了 131 张严格实战帧和 25 组可确认的交火前后帧。严格实战帧同时具备 DONK 真人小窗、donk 存活和至少一位对手存活。所有链接直达官方播放器。
 
 | 对局 | 交火 | 前帧 | 后帧 | 后帧画面证据 |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@
 | Intel Extreme Masters Rio 2026 · red-canids · R5 | 击杀 drop 前后 | [3728.572 秒](https://www.youtube.com/watch?v=8UuPdGKJACk&t=3728s) | [3729.557 秒](https://www.youtube.com/watch?v=8UuPdGKJACk&t=3729s) | 回合剩 1:32，击杀栏已显示 donk 击杀 drop，HUD 为 4v3。 |
 | ESL Pro League Season 24 · parivision · R1 | parivision_next | [3549.245 秒](https://www.youtube.com/watch?v=LcMDVOtgvdk&t=3549s) | [3551.251 秒](https://www.youtube.com/watch?v=LcMDVOtgvdk&t=3551s) | 击杀栏更新，5v3；donk 仍在开火。 |
 
-[逐图索引 JSONL](in_play_facecam.jsonl)记录 115 张标注及其比赛、回合、脸框、可见动作与官方录像时间。公开索引保留 1 张边界帧并以字段区分。截图、脸部裁图和带框图片保存在本地项目。
+[逐图索引 JSONL](in_play_facecam.jsonl)记录 132 张标注及其比赛、回合、脸框、可见动作与官方录像时间。公开索引保留 1 张边界帧并以字段区分。截图、脸部裁图和带框图片保存在本地项目。
 
 ## 比赛回合前后标注
 
