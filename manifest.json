@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08o",
+  "version": "2026-12-08p",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,7 +10,7 @@
       "bytes": 5355
     },
     "README.md": {
-      "sha256": "cffe70435a6f469bfd736258d0938d8d5bd623e2517b3af0b59b5f093f030aa0",
+      "sha256": "d2fcdb53c9b4d1dbe8093f122b1126bb8918429aa2f3caca69192b10211bd9e2",
       "bytes": 5276
     },
     "data/face_event_pairs.parquet": {
@@ -142,17 +142,17 @@
       "bytes": 3924
     },
     "examples/round_end_facecam.jsonl": {
-      "sha256": "0532001d5ea393126e88be1a3ca18e64197b56c2024258861617f559c030307a",
-      "bytes": 364230,
-      "rows": 299
+      "sha256": "cb1c931707fe9aaf94848cfeb08fb232a569ac9b4c76fbbb79a5055c8855da93",
+      "bytes": 449925,
+      "rows": 371
     },
     "examples/round_end_facecam.md": {
-      "sha256": "be5bf51b68703efa3f4b5e0e87ac84ed5629e18a521081a5629017de88dcd10a",
-      "bytes": 4705
+      "sha256": "0a9ccdb18dc4b101564782c7d5d650030ba6eba57bf392e41d17808e3867ac59",
+      "bytes": 5641
     },
     "examples/round_end_facecam_coverage.json": {
-      "sha256": "d2ec7b49a510ca520ad8735af909809c7e75db337c3cc6e0de238bc2b61dfbe9",
-      "bytes": 1292
+      "sha256": "52bdf352a8aff11270f32376ac4bdc0a8ca1d5e208f659f4e91fc9aef3a9535f",
+      "bytes": 1355
     },
     "examples/still_annotation_examples.md": {
       "sha256": "de8a26aa6234091e7ad5cc9bbc40f427e2d6d1d90420dab50ffcdbbed3da8494",
