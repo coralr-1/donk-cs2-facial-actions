@@ -1,4 +1,4 @@
-"""Recompute the survivor control cohort and extend the earlier 87-round analysis."""
+"""Recompute the survivor control cohort and extend the previous round-end analysis."""
 
 import argparse
 import json
@@ -21,7 +21,7 @@ def verify_new_time_windows(folder):
             raise ValueError(f"Frame outside the two-second window: {sequence['sequence_id']}")
 
 
-def run(folder, prior, continuous, cross_half_folder, first_followup, demo):
+def run(folder, prior, continuous, cross_half_folder, first_followup, demo, additional_prior=()):
     baseline = unique_index(join(prior, demo), round_key)
     earlier_pairs = [
         row for group in review_sequences(continuous, demo).values()
@@ -33,16 +33,21 @@ def run(folder, prior, continuous, cross_half_folder, first_followup, demo):
     ]
     verify_new_time_windows(folder)
     with TemporaryDirectory() as temp:
-        first_demo = Path(temp) / "first.parquet"
+        previous = []
+        prior_demo = demo
+        for index, followup in enumerate((first_followup, *additional_prior)):
+            next_demo = Path(temp) / f"prior_{index}.parquet"
+            extend_demo(prior_demo, followup, next_demo)
+            previous.extend(join_extension(followup, next_demo))
+            prior_demo = next_demo
         combined_demo = Path(temp) / "combined.parquet"
-        extend_demo(demo, first_followup, first_demo)
-        previous = join_extension(first_followup, first_demo)
-        extend_demo(first_demo, folder, combined_demo)
+        extend_demo(prior_demo, folder, combined_demo)
         reviewed = join_extension(folder, combined_demo)
     if any(row["pair_type"] != "same_half" or row["settlement_basis"] != "numeric_score" for row in previous):
         raise ValueError("Unexpected strict controls in the previous follow-up")
     if any(row["pair_type"] not in ("same_half", "pending")
-           or row["settlement_basis"] != "numeric_score" for row in reviewed):
+           or (row["pair_type"] == "same_half" and row["settlement_basis"] != "numeric_score")
+           for row in reviewed):
         raise ValueError("Invalid new control or unidentified settlement")
     new_pairs = [row for row in reviewed if row["pair_type"] == "same_half"]
     matched = earlier_pairs + previous + new_pairs
@@ -86,6 +91,8 @@ if __name__ == "__main__":
     parser.add_argument("cross_half_experiment", type=Path)
     parser.add_argument("previous_followup", type=Path)
     parser.add_argument("demo", type=Path)
+    parser.add_argument("--additional-prior", type=Path, action="append", default=[],
+                        help="A previously verified numeric-score batch, in chronological order")
     args = parser.parse_args()
     run(args.experiment, args.original_experiment, args.continuous_experiment, args.cross_half_experiment,
-        args.previous_followup, args.demo)
+        args.previous_followup, args.demo, args.additional_prior)

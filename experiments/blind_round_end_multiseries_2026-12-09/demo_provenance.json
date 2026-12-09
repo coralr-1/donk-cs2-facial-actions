@@ -1,0 +1,48 @@
+{
+  "sha256": "1f9c111090412bff0aa883b0c749cb765b0759c8ba5f3819b6f416f5709299a1",
+  "rows": 4,
+  "details": [
+    {
+      "map_uid": "2374309_de_nuke",
+      "real_round": 10,
+      "source_url": "https://github.com/weyoung-open-lab/cs2-s-tier-demos",
+      "kind": "project_clean_mirror"
+    },
+    {
+      "map_uid": "2400208_de_ancient",
+      "real_round": 14,
+      "demo_source_url": "https://subtick.gg/pro/matches/spirit-vs-furia-blast-rivals-2026-season-2-2026-11-15/ancient",
+      "demo_api_url": "https://subtick.gg/api/pro-maps/28317/replay",
+      "demo_round_start_tick": 132412,
+      "demo_freeze_end_tick": 133692,
+      "demo_round_end_tick": 139152,
+      "demo_tick_rate": 64,
+      "kind": "subtick_parsed_demo",
+      "replay_response_sha256": "c607c9b9c6dad6ff6524a84b9414f9e46e812ac971708c57aa77db84280ba81f"
+    },
+    {
+      "map_uid": "2400208_de_ancient",
+      "real_round": 19,
+      "demo_source_url": "https://subtick.gg/pro/matches/spirit-vs-furia-blast-rivals-2026-season-2-2026-11-15/ancient",
+      "demo_api_url": "https://subtick.gg/api/pro-maps/28317/replay",
+      "demo_round_start_tick": 167554,
+      "demo_freeze_end_tick": 168834,
+      "demo_round_end_tick": 172366,
+      "demo_tick_rate": 64,
+      "kind": "subtick_parsed_demo",
+      "replay_response_sha256": "c607c9b9c6dad6ff6524a84b9414f9e46e812ac971708c57aa77db84280ba81f"
+    },
+    {
+      "map_uid": "2400776_de_dust2",
+      "real_round": 14,
+      "demo_source_url": "https://subtick.gg/pro/matches/fut-vs-spirit-pgl-major-singapore-2026-2026-12-04/dust2",
+      "demo_api_url": "https://subtick.gg/api/pro-maps/36592/replay",
+      "demo_round_start_tick": 112831,
+      "demo_freeze_end_tick": 114111,
+      "demo_round_end_tick": 122810,
+      "demo_tick_rate": 64,
+      "kind": "subtick_parsed_demo",
+      "replay_response_sha256": "ae5182aba2a9ddd26e3a89b20b0fbe2f5e0e74a59f21b14f067f1a0901d7fef1"
+    }
+  ]
+}

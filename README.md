@@ -8,6 +8,8 @@
 
 公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。全部截图都有具体情绪标签和支持度。可按结算阶段、输赢、落后、口部动作、地图、情绪和标注依据筛选，并导出 CSV。下载包含 JSONL、Parquet、字典和校验清单。
 
+[最新跨系列赛同半场对照](experiments/blind_round_end_multiseries_2026-12-09/README.md)收录 Vitality 与 FURIA 的 2 组新增配对、2 个待配对回合和 93 回合复算。
+
 [独立转播核验与最新同半场对照](experiments/blind_round_end_independent_controls_2026-12-09/README.md)包括 Complexity R3、R7 及另外四个候选的复查、ShindeN 新增 20 张逐帧动作标注和 89 回合复算。
 
 [跨场同半场存活对照补采](experiments/blind_round_end_survivor_batch_2026-12-09/README.md)收录 30 张新增的逐帧动作标注、三场待配对回合、候选转播筛查和 Demo 复算。

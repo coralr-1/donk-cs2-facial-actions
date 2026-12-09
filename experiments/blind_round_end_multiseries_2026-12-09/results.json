@@ -1,0 +1,406 @@
+{
+  "previous_expanded_rounds": 89,
+  "new_pairs": 2,
+  "new_paired_rounds": 4,
+  "new_independent_rounds_in_expansion": 4,
+  "new_paired_frames": 40,
+  "pending_rounds": 2,
+  "pending_frames": 20,
+  "same_half_matched_only": {
+    "rounds": 14,
+    "series": 7,
+    "maps": 7,
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 2026120909,
+    "round_pair_gap_s": {
+      "min": 0.084,
+      "p25": 0.084,
+      "median": 0.084,
+      "p75": 0.084,
+      "max": 2.348
+    },
+    "identical_masked_pairs": 0,
+    "both_readable_rounds": {
+      "won": 6,
+      "lost": 6
+    },
+    "estimates": {
+      "any_change": {
+        "won": {
+          "changed": 1,
+          "no_clear_change": 5,
+          "unreadable": 1,
+          "evaluable": 6,
+          "total": 7,
+          "rate": 0.16666666666666666,
+          "ci_95": [
+            0.0,
+            0.5
+          ],
+          "series_with_evaluable_rounds": 6,
+          "series_with_changes": 1
+        },
+        "lost": {
+          "changed": 0,
+          "no_clear_change": 6,
+          "unreadable": 1,
+          "evaluable": 6,
+          "total": 7,
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "series_with_evaluable_rounds": 6,
+          "series_with_changes": 0
+        },
+        "lost_minus_won": {
+          "rate": -0.16666666666666666,
+          "ci_95": [
+            -0.5,
+            0.0
+          ]
+        }
+      },
+      "head_change": {
+        "won": {
+          "changed": 0,
+          "no_clear_change": 7,
+          "unreadable": 0,
+          "evaluable": 7,
+          "total": 7,
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "series_with_evaluable_rounds": 7,
+          "series_with_changes": 0
+        },
+        "lost": {
+          "changed": 0,
+          "no_clear_change": 7,
+          "unreadable": 0,
+          "evaluable": 7,
+          "total": 7,
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "series_with_evaluable_rounds": 7,
+          "series_with_changes": 0
+        },
+        "lost_minus_won": {
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "mouth_change": {
+        "won": {
+          "changed": 1,
+          "no_clear_change": 5,
+          "unreadable": 1,
+          "evaluable": 6,
+          "total": 7,
+          "rate": 0.16666666666666666,
+          "ci_95": [
+            0.0,
+            0.5
+          ],
+          "series_with_evaluable_rounds": 6,
+          "series_with_changes": 1
+        },
+        "lost": {
+          "changed": 0,
+          "no_clear_change": 6,
+          "unreadable": 1,
+          "evaluable": 6,
+          "total": 7,
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "series_with_evaluable_rounds": 6,
+          "series_with_changes": 0
+        },
+        "lost_minus_won": {
+          "rate": -0.16666666666666666,
+          "ci_95": [
+            -0.5,
+            0.0
+          ]
+        }
+      }
+    },
+    "pairs": 7
+  },
+  "expanded_same_half_sensitivity": {
+    "rounds": 93,
+    "series": 45,
+    "maps": 53,
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 2026120909,
+    "round_pair_gap_s": {
+      "min": 0.084,
+      "p25": 0.134,
+      "median": 0.134,
+      "p75": 0.269,
+      "max": 3.329
+    },
+    "identical_masked_pairs": 0,
+    "both_readable_rounds": {
+      "won": 48,
+      "lost": 31
+    },
+    "estimates": {
+      "any_change": {
+        "won": {
+          "changed": 4,
+          "no_clear_change": 44,
+          "unreadable": 6,
+          "evaluable": 48,
+          "total": 54,
+          "rate": 0.08333333333333333,
+          "ci_95": [
+            0.019230769230769232,
+            0.1702127659574468
+          ],
+          "series_with_evaluable_rounds": 32,
+          "series_with_changes": 4
+        },
+        "lost": {
+          "changed": 3,
+          "no_clear_change": 28,
+          "unreadable": 8,
+          "evaluable": 31,
+          "total": 39,
+          "rate": 0.0967741935483871,
+          "ci_95": [
+            0.0,
+            0.21428571428571427
+          ],
+          "series_with_evaluable_rounds": 24,
+          "series_with_changes": 3
+        },
+        "lost_minus_won": {
+          "rate": 0.013440860215053765,
+          "ci_95": [
+            -0.12083333333333333,
+            0.16
+          ]
+        }
+      },
+      "head_change": {
+        "won": {
+          "changed": 0,
+          "no_clear_change": 54,
+          "unreadable": 0,
+          "evaluable": 54,
+          "total": 54,
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "series_with_evaluable_rounds": 34,
+          "series_with_changes": 0
+        },
+        "lost": {
+          "changed": 3,
+          "no_clear_change": 36,
+          "unreadable": 0,
+          "evaluable": 39,
+          "total": 39,
+          "rate": 0.07692307692307693,
+          "ci_95": [
+            0.0,
+            0.17142857142857143
+          ],
+          "series_with_evaluable_rounds": 29,
+          "series_with_changes": 3
+        },
+        "lost_minus_won": {
+          "rate": 0.07692307692307693,
+          "ci_95": [
+            0.0,
+            0.17142857142857143
+          ]
+        }
+      },
+      "mouth_change": {
+        "won": {
+          "changed": 4,
+          "no_clear_change": 44,
+          "unreadable": 6,
+          "evaluable": 48,
+          "total": 54,
+          "rate": 0.08333333333333333,
+          "ci_95": [
+            0.019230769230769232,
+            0.1702127659574468
+          ],
+          "series_with_evaluable_rounds": 32,
+          "series_with_changes": 4
+        },
+        "lost": {
+          "changed": 2,
+          "no_clear_change": 29,
+          "unreadable": 8,
+          "evaluable": 31,
+          "total": 39,
+          "rate": 0.06451612903225806,
+          "ci_95": [
+            0.0,
+            0.16216216216216217
+          ],
+          "series_with_evaluable_rounds": 24,
+          "series_with_changes": 2
+        },
+        "lost_minus_won": {
+          "rate": -0.018817204301075266,
+          "ci_95": [
+            -0.14091952897131166,
+            0.11060828877005327
+          ]
+        }
+      }
+    }
+  },
+  "expanded_cross_half_sensitivity": {
+    "rounds": 97,
+    "series": 47,
+    "maps": 55,
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 2026120909,
+    "round_pair_gap_s": {
+      "min": 0.083,
+      "p25": 0.134,
+      "median": 0.134,
+      "p75": 0.293,
+      "max": 3.329
+    },
+    "identical_masked_pairs": 0,
+    "both_readable_rounds": {
+      "won": 49,
+      "lost": 33
+    },
+    "estimates": {
+      "any_change": {
+        "won": {
+          "changed": 4,
+          "no_clear_change": 45,
+          "unreadable": 7,
+          "evaluable": 49,
+          "total": 56,
+          "rate": 0.08163265306122448,
+          "ci_95": [
+            0.018867924528301886,
+            0.16666666666666666
+          ],
+          "series_with_evaluable_rounds": 33,
+          "series_with_changes": 4
+        },
+        "lost": {
+          "changed": 4,
+          "no_clear_change": 29,
+          "unreadable": 8,
+          "evaluable": 33,
+          "total": 41,
+          "rate": 0.12121212121212122,
+          "ci_95": [
+            0.027777777777777776,
+            0.25
+          ],
+          "series_with_evaluable_rounds": 26,
+          "series_with_changes": 4
+        },
+        "lost_minus_won": {
+          "rate": 0.03957946815089673,
+          "ci_95": [
+            -0.1,
+            0.19155637254901936
+          ]
+        }
+      },
+      "head_change": {
+        "won": {
+          "changed": 0,
+          "no_clear_change": 56,
+          "unreadable": 0,
+          "evaluable": 56,
+          "total": 56,
+          "rate": 0.0,
+          "ci_95": [
+            0.0,
+            0.0
+          ],
+          "series_with_evaluable_rounds": 36,
+          "series_with_changes": 0
+        },
+        "lost": {
+          "changed": 3,
+          "no_clear_change": 38,
+          "unreadable": 0,
+          "evaluable": 41,
+          "total": 41,
+          "rate": 0.07317073170731707,
+          "ci_95": [
+            0.0,
+            0.16666666666666666
+          ],
+          "series_with_evaluable_rounds": 31,
+          "series_with_changes": 3
+        },
+        "lost_minus_won": {
+          "rate": 0.07317073170731707,
+          "ci_95": [
+            0.0,
+            0.16666666666666666
+          ]
+        }
+      },
+      "mouth_change": {
+        "won": {
+          "changed": 4,
+          "no_clear_change": 45,
+          "unreadable": 7,
+          "evaluable": 49,
+          "total": 56,
+          "rate": 0.08163265306122448,
+          "ci_95": [
+            0.018867924528301886,
+            0.16666666666666666
+          ],
+          "series_with_evaluable_rounds": 33,
+          "series_with_changes": 4
+        },
+        "lost": {
+          "changed": 3,
+          "no_clear_change": 30,
+          "unreadable": 8,
+          "evaluable": 33,
+          "total": 41,
+          "rate": 0.09090909090909091,
+          "ci_95": [
+            0.0,
+            0.2
+          ],
+          "series_with_evaluable_rounds": 26,
+          "series_with_changes": 3
+        },
+        "lost_minus_won": {
+          "rate": 0.009276437847866428,
+          "ci_95": [
+            -0.1214464646910962,
+            0.14828553921568616
+          ]
+        }
+      }
+    }
+  }
+}
