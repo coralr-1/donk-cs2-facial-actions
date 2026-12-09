@@ -1,0 +1,31 @@
+{
+  "frozen_inputs_sha256": {
+    "experiments/blind_round_end_2026-12-09/freeze_manifest.json": "932606d930996e4966036a08172f478c0080d6233e7a370ddb3500409f4acb48",
+    "experiments/blind_round_end_2026-12-09/pair_key.jsonl": "d12d02e1abf825fdc12703c944d8bcb8d4ffa38ff7a7b623256bd28cce1d62ac",
+    "experiments/blind_round_end_2026-12-09/review_freeze.json": "84e094a33a2e5bbdbe477d03bcb62282359fc0b9359823ee444c2b5d680b412f",
+    "experiments/blind_round_end_sequences_2026-12-09/review_freeze.json": "71af4d6140f6a493e19e7eea603a9c69a1f2a317a5f66de0edf8471b02f4a1f1",
+    "experiments/blind_round_end_sequences_2026-12-09/sequence_key.jsonl": "d9c8604ea35273970ca64cdfc328f55ed1225b2f1d3f37a4ee7c58f2576fe76f",
+    "experiments/blind_round_end_sequences_2026-12-09/source_freeze.json": "dddc694059cb53929eb929ecc43e09c0004a96805ef9a058dc759d68a98ad76b",
+    "experiments/blind_round_end_extension_2026-12-09/review_freeze.json": "78e311b77b6691e2aeae5d34461c9ba7511e0d96175bcd106ee1b2a5362a9f11",
+    "experiments/blind_round_end_extension_2026-12-09/sequence_key.jsonl": "211598b881a1da39f2e2abc3de942e1b93c4cf1f2685ccfa6188a9419b243fb6",
+    "experiments/blind_round_end_extension_2026-12-09/source_freeze.json": "5c6c17808fc4fbdd6e430acdf43f3352ef326ef346c8afef01c9c7df4cf0c362",
+    "experiments/blind_round_end_same_half_2026-12-09/demo_supplement.jsonl": "f4096d96a090fd8b5914fa5fafc8e9f2b74dab4f2bdc9be8811d5952a3a561db",
+    "experiments/blind_round_end_same_half_2026-12-09/review_freeze.json": "ff272b65b2c1090c94e3e46437dd9cc0a8d4bf49ca870b52d6fda4c88355b640",
+    "experiments/blind_round_end_same_half_2026-12-09/sequence_key.jsonl": "95a548bed05cd94dd1934028100132ed5e18177a36ececcd1324d820028ac1f0",
+    "experiments/blind_round_end_same_half_2026-12-09/source_freeze.json": "dd81acaac6e73b2e63370c4a841b535583e15d49fa4bfad5a183311260ddbf02",
+    "experiments/blind_round_end_independent_controls_2026-12-09/demo_supplement.jsonl": "6a5d5bedeaeb7ef4f8d60b44188936bcd6079826b72b8ac3c01acd2dd051e798",
+    "experiments/blind_round_end_independent_controls_2026-12-09/review_freeze.json": "de96eb1ee3794ab27c32f2324093cd919c26398ea25f32f44093b79d3ba2fd0d",
+    "experiments/blind_round_end_independent_controls_2026-12-09/sequence_key.jsonl": "ab0c4ea0f84e01f172fe8e2053675f25fce439670798c8a2b1036fbc6a0aee7a",
+    "experiments/blind_round_end_independent_controls_2026-12-09/source_freeze.json": "1ab7ed8999c002f56971ad97727f5ed4369d73be7d5ff879e03282ae72f83e1e",
+    "experiments/blind_round_end_multiseries_2026-12-09/demo_supplement.jsonl": "1f9c111090412bff0aa883b0c749cb765b0759c8ba5f3819b6f416f5709299a1",
+    "experiments/blind_round_end_multiseries_2026-12-09/review_freeze.json": "cee340c1b8e407700d104301e1f2820a4e8acd1e3024ad1ef709cc7f10b0ea56",
+    "experiments/blind_round_end_multiseries_2026-12-09/sequence_key.jsonl": "686ff43f7b84821495e309682c6e843cebd555036771663c7c5b72c45cd0c607",
+    "experiments/blind_round_end_multiseries_2026-12-09/source_freeze.json": "b44c2cfbe520c1a7ff787fea0cb0d09b7221ebc8d91cfcbab22aafefdb27fb11"
+  },
+  "public_dataset_sha256": {
+    "round_labels.jsonl": "d529e13e7ee05658ee0d56957351b5420bb14c9f6cbcf228d11a0f6be7e0a413",
+    "sampling_frame.jsonl": "a745dc0420028706aa8a2cce5261c5492a4c56e8ce0e688730a5aa7412958f23",
+    "image_features.jsonl": "83223514995a3bdb5387f7fe7edcb9a5746d7855f985061abb7223f38c8262e3"
+  },
+  "review_kit_seed": 2026120949
+}

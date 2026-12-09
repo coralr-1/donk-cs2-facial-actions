@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09k",
+  "version": "2026-12-09l",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "73a1a42ef276dcb92fccc13b328b4388e68f3c27f9bd5a181382b768bbf1d3e8",
-      "bytes": 8089
+      "sha256": "79a96c6d3ddcb71bd78e148d85547b810b01b16b0f47f21f89c2ae8e51859814",
+      "bytes": 8289
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -823,6 +823,93 @@
     "experiments/blind_round_end_multiseries_2026-12-09/source_freeze.json": {
       "sha256": "b44c2cfbe520c1a7ff787fea0cb0d09b7221ebc8d91cfcbab22aafefdb27fb11",
       "bytes": 155
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/METHODS_RESULTS_EN.md": {
+      "sha256": "164278d2f6b18cfcd9fbcdddb099aaa8049dfa728c93ec70816446116c7cf5b3",
+      "bytes": 3721
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/PROTOCOL.md": {
+      "sha256": "30403ea5a7ab52a07ae88a745a66c0fb2bd4969e5c57efe3cd8dade933942237",
+      "bytes": 4814
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/README.md": {
+      "sha256": "247cc51ca3ca86d950f16cce13d39e5e87782e7dd00b7b8f3546d47cfce90d4c",
+      "bytes": 9340
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/benchmark_figure.png": {
+      "sha256": "7c2df1f01fb3cee79c8318f1d55fc5d586710fdf65ea12841bab5886cf4118b8",
+      "bytes": 163733
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/benchmark_figure.svg": {
+      "sha256": "cd7edc46a204e9337584b614260c45269d3cbc1671660ccb467e2b66e4a946a6",
+      "bytes": 82148
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/held_out_capture_audit.jsonl": {
+      "sha256": "207666b6990f25629f3f8777773c5b873f1a68369722943800521b70f868b5f1",
+      "bytes": 8282,
+      "rows": 12
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/held_out_capture_freeze.json": {
+      "sha256": "3651713ebb59d75daca91864a11f5388ff3e43ee0e4f2e088ce35b1dadeaa9ca",
+      "bytes": 246
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/held_out_capture_plan.jsonl": {
+      "sha256": "81ffcf7386758794b239af6a6e0498b90056e4d673ce072d90b5f15999c70475",
+      "bytes": 7101,
+      "rows": 12
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/image_features.jsonl": {
+      "sha256": "83223514995a3bdb5387f7fe7edcb9a5746d7855f985061abb7223f38c8262e3",
+      "bytes": 42555,
+      "rows": 100
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/input_manifest.json": {
+      "sha256": "8e70f1b13c927272fb06112815b02cbaaa029a4df55c16ea3e5f597b8b4073f3",
+      "bytes": 3419
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/out_of_fold_predictions.jsonl": {
+      "sha256": "ac2ffcf2b5bee64b21545a159623961acfe0c0e241796a4ab6f1b41fb5bb6d8c",
+      "bytes": 62673,
+      "rows": 158
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/requirements.txt": {
+      "sha256": "1c24f8879fa19619fa264b96eb1d9945577cb779acfc06108090c0dcf4da22a0",
+      "bytes": 97
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/results.json": {
+      "sha256": "c12040a824cbdd3b4325dbd5f254c1bf360e3f90eb4676f62c4eb99f23cf709b",
+      "bytes": 43861
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/round_labels.jsonl": {
+      "sha256": "d529e13e7ee05658ee0d56957351b5420bb14c9f6cbcf228d11a0f6be7e0a413",
+      "bytes": 117844,
+      "rows": 100
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/sampling_frame.jsonl": {
+      "sha256": "a745dc0420028706aa8a2cce5261c5492a4c56e8ce0e688730a5aa7412958f23",
+      "bytes": 1057329,
+      "rows": 5399
+    },
+    "experiments/tog_round_end_benchmark_2026-12-09/splits.jsonl": {
+      "sha256": "d5b9c3e0d1670cca5e9e8f256f073ac35f5a65f179bcb24cea27411f04690b0f",
+      "bytes": 14962,
+      "rows": 62
+    },
+    "scripts/prepare_tog_benchmark.py": {
+      "sha256": "1962f523891d4ca4da269a945763e3996986e7b14e495ff542709088b76dc102",
+      "bytes": 12701
+    },
+    "scripts/analyze_tog_benchmark.py": {
+      "sha256": "cf9ff75f4b29a91258f3abbc02fad2a7cb6587b69d4e36add47d9a75d5265bdf",
+      "bytes": 17316
+    },
+    "scripts/score_tog_second_review.py": {
+      "sha256": "388f61f97fb4abbcd1d29e88323e9c70cba747434baffc07db4709ad6cd29c34",
+      "bytes": 3467
+    },
+    "scripts/plot_tog_benchmark.py": {
+      "sha256": "28457cca8d6416643f9570a872656cdfa1a46b5abc64c8b70640da5e9fa8023c",
+      "bytes": 4498
     }
   }
 }
