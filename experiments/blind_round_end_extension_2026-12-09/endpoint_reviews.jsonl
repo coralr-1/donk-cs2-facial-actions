@@ -1,0 +1,5 @@
+{"sequence_id": "E001", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "侧脸朝向与倾角接近", "mouth_note": "两张端点的唇缝均较窄，邻帧走势相近"}
+{"sequence_id": "E002", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点均侧向画面左方，鼻梁角度接近", "mouth_note": "可见稳定的窄唇缝"}
+{"sequence_id": "E003", "head_change": "no_clear_change", "mouth_change": "changed", "head_note": "两张端点均略向画面左方，头部位置相近", "mouth_note": "A 端点唇线收窄，B 端点可见小开口。B1 至 B4 的小开口持续可见"}
+{"sequence_id": "E004", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "耳机与鼻梁的方向基本一致", "mouth_note": "两端点开度接近，局部帧能见轻微唇缝变化"}
+{"sequence_id": "E005", "head_change": "no_clear_change", "mouth_change": "unreadable", "head_note": "两端点头部朝向相近", "mouth_note": "麦克风横在唇间区域，无法辨认小幅张合"}
