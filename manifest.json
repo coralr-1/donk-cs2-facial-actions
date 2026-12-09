@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10a",
+  "version": "2026-12-10b",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "6cef9d225bb77fd1e27a95aa0d52148bd2e3ad4be5f141bbf353214dc5acafbe",
-      "bytes": 8702
+      "sha256": "f57f2e848666439e8c002c839f9204f49807fbdb5c47f7327a6f9dba581d5808",
+      "bytes": 8910
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1078,6 +1078,93 @@
     "scripts/validate_tog_external.py": {
       "sha256": "de5c072b21ad6fb5ec2880bfcdec278ac022c5dea7fbd55a077c041c91b27f65",
       "bytes": 9583
+    },
+    "experiments/tog_rare_strata_2026-12-10/PROTOCOL.md": {
+      "sha256": "3e2f9724d4993ef412ad06fb10cd281084c3b26b10d964c03354853a8efa388b",
+      "bytes": 2888
+    },
+    "experiments/tog_rare_strata_2026-12-10/README.md": {
+      "sha256": "242d8653590744447f3f728a8206b548291d09b005a50f13823d081adced3011",
+      "bytes": 4978
+    },
+    "experiments/tog_rare_strata_2026-12-10/capture_audit.jsonl": {
+      "sha256": "3d5910694758df0b90d87a9994306873d3801867c8a269accfa2547087561f15",
+      "bytes": 27964,
+      "rows": 59
+    },
+    "experiments/tog_rare_strata_2026-12-10/contemporary_frozen_queue.jsonl": {
+      "sha256": "61d5e556cba40be87f5c18564531aab4da43efa05f7c0f850e38112b95b8cae2",
+      "bytes": 30830,
+      "rows": 32
+    },
+    "experiments/tog_rare_strata_2026-12-10/contemporary_queue_freeze.json": {
+      "sha256": "dae49ef9719a20df9c73e48989b07de5835f1c7fed1e6595902e0e4585226f20",
+      "bytes": 250
+    },
+    "experiments/tog_rare_strata_2026-12-10/endpoint_reviews.jsonl": {
+      "sha256": "595dfe0ce93eec896ef5062158ae0f00d3ab994dcc6174d90c68435257a56326",
+      "bytes": 419,
+      "rows": 2
+    },
+    "experiments/tog_rare_strata_2026-12-10/external_rounds.jsonl": {
+      "sha256": "9d82d22637d434a253988dbbe5930ef9d44aa018bd67ba565498aaccf32f2008",
+      "bytes": 1510,
+      "rows": 2
+    },
+    "experiments/tog_rare_strata_2026-12-10/frame_key.jsonl": {
+      "sha256": "2c8d1b4573e4455dd1abee28b085b134702b59203c803f89f28b0505b99c39ec",
+      "bytes": 11466,
+      "rows": 30
+    },
+    "experiments/tog_rare_strata_2026-12-10/frame_reviews.jsonl": {
+      "sha256": "07922dc7ce08aa5a43784c6781c3c255bb6512e80f24b9396b21e2e604af318f",
+      "bytes": 3262,
+      "rows": 30
+    },
+    "experiments/tog_rare_strata_2026-12-10/frozen_queue.jsonl": {
+      "sha256": "c05dba8b15ab020398589b28838070da9362649dcc685b6a889e3f6208ba157f",
+      "bytes": 17267,
+      "rows": 27
+    },
+    "experiments/tog_rare_strata_2026-12-10/predictions.jsonl": {
+      "sha256": "b95526efdb8cd9e4a96dd139a8a28f20f7b19ce6b10ca76ffefe77a0883b22c1",
+      "bytes": 496,
+      "rows": 2
+    },
+    "experiments/tog_rare_strata_2026-12-10/queue_freeze.json": {
+      "sha256": "f73276257caec6f323a21d3db9751c0240c9ed3ca501f2f97708d0e0dc4b84bf",
+      "bytes": 1649
+    },
+    "experiments/tog_rare_strata_2026-12-10/requirements.txt": {
+      "sha256": "1c24f8879fa19619fa264b96eb1d9945577cb779acfc06108090c0dcf4da22a0",
+      "bytes": 97
+    },
+    "experiments/tog_rare_strata_2026-12-10/results.json": {
+      "sha256": "29b164b69c233f83561479767ea9d350b16bcf3ba4cf5d9b2e5de3d5cf5e8d13",
+      "bytes": 8528
+    },
+    "experiments/tog_rare_strata_2026-12-10/sequence_key.jsonl": {
+      "sha256": "e90f5b741878dcf5e47603b2487c6487c202792c7df2b06e44d1d40598a163ac",
+      "bytes": 1411,
+      "rows": 2
+    },
+    "experiments/tog_rare_strata_2026-12-10/source_freeze.json": {
+      "sha256": "2d42d4eaac34bb8fd123c00514703198c4de4fbd653db96fd4b4898343322ccc",
+      "bytes": 274
+    },
+    "experiments/tog_rare_strata_2026-12-10/window_key.jsonl": {
+      "sha256": "eee2e7c3776b002eece2303096c34fdd2866799c6316620806a6d9f1bfe60687",
+      "bytes": 2808,
+      "rows": 8
+    },
+    "experiments/tog_rare_strata_2026-12-10/window_reviews.jsonl": {
+      "sha256": "4b91d8493698ab780c76b9e5fabfe5b8491ea4e52fb32fd1ef21dbabb8846203",
+      "bytes": 1418,
+      "rows": 8
+    },
+    "scripts/analyze_tog_rare_strata.py": {
+      "sha256": "f43f86de699be9e00b46437674390adb7971486db49d39c7ca2d6885adc5cd66",
+      "bytes": 9796
     }
   }
 }

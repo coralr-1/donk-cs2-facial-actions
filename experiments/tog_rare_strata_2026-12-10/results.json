@@ -1,0 +1,287 @@
+{
+  "capture": {
+    "queued_rounds": 59,
+    "queued_series": 22,
+    "decode_windows": 65,
+    "unique_source_images": 30,
+    "primary_images": 20,
+    "accepted": 2,
+    "statuses": {
+      "camera_missing": 5,
+      "camera_cut": 2,
+      "other_camera": 21,
+      "timing_unresolved": 26,
+      "only_replay_or_static": 3,
+      "accepted": 2
+    },
+    "by_role": {
+      "survivor_loss": {
+        "camera_missing": 4,
+        "camera_cut": 1,
+        "other_camera": 2
+      },
+      "survivor_win_control": {
+        "camera_cut": 1,
+        "other_camera": 10,
+        "accepted": 2,
+        "only_replay_or_static": 1
+      },
+      "win_after_death": {
+        "other_camera": 9,
+        "timing_unresolved": 26,
+        "only_replay_or_static": 2,
+        "camera_missing": 1
+      }
+    },
+    "complete_survivor_pairs": 0
+  },
+  "nearest_endpoint_counts": {
+    "head_change": {
+      "no_clear_change": 2
+    },
+    "mouth_change": {
+      "no_clear_change": 2
+    },
+    "any_change": {
+      "no_clear_change": 2
+    }
+  },
+  "equal_duration_results": {
+    "0.4": {
+      "complete_camera_pairs": 2,
+      "rounds": [
+        {
+          "sequence_id": "V001",
+          "non_settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V001_F12",
+            "last": "V001_F13",
+            "gap_s": 0.4004,
+            "first_s": 1792.092092,
+            "last_s": 1792.492492,
+            "control_offset_s": 3.5,
+            "control_note": "The 1.50 s window crosses the xertioN-to-donk switch and killfeed activity. The 2.50 s reference is xertioN. The 3.50 s window is a continuous named donk camera, with no killfeed update.",
+            "review_id": "A01",
+            "A_is_last": true,
+            "rejected_offsets_s": [
+              1.5,
+              2.5
+            ],
+            "head_change": "no_clear_change",
+            "mouth_change": "unreadable",
+            "any_change": "unreadable"
+          },
+          "settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V001_F05",
+            "last": "V001_F11",
+            "gap_s": 0.400401,
+            "first_s": 1795.962629,
+            "last_s": 1796.36303,
+            "control_offset_s": null,
+            "control_note": null,
+            "review_id": "A02",
+            "A_is_last": true,
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change",
+            "any_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V002",
+          "non_settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V002_F12",
+            "last": "V002_F13",
+            "gap_s": 0.4004,
+            "first_s": 1920.16825,
+            "last_s": 1920.56865,
+            "control_offset_s": 1.5,
+            "control_note": "Both windows stay in the same live named donk camera, with an unchanged killfeed. Older killfeed entries already exist at the start.",
+            "review_id": "A04",
+            "A_is_last": false,
+            "rejected_offsets_s": [],
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change",
+            "any_change": "no_clear_change"
+          },
+          "settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V002_F05",
+            "last": "V002_F11",
+            "gap_s": 0.4004,
+            "first_s": 1922.036783,
+            "last_s": 1922.437183,
+            "control_offset_s": null,
+            "control_note": null,
+            "review_id": "A08",
+            "A_is_last": false,
+            "head_change": "no_clear_change",
+            "mouth_change": "changed",
+            "any_change": "changed"
+          }
+        }
+      ],
+      "counts": {
+        "any_change": {
+          "settlement": {
+            "no_clear_change": 1,
+            "changed": 1
+          },
+          "non_settlement": {
+            "unreadable": 1,
+            "no_clear_change": 1
+          }
+        },
+        "head_change": {
+          "settlement": {
+            "no_clear_change": 2
+          },
+          "non_settlement": {
+            "no_clear_change": 2
+          }
+        },
+        "mouth_change": {
+          "settlement": {
+            "no_clear_change": 1,
+            "changed": 1
+          },
+          "non_settlement": {
+            "unreadable": 1,
+            "no_clear_change": 1
+          }
+        }
+      }
+    },
+    "0.9": {
+      "complete_camera_pairs": 2,
+      "rounds": [
+        {
+          "sequence_id": "V001",
+          "non_settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V001_F15",
+            "last": "V001_F13",
+            "gap_s": 0.867534,
+            "first_s": 1791.624958,
+            "last_s": 1792.492492,
+            "control_offset_s": 3.5,
+            "control_note": "The 1.50 s window crosses the xertioN-to-donk switch and killfeed activity. The 2.50 s reference is xertioN. The 3.50 s window is a continuous named donk camera, with no killfeed update.",
+            "review_id": "A05",
+            "A_is_last": true,
+            "rejected_offsets_s": [
+              1.5,
+              2.5
+            ],
+            "head_change": "no_clear_change",
+            "mouth_change": "unreadable",
+            "any_change": "unreadable"
+          },
+          "settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V001_F05",
+            "last": "V001_F14",
+            "gap_s": 0.867534,
+            "first_s": 1795.962629,
+            "last_s": 1796.830163,
+            "control_offset_s": null,
+            "control_note": null,
+            "review_id": "A07",
+            "A_is_last": true,
+            "head_change": "changed",
+            "mouth_change": "no_clear_change",
+            "any_change": "changed"
+          }
+        },
+        {
+          "sequence_id": "V002",
+          "settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V002_F05",
+            "last": "V002_F14",
+            "gap_s": 0.867534,
+            "first_s": 1922.036783,
+            "last_s": 1922.904317,
+            "control_offset_s": null,
+            "control_note": null,
+            "review_id": "A03",
+            "A_is_last": true,
+            "head_change": "no_clear_change",
+            "mouth_change": "changed",
+            "any_change": "changed"
+          },
+          "non_settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V002_F15",
+            "last": "V002_F13",
+            "gap_s": 0.867533,
+            "first_s": 1919.701117,
+            "last_s": 1920.56865,
+            "control_offset_s": 1.5,
+            "control_note": "Both windows stay in the same live named donk camera, with an unchanged killfeed. Older killfeed entries already exist at the start.",
+            "review_id": "A06",
+            "A_is_last": true,
+            "rejected_offsets_s": [],
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change",
+            "any_change": "no_clear_change"
+          }
+        }
+      ],
+      "counts": {
+        "any_change": {
+          "settlement": {
+            "changed": 2
+          },
+          "non_settlement": {
+            "unreadable": 1,
+            "no_clear_change": 1
+          }
+        },
+        "head_change": {
+          "settlement": {
+            "changed": 1,
+            "no_clear_change": 1
+          },
+          "non_settlement": {
+            "no_clear_change": 2
+          }
+        },
+        "mouth_change": {
+          "settlement": {
+            "no_clear_change": 1,
+            "changed": 1
+          },
+          "non_settlement": {
+            "unreadable": 1,
+            "no_clear_change": 1
+          }
+        }
+      }
+    }
+  },
+  "external_validation": {
+    "frozen_model_sha256": "ebb939f501186a0dc52a6318452ec59c3fa99dcec3c4d70ec6947fb7bf8bf085",
+    "readable_rounds": 2,
+    "positive_rounds": 0,
+    "series": 2,
+    "rank_metrics_status": "both_classes_required_for_ranking",
+    "metrics": {}
+  }
+}
