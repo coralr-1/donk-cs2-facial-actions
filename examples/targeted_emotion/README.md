@@ -1,5 +1,7 @@
 # donk 六类情绪定向补采
 
+[2026 年 12 月 9 日强烈挫败筛查与实拍案例](SEVERE_REVIEW.md)新增 5 张合格截图，均来自 G2 的既有片段。定向补采累计 125 张，原库与补采合计 10,383 张。
+
 2026 年 12 月 8 日的均衡补采新增 51 张，均发生在结算后，涉及 13 个地图回合。两轮定向补采累计 120 张，结算前 24 张，结算后 96 张，涉及 23 个地图回合。与 10,258 张底库合计 10,378 张。
 
 [补采浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html) · [逐图 JSONL](frames.jsonl) · [片段索引](episodes.jsonl) · [筛查窗口](window_audit.jsonl) · [分类计数](coverage.json)

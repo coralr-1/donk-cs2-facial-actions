@@ -1,6 +1,6 @@
 {
   "protocol": "targeted_visual_context_v1",
-  "frames": 120,
+  "frames": 125,
   "episodes": 29,
   "map_rounds": 23,
   "distinct_map_rounds_new_to_base": 4,
@@ -18,7 +18,7 @@
     "frustrated": 25,
     "excited": 28,
     "relieved": 21,
-    "severe_frustration_candidate": 4
+    "severe_frustration_candidate": 9
   },
   "episodes_by_label": {
     "tense": 4,
@@ -37,13 +37,45 @@
     "severe_frustration_candidate": 0
   },
   "frames_by_phase": {
-    "after_round_end": 96,
+    "after_round_end": 101,
     "before_round_end": 24
   },
   "rejected_frames": {
     "previous_frame_within_31_ms": 48
   },
   "latest_batch": {
+    "id": "severe_followup_2026-12-09",
+    "frames": 5,
+    "frames_by_label": {
+      "tense": 0,
+      "pleased": 0,
+      "frustrated": 0,
+      "excited": 0,
+      "relieved": 0,
+      "severe_frustration_candidate": 5
+    },
+    "touched_map_rounds": 1,
+    "new_map_rounds_to_cohort": 0,
+    "new_episodes_by_label": {
+      "tense": 0,
+      "pleased": 0,
+      "frustrated": 0,
+      "excited": 0,
+      "relieved": 0,
+      "severe_frustration_candidate": 0
+    },
+    "windows_searched": 50,
+    "windows_decoded": 50,
+    "windows_included": 1
+  },
+  "windows_searched": 194,
+  "selection_stage": {
+    "not_decoded": 3,
+    "decoded_without_accepted_label": 159,
+    "included": 29,
+    "discarded_after_dedup": 3
+  },
+  "previous_batch": {
     "id": "balanced_2026-12-08",
     "frames": 51,
     "frames_by_label": {
@@ -69,11 +101,17 @@
     "windows_included": 13,
     "rejected_frames": {}
   },
-  "windows_searched": 144,
-  "selection_stage": {
-    "not_decoded": 3,
-    "decoded_without_accepted_label": 110,
-    "included": 28,
-    "discarded_after_dedup": 3
+  "severe_followup": {
+    "batch": "severe_followup_2026-12-09",
+    "screened_windows": 50,
+    "screened_maps": 37,
+    "screened_matches": 31,
+    "windows_new_to_prior_targeted_audit": 49,
+    "added_screenshots": 5,
+    "new_independent_episodes": 0,
+    "total_class_screenshots": 15,
+    "total_independent_episodes": 1,
+    "screening_example_stills": 18,
+    "screening_example_rounds": 4
   }
 }
