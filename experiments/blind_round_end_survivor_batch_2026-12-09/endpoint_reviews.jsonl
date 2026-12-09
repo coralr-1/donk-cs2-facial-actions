@@ -1,0 +1,3 @@
+{"sequence_id": "T001", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两侧端点保持斜向画面右侧，鼻梁和下颌朝向接近。", "mouth_note": "两侧端点均能看出小幅张口，邻帧的小幅形变未形成明确的端点差。"}
+{"sequence_id": "T002", "head_change": "no_clear_change", "mouth_change": "changed", "head_note": "两侧端点保持斜向画面左侧，头部位置和角度相近。", "mouth_note": "A 侧端点是可见小开口，B 侧端点唇缝明显更窄。两组邻帧的口部形状支持小幅张合差异。"}
+{"sequence_id": "T003", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两端点均斜向画面左侧，鼻梁及下颌朝向稳定。视线的细微移动单独不计头部转动。", "mouth_note": "十帧均为窄唇缝，两张端点的可见开度接近。"}
