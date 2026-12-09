@@ -1,28 +1,29 @@
-# 70 个候选回合的转播定位与核验
+# 70 个候选回合的转播核验
 
-70 个候选回合涉及 38 场系列赛。每个候选回合的关联转播均已成功解码至少一个导航探测窗。其中 41 个回合从 HUD、回合获胜提示和画面顺序核对了结算或紧邻结算的画面，29 个暂未完成同回合结算定位。读表时以 `status` 字段区分已核对结算和仅确认可播放的记录。赛事日全程和联播版可能包含多场比赛，未核定结算的 `probe_url` 提供搜索入口。
+70 个候选回合来自 38 场系列赛。此前已核对 41 个结算窗口，本轮完成剩余 **29 个**。新增记录保留比分变化前和更新后两张证据帧的原转播时标及哈希，结算时间按其区间报告。局内回放、暂停与相邻地图被排除。复核中，科隆站对 MOUZ 的 Ancient 第 10 回合曾出现相同比分跳变的回放，已按真实直播的 14179.4–14180.6 秒更新。
 
-[逐回合来源与判读记录](round_source_audit.jsonl) · [每类 3,405 张的进度](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#collection-target)
+[全部转播入口](ROUND_SOURCE_LINKS.md) · [逐回合来源](round_source_audit.jsonl) · [逐图浏览](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#collection-target)
 
-## 强烈挫败筛查
+## 强烈挫败和新增转播
 
-沿用本人阵亡、连败或图点、结算后 8 秒内，以及截图前可确认的 5 秒内阵亡的规则。同一连续镜头需有至少 3 张显示遮额或遮眼、且动作持续至少 0.55 秒。本轮强烈挫败新增 0 张、0 个独立片段。该类全库 15 张、1 个独立片段。标签记录可见动作与赛况，未取得选手自评。
+仍沿用本人阵亡、连败或图点、真实结算后 8 秒内，以及截图前可确认的 5 秒内阵亡的规则。同一连续镜头须有至少 3 张显示遮额或遮眼，动作持续至少 0.55 秒。本轮没有新增强烈挫败帧或独立片段。累计 **15 张，来自 1 个独立片段**。这些标签描述能看到的反应，暂无选手自评。
 
-- **Falcons · Nuke 第 3 回合**。Spirit 0:2 到 0:3，m0NESY 击杀 donk。donk 低头遮眼动作约在比分更新 10.4 秒后出现，归为普通受挫，入库 17 张、1 个新片段。 [结算原转播](https://www.youtube.com/watch?v=VAgXTXUNvJI&t=22441s) · [动作原转播](https://www.youtube.com/watch?v=VAgXTXUNvJI&t=22452s) · [逐图标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2387504_de_nuke_r3_frustrated)
-
-- **The MongolZ · Chengdu Dust2 第 20 回合**。图点失分后的镜头中，可见 donk 手碰耳罩并摘下耳机。连续画面没有显示遮额或遮眼。 [原转播](https://www.youtube.com/watch?v=g0dV-0z2CXQ&t=2653s)
+- **MOUZ · 奥斯汀 Major Nuke 第 21 回合**。10:10 到 10:11，Jimpphat 击杀 donk。donk 低视并触碰眼角，出现时距本人阵亡约 10 秒，本轮按普通受挫收录 19 张。 [比分结算](https://www.youtube.com/watch?v=w6nw37lnFbQ&t=20437s) · [逐帧动作](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2382614_de_nuke_r21_frustrated)
+- **新加坡 Major**。新增 PGL 官方转播 3 场、60 个已解码导航窗和 15 个细看片段。核看了部分图点、赛后和队伍画面。没有满足强烈挫败规则且能完成个人阵亡与实时镜头对齐的新片段，保留来源供后续逐回合复核。 [G2](https://www.youtube.com/watch?v=EOPK_JTDNPg) · [FUT](https://www.youtube.com/watch?v=6EviZkVqT4Y) · [MOUZ](https://www.youtube.com/watch?v=cCP74Fpo9Qg) · [细看记录](new_broadcast_screening.jsonl)
 
 ## 逐图入库
 
-本批新增 77 张，涉及 8 场系列赛的 10 个地图回合，新增 2 个回合与标签组合。本批全部画面出现在回合结算后。「松了一口气」本轮新增 10 张，归入已知的两次翻盘片段。所有入库帧保留观察依据、比分、回合前后、Demo 击杀线索和原转播时标。
+新增 **128 张，来自 7 个独立地图回合片段**。其中平静 69 张、4 个片段，受挫 31 张、2 个片段，松了一口气 28 张、1 个片段。连续帧保留观察依据、比分、回合阶段、Demo 击杀和原转播时标。「松了一口气」保留推断标签及其支持度。
+
+- **Dendele · Cache 第 9 回合 · 松了一口气**。Spirit 一度少两人，donk 五杀后把比分从 6:2 改写为 7:2。结算前具名小窗的嘴角较平，获胜后近景中露出笑容，并向队友转身伸手。 [具名小窗与比分](https://www.youtube.com/watch?v=PtYHZZKLY80&t=4103s) · [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2396924_de_cache_r9_relieved)
 
 | 分类 | 当前截图 | 本轮新增 | 距目标 | 含此类的地图回合 |
 |---|---:|---:|---:|---:|
 | 专注 | 7,864 | 0 | 0 | 248 |
-| 平静 | 1,824 | 11 | 1,581 | 143 |
+| 平静 | 1,893 | 69 | 1,512 | 147 |
 | 紧张 | 352 | 0 | 3,053 | 39 |
-| 愉快 | 186 | 12 | 3,219 | 31 |
-| 受挫 | 132 | 17 | 3,273 | 20 |
-| 激动 | 107 | 27 | 3,298 | 14 |
-| 松了一口气 | 87 | 10 | 3,318 | 5 |
+| 愉快 | 186 | 0 | 3,219 | 31 |
+| 受挫 | 163 | 31 | 3,242 | 22 |
+| 激动 | 107 | 0 | 3,298 | 14 |
+| 松了一口气 | 115 | 28 | 3,290 | 6 |
 | 强烈挫败（疑似心态崩溃） | 15 | 0 | 3,390 | 1 |

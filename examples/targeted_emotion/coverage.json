@@ -1,9 +1,9 @@
 {
   "protocol": "targeted_visual_context_v1",
-  "frames": 309,
-  "episodes": 39,
-  "map_rounds": 32,
-  "distinct_map_rounds_new_to_base": 5,
+  "frames": 437,
+  "episodes": 46,
+  "map_rounds": 39,
+  "distinct_map_rounds_new_to_base": 11,
   "label_names": {
     "composed": "平静",
     "tense": "紧张",
@@ -14,70 +14,70 @@
     "severe_frustration_candidate": "强烈挫败（疑似心态崩溃）"
   },
   "frames_by_label": {
-    "composed": 26,
+    "composed": 95,
     "tense": 57,
     "pleased": 48,
-    "frustrated": 50,
+    "frustrated": 81,
     "excited": 61,
-    "relieved": 58,
+    "relieved": 86,
     "severe_frustration_candidate": 9
   },
   "episodes_by_label": {
-    "composed": 2,
+    "composed": 6,
     "tense": 8,
     "pleased": 8,
-    "frustrated": 8,
+    "frustrated": 10,
     "excited": 9,
-    "relieved": 3,
+    "relieved": 4,
     "severe_frustration_candidate": 1
   },
   "episodes_in_new_rounds_by_label": {
-    "composed": 0,
+    "composed": 4,
     "tense": 2,
     "pleased": 1,
-    "frustrated": 3,
+    "frustrated": 5,
     "excited": 0,
     "relieved": 0,
     "severe_frustration_candidate": 0
   },
   "frames_by_phase": {
-    "after_round_end": 250,
+    "after_round_end": 378,
     "before_round_end": 59
   },
   "rejected_frames": {
     "previous_frame_within_31_ms": 48
   },
   "latest_batch": {
-    "id": "live_sources_2026-12-09",
-    "frames": 77,
+    "id": "complete_settlements_2026-12-09",
+    "frames": 128,
     "frames_by_label": {
-      "composed": 11,
-      "tense": 0,
-      "pleased": 12,
-      "frustrated": 17,
-      "excited": 27,
-      "relieved": 10,
-      "severe_frustration_candidate": 0
-    },
-    "touched_map_rounds": 10,
-    "new_map_rounds_to_cohort": 2,
-    "new_episodes_by_label": {
-      "composed": 1,
+      "composed": 69,
       "tense": 0,
       "pleased": 0,
-      "frustrated": 1,
+      "frustrated": 31,
       "excited": 0,
-      "relieved": 0,
+      "relieved": 28,
       "severe_frustration_candidate": 0
     },
-    "matches_with_frames": 8,
-    "independent_round_label_additions": 2,
-    "windows_included": 10
+    "touched_map_rounds": 7,
+    "new_map_rounds_to_cohort": 7,
+    "new_episodes_by_label": {
+      "composed": 4,
+      "tense": 0,
+      "pleased": 0,
+      "frustrated": 2,
+      "excited": 0,
+      "relieved": 1,
+      "severe_frustration_candidate": 0
+    },
+    "matches_with_frames": 7,
+    "independent_round_label_additions": 7,
+    "windows_included": 7
   },
   "collection_target": {
     "frames_per_class": 3405,
-    "total_frames": 10567,
-    "remaining_frames": 21132,
+    "total_frames": 10695,
+    "remaining_frames": 21004,
     "classes": [
       {
         "id": "excited",
@@ -85,7 +85,7 @@
         "frames": 107,
         "rounds": 14,
         "remaining": 3298,
-        "added_frames": 27,
+        "added_frames": 0,
         "base_by_evidence": {
           "convergent": 44,
           "sequence_supported": 2
@@ -98,7 +98,7 @@
         "frames": 186,
         "rounds": 31,
         "remaining": 3219,
-        "added_frames": 12,
+        "added_frames": 0,
         "base_by_evidence": {
           "visual_review_limited": 127,
           "visual_rechecked": 8,
@@ -109,15 +109,15 @@
       {
         "id": "relieved",
         "label": "松了一口气",
-        "frames": 87,
-        "rounds": 5,
-        "remaining": 3318,
-        "added_frames": 10,
+        "frames": 115,
+        "rounds": 6,
+        "remaining": 3290,
+        "added_frames": 28,
         "base_by_evidence": {
           "visual_review_limited": 20,
           "tentative": 9
         },
-        "supplemental_frames": 58
+        "supplemental_frames": 86
       },
       {
         "id": "tense",
@@ -151,30 +151,30 @@
       {
         "id": "composed",
         "label": "平静",
-        "frames": 1824,
-        "rounds": 143,
-        "remaining": 1581,
-        "added_frames": 11,
+        "frames": 1893,
+        "rounds": 147,
+        "remaining": 1512,
+        "added_frames": 69,
         "base_by_evidence": {
           "visual_rechecked": 1167,
           "tentative": 610,
           "visual_review_limited": 1,
           "sequence_supported": 20
         },
-        "supplemental_frames": 26
+        "supplemental_frames": 95
       },
       {
         "id": "frustrated",
         "label": "受挫",
-        "frames": 132,
-        "rounds": 20,
-        "remaining": 3273,
-        "added_frames": 17,
+        "frames": 163,
+        "rounds": 22,
+        "remaining": 3242,
+        "added_frames": 31,
         "base_by_evidence": {
           "visual_rechecked": 43,
           "visual_review_limited": 39
         },
-        "supplemental_frames": 50
+        "supplemental_frames": 81
       },
       {
         "id": "severe_frustration_candidate",
@@ -190,41 +190,39 @@
       }
     ]
   },
-  "windows_searched": 269,
+  "windows_searched": 309,
   "selection_stage": {
     "not_decoded": 3,
-    "decoded_without_accepted_label": 212,
-    "included": 51,
+    "decoded_without_accepted_label": 245,
+    "included": 58,
     "discarded_after_dedup": 3
   },
   "previous_batch": {
-    "id": "quota_2026-12-09",
-    "frames": 107,
+    "id": "live_sources_2026-12-09",
+    "frames": 77,
     "frames_by_label": {
-      "composed": 15,
-      "tense": 35,
-      "pleased": 16,
-      "frustrated": 8,
-      "excited": 6,
-      "relieved": 27,
+      "composed": 11,
+      "tense": 0,
+      "pleased": 12,
+      "frustrated": 17,
+      "excited": 27,
+      "relieved": 10,
       "severe_frustration_candidate": 0
     },
-    "touched_map_rounds": 12,
-    "new_map_rounds_to_cohort": 7,
+    "touched_map_rounds": 10,
+    "new_map_rounds_to_cohort": 2,
     "new_episodes_by_label": {
       "composed": 1,
-      "tense": 4,
-      "pleased": 1,
-      "frustrated": 2,
+      "tense": 0,
+      "pleased": 0,
+      "frustrated": 1,
       "excited": 0,
       "relieved": 0,
       "severe_frustration_candidate": 0
     },
-    "windows_searched": 23,
-    "windows_decoded": 23,
-    "windows_included": 12,
-    "independent_round_label_additions": 8,
-    "matches_with_frames": 12
+    "matches_with_frames": 8,
+    "independent_round_label_additions": 2,
+    "windows_included": 10
   },
   "severe_followup": {
     "batch": "severe_followup_2026-12-09",
@@ -240,13 +238,17 @@
     "screening_example_rounds": 4
   },
   "round_source_review": {
-    "batch": "live_sources_2026-12-09",
+    "batch": "complete_settlements_2026-12-09",
     "playable_round_sources": 70,
     "series_with_source": 38,
-    "settlements_reviewed": 41,
-    "pending_settlement_checks": 29,
+    "settlements_reviewed": 70,
+    "pending_settlement_checks": 0,
     "new_severe_screenshots": 0,
     "new_independent_severe_episodes": 0,
-    "late_cover_screenshots_labeled_frustrated": 17
+    "late_cover_screenshots_labeled_frustrated": 17,
+    "new_settlements_reviewed": 29,
+    "new_broadcast_series": 3,
+    "new_broadcast_nav_windows": 60,
+    "new_broadcast_detailed_windows": 15
   }
 }
