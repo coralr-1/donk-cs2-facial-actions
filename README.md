@@ -1,8 +1,8 @@
 # donk CS2 facial-action observations
 
-**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-09e)**
+**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-09f)**
 
-[分类进度与原转播](examples/targeted_emotion/README.md)每类 3,405 张的累计与缺口已列出。定向补采累计 437 张，覆盖 39 个地图回合。强烈挫败共 15 帧，来自同一 G2 回合片段。70 个候选回合均已核对结算和附近画面。
+[分类进度与原转播](examples/targeted_emotion/README.md)每类 3,405 张的累计与缺口已列出。定向补采累计 470 张，覆盖 40 个地图回合。强烈挫败累计 48 张，来自 G2 和 1win 两场的 2 个独立片段。70 个候选回合均已核对结算和附近画面。
 
 [香港站决赛遮脸动作案例](examples/targeted_emotion/SEVERE_REVIEW.md#香港站决赛的遮脸动作补查)记录 3 个地图回合的 19 张动作证据，含官方转播时标、击杀与比分。
 

@@ -1,9 +1,9 @@
 {
   "protocol": "targeted_visual_context_v1",
-  "frames": 437,
-  "episodes": 46,
-  "map_rounds": 39,
-  "distinct_map_rounds_new_to_base": 11,
+  "frames": 470,
+  "episodes": 47,
+  "map_rounds": 40,
+  "distinct_map_rounds_new_to_base": 12,
   "label_names": {
     "composed": "平静",
     "tense": "紧张",
@@ -20,7 +20,7 @@
     "frustrated": 81,
     "excited": 61,
     "relieved": 86,
-    "severe_frustration_candidate": 9
+    "severe_frustration_candidate": 42
   },
   "episodes_by_label": {
     "composed": 6,
@@ -29,7 +29,7 @@
     "frustrated": 10,
     "excited": 9,
     "relieved": 4,
-    "severe_frustration_candidate": 1
+    "severe_frustration_candidate": 2
   },
   "episodes_in_new_rounds_by_label": {
     "composed": 4,
@@ -38,46 +38,41 @@
     "frustrated": 5,
     "excited": 0,
     "relieved": 0,
-    "severe_frustration_candidate": 0
+    "severe_frustration_candidate": 1
   },
   "frames_by_phase": {
-    "after_round_end": 378,
+    "after_round_end": 411,
     "before_round_end": 59
   },
-  "rejected_frames": {
-    "previous_frame_within_31_ms": 48
-  },
+  "rejected_frames": {},
   "latest_batch": {
-    "id": "complete_settlements_2026-12-09",
-    "frames": 128,
+    "id": "live_death_followup_2026-12-09",
+    "frames": 33,
     "frames_by_label": {
-      "composed": 69,
+      "composed": 0,
       "tense": 0,
       "pleased": 0,
-      "frustrated": 31,
+      "frustrated": 0,
       "excited": 0,
-      "relieved": 28,
-      "severe_frustration_candidate": 0
+      "relieved": 0,
+      "severe_frustration_candidate": 33
     },
-    "touched_map_rounds": 7,
-    "new_map_rounds_to_cohort": 7,
+    "touched_map_rounds": 1,
+    "new_map_rounds_to_cohort": 1,
     "new_episodes_by_label": {
-      "composed": 4,
+      "composed": 0,
       "tense": 0,
       "pleased": 0,
-      "frustrated": 2,
+      "frustrated": 0,
       "excited": 0,
-      "relieved": 1,
-      "severe_frustration_candidate": 0
-    },
-    "matches_with_frames": 7,
-    "independent_round_label_additions": 7,
-    "windows_included": 7
+      "relieved": 0,
+      "severe_frustration_candidate": 1
+    }
   },
   "collection_target": {
     "frames_per_class": 3405,
-    "total_frames": 10695,
-    "remaining_frames": 21004,
+    "total_frames": 10728,
+    "remaining_frames": 20971,
     "classes": [
       {
         "id": "excited",
@@ -112,7 +107,7 @@
         "frames": 115,
         "rounds": 6,
         "remaining": 3290,
-        "added_frames": 28,
+        "added_frames": 0,
         "base_by_evidence": {
           "visual_review_limited": 20,
           "tentative": 9
@@ -154,7 +149,7 @@
         "frames": 1893,
         "rounds": 147,
         "remaining": 1512,
-        "added_frames": 69,
+        "added_frames": 0,
         "base_by_evidence": {
           "visual_rechecked": 1167,
           "tentative": 610,
@@ -169,7 +164,7 @@
         "frames": 163,
         "rounds": 22,
         "remaining": 3242,
-        "added_frames": 31,
+        "added_frames": 0,
         "base_by_evidence": {
           "visual_rechecked": 43,
           "visual_review_limited": 39
@@ -179,14 +174,14 @@
       {
         "id": "severe_frustration_candidate",
         "label": "强烈挫败（疑似心态崩溃）",
-        "frames": 15,
-        "rounds": 1,
-        "remaining": 3390,
-        "added_frames": 0,
+        "frames": 48,
+        "rounds": 2,
+        "remaining": 3357,
+        "added_frames": 33,
         "base_by_evidence": {
           "convergent": 6
         },
-        "supplemental_frames": 9
+        "supplemental_frames": 42
       }
     ]
   },
@@ -262,5 +257,18 @@
     "new_strict_rounds": 0,
     "strict_total_frames": 15,
     "strict_total_rounds": 1
+  },
+  "live_death_review": {
+    "review_batch": "live_death_followup_2026-12-09",
+    "additional_demo_candidates": 110,
+    "additional_candidate_series": 56,
+    "navigation_candidates": 34,
+    "settlements_reviewed": 27,
+    "series_reviewed": 10,
+    "new_frames": 33,
+    "new_independent_episodes": 1,
+    "combined_frames": 48,
+    "combined_independent_episodes": 2,
+    "case_episode_id": "2398742_de_anubis_r22_severe_frustration_candidate"
   }
 }
