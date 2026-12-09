@@ -1,0 +1,10 @@
+{"sequence_id": "F001", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点的鼻梁和下颌朝向接近", "mouth_note": "两个端点均能看出张口。邻帧开度先增大后缩小"}
+{"sequence_id": "F002", "head_change": "no_clear_change", "mouth_change": "changed", "head_note": "两张端点均向画面左侧，头部角度相近", "mouth_note": "A 端点有清楚的唇间开口，B 的唇缝收窄"}
+{"sequence_id": "F003", "head_change": "changed", "mouth_change": "no_clear_change", "head_note": "A 端点面部接近正向并低于 B，B 端点向画面右侧。A 后续几帧转向画面左侧", "mouth_note": "两张端点均见窄唇线"}
+{"sequence_id": "F004", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两个端点均斜向并略低头", "mouth_note": "唇线偏软但两侧形态相近，连续帧未见明显张合"}
+{"sequence_id": "F005", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点的侧脸方向相近", "mouth_note": "两张端点都只有很窄的唇线"}
+{"sequence_id": "F006", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点侧脸角度相近", "mouth_note": "两张端点均见窄唇线，未见清楚开合差别"}
+{"sequence_id": "F007", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点均略侧倾", "mouth_note": "A1 和 A2 可见牙齿，两个端点处的唇形接近"}
+{"sequence_id": "F008", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点均稍低头，鼻梁方向相近", "mouth_note": "两张端点均有近闭合的唇线"}
+{"sequence_id": "F009", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点面部角度一致", "mouth_note": "两张端点均有大小相近的小唇缝"}
+{"sequence_id": "F010", "head_change": "no_clear_change", "mouth_change": "no_clear_change", "head_note": "两张端点都侧向画面左侧", "mouth_note": "麦克风靠近下唇，上方可见稳定的窄唇缝"}

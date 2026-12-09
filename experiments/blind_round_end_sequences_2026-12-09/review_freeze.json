@@ -1,0 +1,13 @@
+{
+  "files": {
+    "frame_reviews.jsonl": {
+      "rows": 100,
+      "sha256": "fba602b17d5ce79a7996d7e9f9464e410f511e4a67813a8c3edf6dd4c11f6124"
+    },
+    "endpoint_reviews.jsonl": {
+      "rows": 10,
+      "sha256": "190bbe42519b64ad3190e7c9e05802351a254f6054877718ebab0e698e2da051"
+    }
+  },
+  "reviewers": 1
+}
