@@ -405,6 +405,10 @@
       "sha256": "a2a33e7e3a88352f423f75188506395850cb8f261a9d244ec7e5e11abd53dac2",
       "bytes": 84433,
       "rows": 70
+    },
+    "examples/targeted_emotion/ROUND_SOURCE_LINKS.md": {
+      "sha256": "fc5a6f359886a3d65f2a497cf4dd9f67ce92eec4c448247c71a63db046474342",
+      "bytes": 9068
     }
   }
 }
