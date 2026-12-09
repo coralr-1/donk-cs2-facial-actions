@@ -1,0 +1,3 @@
+{"sequence_id": "V001", "match_id": "2396018", "cohort": "locked_eligibility", "any_change": "no_clear_change", "capture_only": 0.03188043323545224, "capture_plus_legacy_image": 0.18977646000461812, "capture_plus_stabilized": 0.2415400725987164}
+{"sequence_id": "V002", "match_id": "2372349", "cohort": "locked_eligibility", "any_change": "no_clear_change", "capture_only": 0.028339602634117105, "capture_plus_legacy_image": 0.02145435995484557, "capture_plus_stabilized": 0.020006904696087794}
+{"sequence_id": "V003", "match_id": "2398725", "cohort": "locked_eligibility", "any_change": "no_clear_change", "capture_only": 0.02811890699886161, "capture_plus_legacy_image": 0.018890362317937764, "capture_plus_stabilized": 0.018747831513185896}

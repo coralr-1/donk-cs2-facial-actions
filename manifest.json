@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10b",
+  "version": "2026-12-10c",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "f57f2e848666439e8c002c839f9204f49807fbdb5c47f7327a6f9dba581d5808",
-      "bytes": 8910
+      "sha256": "4ac104b13096d5ce84bf4ee9d613f9ffc947aa8e91404411cc979874f9c598c9",
+      "bytes": 9116
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1165,6 +1165,104 @@
     "scripts/analyze_tog_rare_strata.py": {
       "sha256": "f43f86de699be9e00b46437674390adb7971486db49d39c7ca2d6885adc5cd66",
       "bytes": 9796
+    },
+    "experiments/tog_rare_recheck_2026-12-10/PROTOCOL.md": {
+      "sha256": "9630b7455629f42c70150c8733de91fba200aba596d9673a848c7ec1a842f281",
+      "bytes": 2654
+    },
+    "experiments/tog_rare_recheck_2026-12-10/README.md": {
+      "sha256": "9e601dd73d0a9f9c348e07d53e6673dd0db64ee017344567328144d8ff7db550",
+      "bytes": 3535
+    },
+    "experiments/tog_rare_recheck_2026-12-10/boundary_audit.jsonl": {
+      "sha256": "a2c5b82f0901d6374fee2f7113684093d4dd67edebdc43c57833befb59165e30",
+      "bytes": 22816,
+      "rows": 26
+    },
+    "experiments/tog_rare_recheck_2026-12-10/control_attempts.jsonl": {
+      "sha256": "7df56d78b7ecfe3e710ebb9212df078c42e28a8611e93315c378857a29326913",
+      "bytes": 2238,
+      "rows": 6
+    },
+    "experiments/tog_rare_recheck_2026-12-10/endpoint_reviews.jsonl": {
+      "sha256": "755674d3bc4022644fa02bf5ca1991e75f08ae4d1599e2486b35179640c99ee3",
+      "bytes": 791,
+      "rows": 3
+    },
+    "experiments/tog_rare_recheck_2026-12-10/external_rounds.jsonl": {
+      "sha256": "7a1121304be1cc09a17d42a5296661a328e6581381583bdd421fe2dfbaa52af0",
+      "bytes": 2264,
+      "rows": 3
+    },
+    "experiments/tog_rare_recheck_2026-12-10/frame_key.jsonl": {
+      "sha256": "8075f7c6b862c0373c6f895f0accda7abdb517f9b795ffa0f8b1bc4947d0a30e",
+      "bytes": 35558,
+      "rows": 89
+    },
+    "experiments/tog_rare_recheck_2026-12-10/frame_reviews.jsonl": {
+      "sha256": "5b4a1fcfb6b91ace0e8ee3bf2da3ca592f16056d2fe78290e75c50fc6a4d007b",
+      "bytes": 15698,
+      "rows": 89
+    },
+    "experiments/tog_rare_recheck_2026-12-10/inherited_queue.jsonl": {
+      "sha256": "45745f82892ccf1de6e65938c513404bc9b3c372f5a7e6a78051187f6a807f8a",
+      "bytes": 20681,
+      "rows": 26
+    },
+    "experiments/tog_rare_recheck_2026-12-10/new_capture_audit.jsonl": {
+      "sha256": "a0589c2e84944756410e8df7001e46626006104ccc35e6137320307f3000891e",
+      "bytes": 36997,
+      "rows": 58
+    },
+    "experiments/tog_rare_recheck_2026-12-10/new_frozen_queue.jsonl": {
+      "sha256": "dd518f13b499fd3816193244baa05f5b705e5d415b4fe496943742943d53861d",
+      "bytes": 32372,
+      "rows": 58
+    },
+    "experiments/tog_rare_recheck_2026-12-10/predictions.jsonl": {
+      "sha256": "f15ba84566f1ecc6078df650f340ebdc45f379b70a2af3c4bcf8769be21552a4",
+      "bytes": 744,
+      "rows": 3
+    },
+    "experiments/tog_rare_recheck_2026-12-10/queue_freeze.json": {
+      "sha256": "f3fd1ff96e0e1dd1d6a4d0e72dbf7c95515a3797af69b3dae72b5b9f8c6a3878",
+      "bytes": 540
+    },
+    "experiments/tog_rare_recheck_2026-12-10/requirements.txt": {
+      "sha256": "1c24f8879fa19619fa264b96eb1d9945577cb779acfc06108090c0dcf4da22a0",
+      "bytes": 97
+    },
+    "experiments/tog_rare_recheck_2026-12-10/results.json": {
+      "sha256": "5cfd964ed15a5ee78379e69cf939c78a4e7ab4ec152422c2a584318be58e5f10",
+      "bytes": 15021
+    },
+    "experiments/tog_rare_recheck_2026-12-10/sequence_key.jsonl": {
+      "sha256": "300c0ee966d8401963b7f5bc38770d9585d6a274ac5b032e77e3f482af3d03af",
+      "bytes": 2145,
+      "rows": 3
+    },
+    "experiments/tog_rare_recheck_2026-12-10/source_freeze.json": {
+      "sha256": "e12a8165e1939a7a8d533b648b880e6460f5de6317ba16f09f1a51dc47c3a58f",
+      "bytes": 370
+    },
+    "experiments/tog_rare_recheck_2026-12-10/survivor_pairs.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "rows": 0
+    },
+    "experiments/tog_rare_recheck_2026-12-10/window_key.jsonl": {
+      "sha256": "ce42523b600d3434af148f33da3917ca755b35c71b4c1a3e171fa8f99bd6d0d3",
+      "bytes": 3673,
+      "rows": 10
+    },
+    "experiments/tog_rare_recheck_2026-12-10/window_reviews.jsonl": {
+      "sha256": "f46f7ae19cec840a0e00acb3a1c00f0007fa1bc96dabd670979e913fb9cc284e",
+      "bytes": 2614,
+      "rows": 10
+    },
+    "scripts/analyze_tog_rare_recheck.py": {
+      "sha256": "4a26cf44e994c1ffd5f8791db65aa343d00e3169358336b7846fe6aa4861293b",
+      "bytes": 8888
     }
   }
 }

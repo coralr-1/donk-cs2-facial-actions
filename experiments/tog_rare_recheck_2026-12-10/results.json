@@ -1,0 +1,529 @@
+{
+  "inherited_26": {
+    "reviewed": 26,
+    "series": 15,
+    "boundary_status": {
+      "verified_numeric_change": 24,
+      "edited_or_live_cue_missing": 2
+    },
+    "camera_status": {
+      "other_player": 20,
+      "no_camera": 3,
+      "no_continuous_donk_evidence": 2,
+      "eligible_donk": 1
+    }
+  },
+  "new_survivor_search": {
+    "candidates": 58,
+    "series": 12,
+    "by_status": {
+      "camera_missing_at_boundary": 18,
+      "other_player_at_boundary": 11,
+      "accepted": 2,
+      "camera_cut_at_boundary": 5,
+      "decoded_unpaired_control": 22
+    },
+    "by_role": {
+      "survivor_loss": {
+        "camera_missing_at_boundary": 14,
+        "camera_cut_at_boundary": 1,
+        "other_player_at_boundary": 2
+      },
+      "survivor_win_control": {
+        "other_player_at_boundary": 9,
+        "accepted": 2,
+        "camera_cut_at_boundary": 4,
+        "decoded_unpaired_control": 22,
+        "camera_missing_at_boundary": 4
+      }
+    }
+  },
+  "acquired": {
+    "sequences": 3,
+    "labeled_primary_frames": 30,
+    "labeled_unique_source_frames": 89,
+    "distinct_raw_sha256": 89
+  },
+  "same_half_survivor_pairs": {
+    "pairs": 0,
+    "series": 0,
+    "groups": {
+      "head_change": {
+        "loss": {
+          "counts": {},
+          "readable": 0,
+          "proportion": null,
+          "exact_binomial_ci95_descriptive": null
+        },
+        "win": {
+          "counts": {},
+          "readable": 0,
+          "proportion": null,
+          "exact_binomial_ci95_descriptive": null
+        }
+      },
+      "mouth_change": {
+        "loss": {
+          "counts": {},
+          "readable": 0,
+          "proportion": null,
+          "exact_binomial_ci95_descriptive": null
+        },
+        "win": {
+          "counts": {},
+          "readable": 0,
+          "proportion": null,
+          "exact_binomial_ci95_descriptive": null
+        }
+      },
+      "any_change": {
+        "loss": {
+          "counts": {},
+          "readable": 0,
+          "proportion": null,
+          "exact_binomial_ci95_descriptive": null
+        },
+        "win": {
+          "counts": {},
+          "readable": 0,
+          "proportion": null,
+          "exact_binomial_ci95_descriptive": null
+        }
+      }
+    }
+  },
+  "fixed_windows": {
+    "0.4": {
+      "settlement_windows": 3,
+      "complete_pairs": 3,
+      "comparisons": [
+        {
+          "sequence_id": "V001",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 2726.619906,
+              "last_s": 2727.020708,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V001_F05",
+            "last": "V001_F11",
+            "all_frames": [
+              "V001_F05",
+              "V001_F06",
+              "V001_F07",
+              "V001_F08",
+              "V001_F09",
+              "V001_F10",
+              "V001_F11"
+            ],
+            "gap_s": 0.400802,
+            "first_s": 2728.490314,
+            "last_s": 2728.891116,
+            "control_offset_s": null,
+            "review_id": "A01",
+            "A_is_last": true,
+            "any_change": "changed",
+            "head_change": "changed",
+            "mouth_change": "changed"
+          },
+          "non_settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V001_F12",
+            "last": "V001_F18",
+            "all_frames": [
+              "V001_F12",
+              "V001_F13",
+              "V001_F14",
+              "V001_F15",
+              "V001_F16",
+              "V001_F17",
+              "V001_F18"
+            ],
+            "gap_s": 0.400802,
+            "first_s": 2726.619906,
+            "last_s": 2727.020708,
+            "control_offset_s": 1.5,
+            "review_id": "A02",
+            "A_is_last": false,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V002",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 196.082377,
+              "last_s": 196.484873,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V002_F05",
+            "last": "V002_F11",
+            "all_frames": [
+              "V002_F05",
+              "V002_F06",
+              "V002_F07",
+              "V002_F08",
+              "V002_F09",
+              "V002_F10",
+              "V002_F11"
+            ],
+            "gap_s": 0.402495,
+            "first_s": 197.96069,
+            "last_s": 198.363185,
+            "control_offset_s": null,
+            "review_id": "A04",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V002_F12",
+            "last": "V002_F18",
+            "all_frames": [
+              "V002_F12",
+              "V002_F13",
+              "V002_F14",
+              "V002_F15",
+              "V002_F16",
+              "V002_F17",
+              "V002_F18"
+            ],
+            "gap_s": 0.402496,
+            "first_s": 196.082377,
+            "last_s": 196.484873,
+            "control_offset_s": 1.5,
+            "review_id": "A05",
+            "A_is_last": false,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V003",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 11964.5,
+              "last_s": 11964.9,
+              "outcome": "killfeed_entry_fades_out"
+            },
+            {
+              "offset_s": 2.5,
+              "first_s": 11963.5,
+              "last_s": 11963.9,
+              "outcome": "killfeed_entry_fades_out"
+            },
+            {
+              "offset_s": 3.5,
+              "first_s": 11962.5,
+              "last_s": 11962.9,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V003_F05",
+            "last": "V003_F11",
+            "all_frames": [
+              "V003_F05",
+              "V003_F06",
+              "V003_F07",
+              "V003_F08",
+              "V003_F09",
+              "V003_F10",
+              "V003_F11"
+            ],
+            "gap_s": 0.4,
+            "first_s": 11966.433333,
+            "last_s": 11966.833333,
+            "control_offset_s": null,
+            "review_id": "A08",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V003_F12",
+            "last": "V003_F18",
+            "all_frames": [
+              "V003_F12",
+              "V003_F13",
+              "V003_F14",
+              "V003_F15",
+              "V003_F16",
+              "V003_F17",
+              "V003_F18"
+            ],
+            "gap_s": 0.4,
+            "first_s": 11962.5,
+            "last_s": 11962.9,
+            "control_offset_s": 3.5,
+            "review_id": "A09",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        }
+      ]
+    },
+    "0.9": {
+      "settlement_windows": 3,
+      "complete_pairs": 1,
+      "comparisons": [
+        {
+          "sequence_id": "V001",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 2726.152305,
+              "last_s": 2727.020708,
+              "outcome": "player_camera_switch_from_zont1x_to_donk"
+            },
+            {
+              "offset_s": 2.5,
+              "first_s": 2725.150301,
+              "last_s": 2726.018704,
+              "outcome": "zont1x_camera"
+            },
+            {
+              "offset_s": 3.5,
+              "first_s": 2724.148297,
+              "last_s": 2725.0167,
+              "outcome": "player_camera_switch_from_donk_to_zont1x"
+            }
+          ],
+          "non_settlement_available": false,
+          "settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V001_F05",
+            "last": "V001_F25",
+            "all_frames": [
+              "V001_F05",
+              "V001_F06",
+              "V001_F07",
+              "V001_F08",
+              "V001_F09",
+              "V001_F10",
+              "V001_F11",
+              "V001_F19",
+              "V001_F20",
+              "V001_F21",
+              "V001_F22",
+              "V001_F23",
+              "V001_F24",
+              "V001_F25"
+            ],
+            "gap_s": 0.868403,
+            "first_s": 2728.490314,
+            "last_s": 2729.358717,
+            "control_offset_s": null,
+            "review_id": "A03",
+            "A_is_last": true,
+            "any_change": "changed",
+            "head_change": "changed",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": null
+        },
+        {
+          "sequence_id": "V002",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 195.612799,
+              "last_s": 196.484873,
+              "outcome": "new_killfeed_entry"
+            },
+            {
+              "offset_s": 2.5,
+              "first_s": 194.606561,
+              "last_s": 195.478634,
+              "outcome": "killfeed_entry_fades_out"
+            },
+            {
+              "offset_s": 3.5,
+              "first_s": 193.600322,
+              "last_s": 194.472396,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V002_F05",
+            "last": "V002_F25",
+            "all_frames": [
+              "V002_F05",
+              "V002_F06",
+              "V002_F07",
+              "V002_F08",
+              "V002_F09",
+              "V002_F10",
+              "V002_F11",
+              "V002_F19",
+              "V002_F20",
+              "V002_F21",
+              "V002_F22",
+              "V002_F23",
+              "V002_F24",
+              "V002_F25"
+            ],
+            "gap_s": 0.872073,
+            "first_s": 197.96069,
+            "last_s": 198.832763,
+            "control_offset_s": null,
+            "review_id": "A06",
+            "A_is_last": false,
+            "any_change": "changed",
+            "head_change": "changed",
+            "mouth_change": "changed"
+          },
+          "non_settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V002_F26",
+            "last": "V002_F39",
+            "all_frames": [
+              "V002_F26",
+              "V002_F27",
+              "V002_F28",
+              "V002_F29",
+              "V002_F30",
+              "V002_F31",
+              "V002_F32",
+              "V002_F33",
+              "V002_F34",
+              "V002_F35",
+              "V002_F36",
+              "V002_F37",
+              "V002_F38",
+              "V002_F39"
+            ],
+            "gap_s": 0.872074,
+            "first_s": 193.600322,
+            "last_s": 194.472396,
+            "control_offset_s": 3.5,
+            "review_id": "A07",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V003",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 11964.033333,
+              "last_s": 11964.9,
+              "outcome": "killfeed_entry_fades_out"
+            },
+            {
+              "offset_s": 2.5,
+              "first_s": 11963.033333,
+              "last_s": 11963.9,
+              "outcome": "killfeed_entry_fades_out"
+            },
+            {
+              "offset_s": 3.5,
+              "first_s": 11962.033333,
+              "last_s": 11962.9,
+              "outcome": "killfeed_entry_fades_out"
+            }
+          ],
+          "non_settlement_available": false,
+          "settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V003_F05",
+            "last": "V003_F25",
+            "all_frames": [
+              "V003_F05",
+              "V003_F06",
+              "V003_F07",
+              "V003_F08",
+              "V003_F09",
+              "V003_F10",
+              "V003_F11",
+              "V003_F19",
+              "V003_F20",
+              "V003_F21",
+              "V003_F22",
+              "V003_F23",
+              "V003_F24",
+              "V003_F25"
+            ],
+            "gap_s": 0.866667,
+            "first_s": 11966.433333,
+            "last_s": 11967.3,
+            "control_offset_s": null,
+            "review_id": "A10",
+            "A_is_last": false,
+            "any_change": "changed",
+            "head_change": "no_clear_change",
+            "mouth_change": "changed"
+          },
+          "non_settlement": null
+        }
+      ]
+    }
+  },
+  "external_validation": {
+    "frozen_model_sha256": "ebb939f501186a0dc52a6318452ec59c3fa99dcec3c4d70ec6947fb7bf8bf085",
+    "readable_rounds": 3,
+    "positive_rounds": 0,
+    "series": 3,
+    "rank_metrics_status": "both_classes_required_for_ranking",
+    "metrics": {}
+  }
+}

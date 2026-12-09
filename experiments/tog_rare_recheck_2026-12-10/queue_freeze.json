@@ -1,0 +1,8 @@
+{
+  "inherited_queue.jsonl": "45745f82892ccf1de6e65938c513404bc9b3c372f5a7e6a78051187f6a807f8a",
+  "new_frozen_queue.jsonl": "dd518f13b499fd3816193244baa05f5b705e5d415b4fe496943742943d53861d",
+  "local_demo_rounds_sha256": "40aeb0be90551cd30dc574e29169791e94621b076d1a3534b34a6ae4643c0c2b",
+  "new_series": 12,
+  "new_rounds": 58,
+  "source": "Previously indexed official source timestamps and local Demo only. Every row cross-checked against the local Demo. All prior round-end experiment series and inherited candidates were excluded."
+}
