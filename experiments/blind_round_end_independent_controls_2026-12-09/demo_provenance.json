@@ -1,0 +1,10 @@
+{
+  "sha256": "6a5d5bedeaeb7ef4f8d60b44188936bcd6079826b72b8ac3c01acd2dd051e798",
+  "rows": 2,
+  "maps": [
+    "2398720_de_nuke"
+  ],
+  "source": "cs2-s-tier-demos research mirror, parsed with the project build_dataset.py from the clean tables used by cs2sim.",
+  "source_url": "https://github.com/weyoung-open-lab/cs2-s-tier-demos",
+  "notes": "Round keys absent from both the base study and the preceding supplement."
+}
