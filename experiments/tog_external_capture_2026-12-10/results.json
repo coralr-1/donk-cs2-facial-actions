@@ -1,0 +1,113 @@
+{
+  "inputs_sha256": {
+    "candidate_rounds.jsonl": "ac06ded3c18deaf011ba6c95911ee36dd2264ac96987122e865c73cd7e8094d0",
+    "capture_audit.jsonl": "fe84f4c68fa219af97a389eb6bbf3643539542edcce8b8d652a197cc1da1b203",
+    "external_rounds.jsonl": "d842b975c3d0f7663d71ca450a0bc5fdbc716df8d3b232f93b09049f085bdd2c",
+    "latency_key.jsonl": "a3f236ca78d2108854dc031b83fba8be3b616b4f6802855583e1b7ded8d7ab12",
+    "latency_reviews.jsonl": "5bdbed42acb2f932a1b9ae5a2a5a9d023be49915f037127183fffc507fe4c553",
+    "validation.json": "83a067485c2c3b02c27eb6a836f8ae40485e3cbd5af9f27f1ddf639c21db58f3"
+  },
+  "capture_audit": {
+    "candidate_rounds": 76,
+    "candidate_series": 6,
+    "decoded_windows": 90,
+    "decoded_rounds": 76,
+    "confirmed_ineligible": 32,
+    "eligible": 7,
+    "outcomes": {
+      "win": 7
+    },
+    "locked_strata": {
+      "win_alive": {
+        "queued": 35,
+        "accepted": 5
+      },
+      "win_died": {
+        "queued": 12,
+        "accepted": 0
+      },
+      "loss_alive": {
+        "queued": 1,
+        "accepted": 0
+      },
+      "loss_died": {
+        "queued": 14,
+        "accepted": 0
+      }
+    }
+  },
+  "nearest_endpoints": {
+    "any_change": {
+      "unreadable": 4,
+      "no_clear_change": 3
+    },
+    "head_change": {
+      "no_clear_change": 7
+    },
+    "mouth_change": {
+      "unreadable": 4,
+      "no_clear_change": 3
+    }
+  },
+  "fixed_delay_pilot": {
+    "initial_six": {
+      "0.4": {
+        "rounds": 6,
+        "any_change": {
+          "unreadable": 4,
+          "no_clear_change": 2
+        },
+        "head_change": {
+          "no_clear_change": 6
+        },
+        "mouth_change": {
+          "unreadable": 4,
+          "no_clear_change": 2
+        }
+      },
+      "0.9": {
+        "rounds": 6,
+        "any_change": {
+          "unreadable": 4,
+          "no_clear_change": 1,
+          "changed": 1
+        },
+        "head_change": {
+          "no_clear_change": 5,
+          "changed": 1
+        },
+        "mouth_change": {
+          "unreadable": 4,
+          "no_clear_change": 2
+        }
+      }
+    },
+    "targeted_followup": {
+      "0.4": {
+        "rounds": 1,
+        "any_change": {
+          "no_clear_change": 1
+        },
+        "head_change": {
+          "no_clear_change": 1
+        },
+        "mouth_change": {
+          "no_clear_change": 1
+        }
+      },
+      "0.9": {
+        "rounds": 1,
+        "any_change": {
+          "changed": 1
+        },
+        "head_change": {
+          "no_clear_change": 1
+        },
+        "mouth_change": {
+          "changed": 1
+        }
+      }
+    }
+  },
+  "complete_survivor_pairs": 0
+}

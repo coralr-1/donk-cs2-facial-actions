@@ -1,0 +1,5 @@
+{
+  "sha256": "b05d567e2676475b20de0ea622facbff3469ce1a7b2bc88c3c34cb36499cb282",
+  "rounds": 30,
+  "sampling": "Prespecified survivors in matchable halves, plus deterministic additional rounds by match and outcome/survival. Excludes rounds in the prior screening log. No action labels were supplied to the selection."
+}

@@ -1,0 +1,10 @@
+{
+  "frozen_model_sha256": "ebb939f501186a0dc52a6318452ec59c3fa99dcec3c4d70ec6947fb7bf8bf085",
+  "eligible": 7,
+  "readable_locked": 2,
+  "positive_locked": 0,
+  "locked_series": 2,
+  "positive_locked_series": 0,
+  "status": "both_classes_required_for_ranking",
+  "metrics": {}
+}
