@@ -8,6 +8,8 @@
 
 公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。全部截图都有具体情绪标签和支持度。可按结算阶段、输赢、落后、口部动作、地图、情绪和标注依据筛选，并导出 CSV。下载包含 JSONL、Parquet、字典和校验清单。
 
+[G2 Mirage 复核与同半场存活对照](experiments/blind_round_end_same_half_2026-12-09/README.md)收录新增的 20 张逐帧动作标注、同半场赢输配对、G2 原转播复核和 87 回合比例与置信区间。
+
 [跨比赛追加连续帧与 89 回合敏感性分析](experiments/blind_round_end_extension_2026-12-09/README.md)收录 3 场比赛的 50 张连续帧、逐帧动作和两组跨半场对照。
 
 [连续帧补采与 85 回合复算](experiments/blind_round_end_sequences_2026-12-09/README.md)记录 5 场的存活输赢对照、100 张逐帧动作标注，以及两组变化比例和置信区间。

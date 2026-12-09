@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09g",
+  "version": "2026-12-09h",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "b6db5949a0bb812fbf626793d6364d5d2f0144e633f890645ab143460afa58d8",
-      "bytes": 7230
+      "sha256": "d7b420b9bad9f1e7577df34c53489156b0b4a0cc484e1c788201396d94cb50b6",
+      "bytes": 7456
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -584,6 +584,69 @@
     "scripts/analyze_round_end_extension.py": {
       "sha256": "d992fa8686729f7fd66e909a86b56b2762cf6203411daaf991488d34ad643669",
       "bytes": 6897
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/README.md": {
+      "sha256": "6d5cea2b1527149bc3821146d9f44eb1b7cff20783f55fa1bb44afdaf62b0e6f",
+      "bytes": 4871
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/demo_provenance.json": {
+      "sha256": "e6d53d8fb94cf0440d0b3be139aab97300061ee9a130caa5df410721ae95ce8a",
+      "bytes": 483
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/demo_supplement.jsonl": {
+      "sha256": "f4096d96a090fd8b5914fa5fafc8e9f2b74dab4f2bdc9be8811d5952a3a561db",
+      "bytes": 600,
+      "rows": 2
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/endpoint_reviews.jsonl": {
+      "sha256": "14f5cd353aaa69f27783762c4c25098d08e160b75ede7504e8ecd45c873bfdaf",
+      "bytes": 547,
+      "rows": 2
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/frame_reviews.jsonl": {
+      "sha256": "8d8fee20ec9e79b07dfe26f9e55a5fe327d917023bdb4535b0944c9a39a946af",
+      "bytes": 2240,
+      "rows": 20
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/g2_rewatch_audit.jsonl": {
+      "sha256": "b756d7d3abac98e21177829d896067fddefa33fe531c9c69ce090748957bae94",
+      "bytes": 6536,
+      "rows": 7
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/joined_rounds.jsonl": {
+      "sha256": "c593d3b58b1be2684afc24a8dd0685f1acec608ca8136f17e39cdc04eed63325",
+      "bytes": 2101,
+      "rows": 2
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/protocol.md": {
+      "sha256": "cf01d480c08d2fb8e19244ca3d97f4768f4d058b584e80e701088377b74f56a3",
+      "bytes": 1660
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/results.json": {
+      "sha256": "bf96f77eb6ab0bbee0df1e1d215d6f86bf639f1a9679b202adbe1ca8109afa82",
+      "bytes": 9444
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/review_freeze.json": {
+      "sha256": "ff272b65b2c1090c94e3e46437dd9cc0a8d4bf49ca870b52d6fda4c88355b640",
+      "bytes": 438
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/screening.jsonl": {
+      "sha256": "077936d7b67cf2ebcd2b51557e972e6dae16709aef59d050d601bd8971cbd091",
+      "bytes": 31529,
+      "rows": 85
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/sequence_key.jsonl": {
+      "sha256": "95a548bed05cd94dd1934028100132ed5e18177a36ececcd1324d820028ac1f0",
+      "bytes": 8523,
+      "rows": 2
+    },
+    "experiments/blind_round_end_same_half_2026-12-09/source_freeze.json": {
+      "sha256": "dd81acaac6e73b2e63370c4a841b535583e15d49fa4bfad5a183311260ddbf02",
+      "bytes": 155
+    },
+    "scripts/analyze_same_half_followup.py": {
+      "sha256": "2b4d66e04fd204460e8270be3e9114d64546e5825b965a2d7190c9ac8b84a264",
+      "bytes": 4615
     }
   }
 }

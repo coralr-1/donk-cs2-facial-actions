@@ -1,0 +1,10 @@
+{
+  "sha256": "f4096d96a090fd8b5914fa5fafc8e9f2b74dab4f2bdc9be8811d5952a3a561db",
+  "rows": 2,
+  "maps": [
+    "2396577_de_ancient"
+  ],
+  "source": "cs2-s-tier-demos research mirror, parsed with the project build_dataset.py from the clean tables used by cs2sim.",
+  "source_url": "https://github.com/weyoung-open-lab/cs2-s-tier-demos",
+  "notes": "Only the two or more round keys absent from the existing 100-series Demo cohort are exported. The original parquet is not changed."
+}

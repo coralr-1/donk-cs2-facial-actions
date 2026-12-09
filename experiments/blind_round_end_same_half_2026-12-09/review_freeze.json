@@ -1,0 +1,15 @@
+{
+  "files": {
+    "frame_reviews.jsonl": {
+      "sha256": "8d8fee20ec9e79b07dfe26f9e55a5fe327d917023bdb4535b0944c9a39a946af",
+      "rows": 20
+    },
+    "endpoint_reviews.jsonl": {
+      "sha256": "14f5cd353aaa69f27783762c4c25098d08e160b75ede7504e8ecd45c873bfdaf",
+      "rows": 2
+    }
+  },
+  "rounds": 2,
+  "frames": 20,
+  "review_scope": "Visible head pose and mouth state only, reviewed from masked strips before the Demo join."
+}
