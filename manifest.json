@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09l",
+  "version": "2026-12-09m",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "79a96c6d3ddcb71bd78e148d85547b810b01b16b0f47f21f89c2ae8e51859814",
-      "bytes": 8289
+      "sha256": "5b0e255783dc40a0eff293a78af6572c7b426187fd340b31280e206df661d307",
+      "bytes": 8491
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -910,6 +910,75 @@
     "scripts/plot_tog_benchmark.py": {
       "sha256": "28457cca8d6416643f9570a872656cdfa1a46b5abc64c8b70640da5e9fa8023c",
       "bytes": 4498
+    },
+    "experiments/tog_capture_control_2026-12-09/METHODS_RESULTS_EN.md": {
+      "sha256": "f2690dc593e68fa0950696302a8fac6e0b06fc8248aedb6b2594136b3df547e2",
+      "bytes": 4854
+    },
+    "experiments/tog_capture_control_2026-12-09/PROTOCOL.md": {
+      "sha256": "a5ebc04a3ee7a7c23c266bea1d35369f799dad9030a9345daaa3c4c11112e211",
+      "bytes": 4713
+    },
+    "experiments/tog_capture_control_2026-12-09/README.md": {
+      "sha256": "3c79a8a6ce94b81603adbb50e818e72b5d2484fd6880a50891abfb232cc0a246",
+      "bytes": 7328
+    },
+    "experiments/tog_capture_control_2026-12-09/capture_control_figure.png": {
+      "sha256": "059e3431a5858a81991238b61b0f2153940307723af323a35093e6f837cf7945",
+      "bytes": 207812
+    },
+    "experiments/tog_capture_control_2026-12-09/capture_control_figure.svg": {
+      "sha256": "8950c2371fa467ffa3e7175b91815a3a13d70345cd69f1e9b15e48b78519a7b8",
+      "bytes": 105241
+    },
+    "experiments/tog_capture_control_2026-12-09/input_manifest.json": {
+      "sha256": "16e7de97098049c05a5dee79c7ff3149b191be6579d9e8e28b577989ace5ca35",
+      "bytes": 862
+    },
+    "experiments/tog_capture_control_2026-12-09/out_of_fold_predictions.jsonl": {
+      "sha256": "657b023bdb09948b09f162a1277b6bb0db4497f3133e96cc8dd6c938439e55d7",
+      "bytes": 2282212,
+      "rows": 3511
+    },
+    "experiments/tog_capture_control_2026-12-09/requirements.txt": {
+      "sha256": "1c24f8879fa19619fa264b96eb1d9945577cb779acfc06108090c0dcf4da22a0",
+      "bytes": 97
+    },
+    "experiments/tog_capture_control_2026-12-09/results.json": {
+      "sha256": "ae01ef9659d36efa2b86bcab8867aa0c81ff0a71b2c723f6b134b2afd3052abd",
+      "bytes": 149543
+    },
+    "experiments/tog_capture_control_2026-12-09/sequence_checks.jsonl": {
+      "sha256": "7b2f95f06befe6bbd63acff9d8da9683eed44edc33574cb99f2ab7de6fa09866",
+      "bytes": 27268,
+      "rows": 15
+    },
+    "experiments/tog_capture_control_2026-12-09/splits.jsonl": {
+      "sha256": "9d8b5960c33a2f4481a5cfc298bc3f78e5db649002f3be5cbdd8ddd63d1b390b",
+      "bytes": 194568,
+      "rows": 183
+    },
+    "experiments/tog_capture_control_2026-12-09/stabilized_features.jsonl": {
+      "sha256": "79618e93125ab2e8894cb6a02c5945d581e20efcef86d5e489625a57f1701e29",
+      "bytes": 52068,
+      "rows": 100
+    },
+    "experiments/tog_capture_control_2026-12-09/synthetic_checks.jsonl": {
+      "sha256": "b733f9cd13dee748033e42c9b1803ed95c15710951c06c0091f1d9ecdbe66d5b",
+      "bytes": 126982,
+      "rows": 93
+    },
+    "scripts/prepare_tog_capture_controls.py": {
+      "sha256": "a4529149417e0fad289ef4fbbc6d40d7a9d64ab09dd2757f828fe5c9bfbefbed",
+      "bytes": 6760
+    },
+    "scripts/analyze_tog_capture_controls.py": {
+      "sha256": "df2318c1af98bc8f70dfa6c91555a4c51d7fa69409ce4358382d64316155d5dc",
+      "bytes": 16967
+    },
+    "scripts/plot_tog_capture_controls.py": {
+      "sha256": "21f476b67ad98e73ff33b3ef0023b3744d1a9ec57ecdcc85d08f18333d55acb1",
+      "bytes": 4606
     }
   }
 }

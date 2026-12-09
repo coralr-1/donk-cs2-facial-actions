@@ -8,6 +8,8 @@
 
 公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。全部截图都有具体情绪标签和支持度。可按结算阶段、输赢、落后、口部动作、地图、情绪和标注依据筛选，并导出 CSV。下载包含 JSONL、Parquet、字典和校验清单。
 
+[采集条件控制复验](experiments/tog_capture_control_2026-12-09/README.md)收录光照与平移检查、按系列赛和赛事分组重跑、半秒窗口分析及输赢差值的敏感性结果。
+
 [IEEE TOG 实验基准](experiments/tog_round_end_benchmark_2026-12-09/README.md)收录严格配对、取样偏差审计、赛况因素对照、六种预测基线、折外验证和投稿用图表。
 
 [最新跨系列赛同半场对照](experiments/blind_round_end_multiseries_2026-12-09/README.md)收录 Vitality 与 FURIA 的 2 组新增配对、2 个待配对回合和 93 回合复算。
