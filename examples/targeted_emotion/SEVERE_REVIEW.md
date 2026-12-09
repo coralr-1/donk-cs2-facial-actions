@@ -17,3 +17,23 @@
 - **Astralis · 克拉科夫 Dust2 第 3 回合**。比分从 0:2 到 0:3。ryu 击杀 donk。结算后的真人特写眼神向下，额头和眼部一直可见。 [原转播](https://www.youtube.com/watch?v=0EQLBOYgNaY&t=322s)
 
 [逐帧筛查证据](severe_screening_evidence.jsonl) · [完整窗口筛查](window_audit.jsonl) · [计数](coverage.json)
+
+## 香港站决赛的遮脸动作补查
+
+追加筛查 4 场系列赛，逐段核对 27 个转播窗口。筛出 **19 张可见遮脸动作截图，分属 3 个地图回合**，另附 19 张判读对照帧。3 个回合均来自香港站同一场决赛。严格标签本次新增 0 张，累计仍为 **15 张、1 个独立片段**。
+
+| 地图回合 | Spirit 比分 | 击杀 donk | 遮脸动作截图 | 直播结算和动作 |
+|---|---|---|---:|---|
+| Ancient R16 | 7:8 → 7:9 | FalleN | 5 | [结算](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=2231s) · [遮脸画面](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=2261s) |
+| Dust2 R18 | 5:12 → 5:13 | KSCERATO | 5 | [结算](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=5696s) · [遮脸画面](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=5708s) |
+| Mirage R14 | 6:7 → 6:8 | yuurih | 9 | [结算](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=7570s) · [遮脸画面](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=7598s) |
+
+- **Ancient R16**。结算后直播近景仅核实手贴口鼻附近；长时间遮额出现在带 REPLAY 的回放。Spirit 刚赢第 15 回合，未处于两连败或对方图点。 [击杀证据](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=2230s) · [动作证据](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=2261s)
+
+- **Dust2 R18**。FURIA 图点，Spirit 连输下半场的最后六回合。转播先切胜方和全景，首次看到 donk 捂脸约在结算 12 秒、本人阵亡 28 秒后。后侧视角可见手的位置，眉眼细节受遮挡。 [击杀证据](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=5681s) · [动作证据](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=5709s)
+
+- **Mirage R14**。直播结算切到 FURIA。donk 的遮额出现在带 REPLAY 的片段；转播实时时间里，donk 已在结算约 10 秒前阵亡。 [击杀证据](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=7561s) · [动作证据](https://www.youtube.com/watch?v=FGK9LuXKm8g&t=7599s)
+
+ESL 对 Aurora 的 Anubis 第 18 回合可作为对照，同回合确认 donk 在结算前阵亡，结算后约 8 到 9 秒才切到近景，可见低头但未看到持续遮脸。科隆半决赛地图结束后出现按头动作，镜头属于获胜的 Falcons。 [Aurora](https://www.youtube.com/watch?v=82y98I__G4o&t=10136s) · [Falcons](https://www.youtube.com/watch?v=XLlmc1hmklc&t=30989s) · [香港站对 G2](https://www.youtube.com/watch?v=OO6vlPylfxs&t=2885s)
+
+按 `review_batch=hong_kong_cover_review_2026-12-09` 筛选逐图索引，可查看帧时间、真实比分翻转区间、击杀区间和画面来源。 [逐图动作核验](cover_action_review.jsonl) · [转播窗口](new_broadcast_screening.jsonl)

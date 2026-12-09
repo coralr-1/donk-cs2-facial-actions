@@ -56,3 +56,5 @@
 - **对 Astralis · Nuke 第 23 回合 · 松了一口气**。原转播连续记录 1v4 后比分跳到 13:10、张口庆祝和稍后出现的浅笑。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2382251_de_nuke_r23_relieved) · [原转播](https://www.youtube.com/watch?v=Px3E0ffCtjg&t=5666s)
 - **对 Vitality · Dust2 第 21 回合 · 受挫**。面对赛点且已经连失六分。结果落实后，队伍镜头捕捉到低头与手遮额侧。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2388128_de_dust2_r21_frustrated) · [原转播](https://www.youtube.com/watch?v=4dIfPa0NrjY&t=8303s)
 - **对 G2 · Anubis 第 28 回合 · 强烈挫败筛查**。第三次连续失分后，同一个具名镜头连续拍到抬手遮额或遮眼。 [逐帧标注](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2376879_de_anubis_r28_GuhAzualkcg_37756.890) · [原转播](https://www.youtube.com/watch?v=GuhAzualkcg&t=37757s)
+
+[香港站遮脸动作复核](SEVERE_REVIEW.md#香港站决赛的遮脸动作补查)新增 19 张可见遮脸动作证据，来自同一场决赛的 3 个地图回合。强烈挫败的正式标签累计 15 张、1 个独立片段。

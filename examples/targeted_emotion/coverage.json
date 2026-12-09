@@ -250,5 +250,17 @@
     "new_broadcast_series": 3,
     "new_broadcast_nav_windows": 60,
     "new_broadcast_detailed_windows": 15
+  },
+  "cross_match_cover_review": {
+    "review_batch": "hong_kong_cover_review_2026-12-09",
+    "series": 4,
+    "reviewed_windows": 27,
+    "cover_evidence_frames": 19,
+    "cover_evidence_rounds": 3,
+    "total_evidence_frames": 38,
+    "new_strict_frames": 0,
+    "new_strict_rounds": 0,
+    "strict_total_frames": 15,
+    "strict_total_rounds": 1
   }
 }
