@@ -8,6 +8,8 @@
 
 公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。全部截图都有具体情绪标签和支持度。可按结算阶段、输赢、落后、口部动作、地图、情绪和标注依据筛选，并导出 CSV。下载包含 JSONL、Parquet、字典和校验清单。
 
+[82 回合动作盲标实验](experiments/blind_round_end_2026-12-09/README.md)发布逐回合动作标注、Demo 胜负连接、95% 置信区间和追加输赢对照。
+
 [逐图情境情绪推断](CONTEXT_EMOTIONS.md)结合[面部可见线索](AFFECT_LABELS.md)、截图前后击杀和回合局势，含疑似强烈挫败反应筛查和原转播案例。
 
 A single-player observational research dataset covering 100 HLTV series, 246 maps and 5,399 Team Spirit rounds played by donk from 2024 to 2026. The release includes derived match and round metrics, public broadcast references and manual annotations of visible head and mouth actions.
