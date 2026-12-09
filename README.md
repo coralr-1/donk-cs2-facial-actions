@@ -1,6 +1,6 @@
 # donk CS2 facial-action observations
 
-**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-09f)**
+**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-09g)**
 
 [分类进度与原转播](examples/targeted_emotion/README.md)每类 3,405 张的累计与缺口已列出。定向补采累计 470 张，覆盖 40 个地图回合。强烈挫败累计 48 张，来自 G2 和 1win 两场的 2 个独立片段。70 个候选回合均已核对结算和附近画面。
 

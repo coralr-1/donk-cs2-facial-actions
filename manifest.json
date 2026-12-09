@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09f",
+  "version": "2026-12-09g",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,7 +10,7 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "55f3fcf29ed8901bb8f63ee5ae5407bd5be2a2656a8f235a5b504d6eb774f20a",
+      "sha256": "af891671e6158790bdab0ab153b8c1e33cf5d6127ec44aa0d85ab15ce33fbf2f",
       "bytes": 6660
     },
     "data/face_event_pairs.parquet": {
@@ -323,7 +323,7 @@
       "rows": 297
     },
     "docs/index.html": {
-      "sha256": "d20c47271cb5dc8bbac5c8a33dcb0a60806f0a31e60769aeb8abf83343cd006c",
+      "sha256": "572718dcc2f31d8b4ab9cccd3c5121d443314742c5b932397e87bbc4c03fde09",
       "bytes": 25357929
     },
     "docs/images/donk-real-still-annotations.png": {
@@ -370,7 +370,7 @@
       "bytes": 5976
     },
     "examples/targeted_emotion/coverage.json": {
-      "sha256": "7d01298585855d48de2b1c1a581dfff430881ad2a00d7e0c3e64d2845500e350",
+      "sha256": "12e947825dbaf5f929baf66ffcd21231788b3540820ebcd88699f24b89543b34",
       "bytes": 6978
     },
     "examples/targeted_emotion/episodes.jsonl": {
@@ -384,13 +384,13 @@
       "rows": 470
     },
     "examples/targeted_emotion/window_audit.jsonl": {
-      "sha256": "a6b9c5520fd7a7d0ad8b71a87c5789c1c4d809f153ec7d27f88f3f8273e5f9c4",
-      "bytes": 146884,
-      "rows": 336
+      "sha256": "7f9f0bf473ecd4f75d5fc87008d9ef3251fdfd9afb08e62623b7d5a4ca599bbb",
+      "bytes": 149263,
+      "rows": 342
     },
     "examples/targeted_emotion/SEVERE_REVIEW.md": {
-      "sha256": "f3232739d2586b429012580777c1cce23bbeb83e99de4141e27410f99b3d3930",
-      "bytes": 7213
+      "sha256": "693d9ce51e7885293b09c968758cb98bfb9adf7c5694314f4daede02edae197f",
+      "bytes": 7473
     },
     "examples/targeted_emotion/severe_screening_evidence.jsonl": {
       "sha256": "5a6d18bb0306074a63167eb8dc6d5f8336ea811cf11a2cbbf61e93bfde58a43b",
@@ -421,9 +421,9 @@
       "rows": 38
     },
     "examples/targeted_emotion/live_death_review.jsonl": {
-      "sha256": "cfbbc5e2e56757e6c6acbdd0b478510fa2efd32ec95c6cf40c731aff8951c610",
-      "bytes": 41423,
-      "rows": 34
+      "sha256": "6947a535f1f316b530cbab0e8fab0281b41550647dfc13ce7000cb678a185ede",
+      "bytes": 48597,
+      "rows": 40
     }
   }
 }

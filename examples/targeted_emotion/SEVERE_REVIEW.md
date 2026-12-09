@@ -2,13 +2,15 @@
 
 ## 1win 图点失分后的实时近景
 
-从原 100 场之外的 Demo 中筛出 110 个候选回合。为 34 个候选寻找转播时段，核看 10 场系列赛的 27 个真实结算及相邻画面。按原标准新增 **33 张、1 个独立片段**。全库强烈挫败累计 **48 张、2 个独立片段**。
+从原 100 场之外的 Demo 中筛出 110 个候选回合。为 40 个候选寻找转播时段，核看 11 场系列赛的 33 个真实结算及相邻画面。按原标准新增 **33 张、1 个独立片段**。全库强烈挫败累计 **48 张、2 个独立片段**。
 
 ESL Pro League Season 24 对 1win 的 Anubis 第 22 回合。Spirit 已两连败并以 9:12 落后，donk 是本方最后存活者，剩余 3 名对手。Ax1Le 击杀 donk，比分从 9:12 到 9:13。Demo 中击杀与 `round_end` 同为 tick 211316。 [官方连续转播](https://www.youtube.com/watch?v=WgFF3k5YwQ8&t=5740s) · [Demo 清洗库](https://github.com/weyoung-open-lab/cs2-s-tier-demos/releases/tag/clean-v1)
 
 5740.531 秒仍是 6 HP，击杀和新比分均在 5740.632 秒可见。原直播先切 1win，5744.446 秒切到 donk，拍到手掌盖住额头与眼部。抽取这一连续近景的 33 帧，时段为 5744.446–5745.517 秒，跨度 1.071 秒。按死亡下界计算，最后一张仍距死亡不到 5 秒。之后的遮挡画面作为近邻对照。 [逐图浏览](https://coralr-1.github.io/donk-cs2-facial-actions/targeted-emotion.html#2398742_de_anubis_r22_severe_frustration_candidate) · [击杀、结算与相邻帧时标](live_death_review.jsonl)
 
 另外核对里约对 Vitality 的 Nuke 第 18 回合及阿斯塔纳对 FURIA 的 Overpass 加时第 27 回合。前者在实时结算镜头中抬手触碰口鼻，额眼可见。后者接近额部的画面在比分更新约 10 秒后。 [里约](https://www.youtube.com/watch?v=2U0OOT0ZddM&t=22533s) · [阿斯塔纳](https://www.youtube.com/watch?v=RV9oJnqqiPg&t=6674s) · [完整筛查结果](live_death_review.jsonl)
+
+还核看了成都站对 Heroic 的 6 个回合。Overpass 第 20 回合的后续近景中，手在口部附近，前额与眼部保持可见。 [该回合结算](https://www.youtube.com/watch?v=jwR9ossMLlA&t=2565s) · [逐窗索引](live_death_review.jsonl)
 
 2026 年 12 月 9 日，核看 31 场系列赛的 50 个地图回合窗口，其中 49 个回合是本次首次进入定向筛查。本轮新增 5 张强烈挫败标签截图，均来自已收录的 G2 Anubis 第 28 回合。新增独立片段 0 个。该轮结束时累计 15 张、1 个独立片段。
 
