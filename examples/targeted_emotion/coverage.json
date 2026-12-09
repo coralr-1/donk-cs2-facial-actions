@@ -1,10 +1,11 @@
 {
   "protocol": "targeted_visual_context_v1",
-  "frames": 125,
-  "episodes": 29,
-  "map_rounds": 23,
+  "frames": 232,
+  "episodes": 37,
+  "map_rounds": 30,
   "distinct_map_rounds_new_to_base": 4,
   "label_names": {
+    "composed": "平静",
     "tense": "紧张",
     "pleased": "愉快",
     "frustrated": "受挫",
@@ -13,22 +14,25 @@
     "severe_frustration_candidate": "强烈挫败（疑似心态崩溃）"
   },
   "frames_by_label": {
-    "tense": 22,
-    "pleased": 20,
-    "frustrated": 25,
-    "excited": 28,
-    "relieved": 21,
+    "composed": 15,
+    "tense": 57,
+    "pleased": 36,
+    "frustrated": 33,
+    "excited": 34,
+    "relieved": 48,
     "severe_frustration_candidate": 9
   },
   "episodes_by_label": {
-    "tense": 4,
-    "pleased": 7,
-    "frustrated": 5,
+    "composed": 1,
+    "tense": 8,
+    "pleased": 8,
+    "frustrated": 7,
     "excited": 9,
     "relieved": 3,
     "severe_frustration_candidate": 1
   },
   "episodes_in_new_rounds_by_label": {
+    "composed": 0,
     "tense": 2,
     "pleased": 1,
     "frustrated": 2,
@@ -37,13 +41,49 @@
     "severe_frustration_candidate": 0
   },
   "frames_by_phase": {
-    "after_round_end": 101,
-    "before_round_end": 24
+    "after_round_end": 173,
+    "before_round_end": 59
   },
   "rejected_frames": {
     "previous_frame_within_31_ms": 48
   },
   "latest_batch": {
+    "id": "quota_2026-12-09",
+    "frames": 107,
+    "frames_by_label": {
+      "composed": 15,
+      "tense": 35,
+      "pleased": 16,
+      "frustrated": 8,
+      "excited": 6,
+      "relieved": 27,
+      "severe_frustration_candidate": 0
+    },
+    "touched_map_rounds": 12,
+    "new_map_rounds_to_cohort": 7,
+    "new_episodes_by_label": {
+      "composed": 1,
+      "tense": 4,
+      "pleased": 1,
+      "frustrated": 2,
+      "excited": 0,
+      "relieved": 0,
+      "severe_frustration_candidate": 0
+    },
+    "windows_searched": 23,
+    "windows_decoded": 23,
+    "windows_included": 12,
+    "independent_round_label_additions": 8,
+    "matches_with_frames": 12
+  },
+  "windows_searched": 217,
+  "selection_stage": {
+    "not_decoded": 3,
+    "decoded_without_accepted_label": 170,
+    "included": 41,
+    "discarded_after_dedup": 3
+  },
+  "previous_batch": {
     "id": "severe_followup_2026-12-09",
     "frames": 5,
     "frames_by_label": {
@@ -68,39 +108,6 @@
     "windows_decoded": 50,
     "windows_included": 1
   },
-  "windows_searched": 194,
-  "selection_stage": {
-    "not_decoded": 3,
-    "decoded_without_accepted_label": 159,
-    "included": 29,
-    "discarded_after_dedup": 3
-  },
-  "previous_batch": {
-    "id": "balanced_2026-12-08",
-    "frames": 51,
-    "frames_by_label": {
-      "tense": 0,
-      "pleased": 14,
-      "frustrated": 4,
-      "excited": 20,
-      "relieved": 13,
-      "severe_frustration_candidate": 0
-    },
-    "touched_map_rounds": 13,
-    "new_map_rounds_to_cohort": 11,
-    "new_episodes_by_label": {
-      "tense": 0,
-      "pleased": 4,
-      "frustrated": 1,
-      "excited": 7,
-      "relieved": 2,
-      "severe_frustration_candidate": 0
-    },
-    "windows_searched": 49,
-    "windows_decoded": 48,
-    "windows_included": 13,
-    "rejected_frames": {}
-  },
   "severe_followup": {
     "batch": "severe_followup_2026-12-09",
     "screened_windows": 50,
@@ -113,5 +120,121 @@
     "total_independent_episodes": 1,
     "screening_example_stills": 18,
     "screening_example_rounds": 4
+  },
+  "collection_target": {
+    "frames_per_class": 3405,
+    "total_frames": 10490,
+    "remaining_frames": 21209,
+    "classes": [
+      {
+        "id": "excited",
+        "label": "激动",
+        "frames": 80,
+        "rounds": 14,
+        "remaining": 3325,
+        "added_frames": 6,
+        "base_by_evidence": {
+          "convergent": 44,
+          "sequence_supported": 2
+        },
+        "supplemental_frames": 34
+      },
+      {
+        "id": "pleased",
+        "label": "愉快",
+        "frames": 174,
+        "rounds": 31,
+        "remaining": 3231,
+        "added_frames": 16,
+        "base_by_evidence": {
+          "visual_review_limited": 127,
+          "visual_rechecked": 8,
+          "convergent": 3
+        },
+        "supplemental_frames": 36
+      },
+      {
+        "id": "relieved",
+        "label": "松了一口气",
+        "frames": 77,
+        "rounds": 5,
+        "remaining": 3328,
+        "added_frames": 27,
+        "base_by_evidence": {
+          "visual_review_limited": 20,
+          "tentative": 9
+        },
+        "supplemental_frames": 48
+      },
+      {
+        "id": "tense",
+        "label": "紧张",
+        "frames": 352,
+        "rounds": 39,
+        "remaining": 3053,
+        "added_frames": 35,
+        "base_by_evidence": {
+          "visual_review_limited": 173,
+          "visual_rechecked": 60,
+          "tentative": 62
+        },
+        "supplemental_frames": 57
+      },
+      {
+        "id": "focused",
+        "label": "专注",
+        "frames": 7864,
+        "rounds": 248,
+        "remaining": 0,
+        "added_frames": 0,
+        "base_by_evidence": {
+          "visual_rechecked": 3076,
+          "visual_review_limited": 329,
+          "tentative": 4268,
+          "sequence_supported": 191
+        },
+        "supplemental_frames": 0
+      },
+      {
+        "id": "composed",
+        "label": "平静",
+        "frames": 1813,
+        "rounds": 143,
+        "remaining": 1592,
+        "added_frames": 15,
+        "base_by_evidence": {
+          "visual_rechecked": 1167,
+          "tentative": 610,
+          "visual_review_limited": 1,
+          "sequence_supported": 20
+        },
+        "supplemental_frames": 15
+      },
+      {
+        "id": "frustrated",
+        "label": "受挫",
+        "frames": 115,
+        "rounds": 19,
+        "remaining": 3290,
+        "added_frames": 8,
+        "base_by_evidence": {
+          "visual_rechecked": 43,
+          "visual_review_limited": 39
+        },
+        "supplemental_frames": 33
+      },
+      {
+        "id": "severe_frustration_candidate",
+        "label": "强烈挫败（疑似心态崩溃）",
+        "frames": 15,
+        "rounds": 1,
+        "remaining": 3390,
+        "added_frames": 0,
+        "base_by_evidence": {
+          "convergent": 6
+        },
+        "supplemental_frames": 9
+      }
+    ]
   }
 }

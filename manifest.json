@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09a",
+  "version": "2026-12-09b",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "1e5647053b11c41bed7e9c47ec5f66e5493378897ef8c20bfd83e39fa268d5a3",
-      "bytes": 6353
+      "sha256": "d135ec065c4280e9e2c02ee203aedd6698ad142fd156a4606d9c95a9e9e5cc72",
+      "bytes": 6376
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -323,8 +323,8 @@
       "rows": 297
     },
     "docs/index.html": {
-      "sha256": "7aea24715acf680e7698b96e6712ca83b4fa1ef43c9a6a7ce3dc3d6be2215049",
-      "bytes": 25357923
+      "sha256": "86f7295c54ec4105294a31cafa5b13f01529e2661ce211be569869aa6c72c750",
+      "bytes": 25357929
     },
     "docs/images/donk-real-still-annotations.png": {
       "sha256": "cb8560d185199c8245a3429401e4a6f392cbcb89d253f31524fa10257b111459",
@@ -362,31 +362,31 @@
       "rows": 5043
     },
     "docs/targeted-emotion.html": {
-      "sha256": "6239c345277c5fda7aa0751959bc37eec65d001699f43408d3ec876e53a1eea5",
-      "bytes": 54354
+      "sha256": "14415a3c072dd2c87ed06eb01e59bbb11515b65877cde2b0ae6d7942c61c3024",
+      "bytes": 85294
     },
     "examples/targeted_emotion/README.md": {
-      "sha256": "82563cfcc53afbcf069ad9a08dba2d9fbe0232f5e544b957ab628863dbb6ba7c",
-      "bytes": 4709
+      "sha256": "9afc29d7498d05f659a37e9511ffd18c50df04b14547c409d837604747033bdf",
+      "bytes": 6599
     },
     "examples/targeted_emotion/coverage.json": {
-      "sha256": "b8a3efaaad4bd8e9a9c47e7ece855c7eff4a506c3898fa1835ee58b29f221fda",
-      "bytes": 2789
+      "sha256": "75c8f0d582239ecb8eb3ea039c8ada36a4c6c8e6fbbd126c4dacbaa147608518",
+      "bytes": 5807
     },
     "examples/targeted_emotion/episodes.jsonl": {
-      "sha256": "b0560bd9a2e14cbdfe4549e44c34366692c04e58741943f496407467b04fb6d3",
-      "bytes": 37054,
-      "rows": 29
+      "sha256": "fea7f2294d9bf3d3c6b5ca0089d7157a67dec4ff4092da857cf05f1a8b319317",
+      "bytes": 54248,
+      "rows": 37
     },
     "examples/targeted_emotion/frames.jsonl": {
-      "sha256": "b1d9c60adc2102abdea311b861540109d81513ac303df5b10c07f0198b5d2bb3",
-      "bytes": 201319,
-      "rows": 125
+      "sha256": "9cd08ddd391e1a01c2b2570e64afc0e616aba6f8d794ee72b78b49cf68d5523d",
+      "bytes": 385832,
+      "rows": 232
     },
     "examples/targeted_emotion/window_audit.jsonl": {
-      "sha256": "9b4fe1c18987baa139acc8c7ac0a07ae1fe8cbf3132b4f6ab0e58dc57a65a140",
-      "bytes": 86406,
-      "rows": 194
+      "sha256": "ca136b2c4a035c0123b2e591b75c4a430dd60a46f30c727835a2b06e737dc8bd",
+      "bytes": 99698,
+      "rows": 217
     },
     "examples/targeted_emotion/SEVERE_REVIEW.md": {
       "sha256": "8aeab2d747e897ed28dec72515fb53a3cc5a4bd496ffdc9780bc1c629028a557",

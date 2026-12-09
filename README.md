@@ -1,8 +1,8 @@
 # donk CS2 facial-action observations
 
-**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-09a)**
+**[打开在线数据集浏览页](https://coralr-1.github.io/donk-cs2-facial-actions/)** · **[下载完整公开数据包](https://github.com/coralr-1/donk-cs2-facial-actions/releases/tag/data-2026-12-09b)**
 
-[六类定向补采与原转播](examples/targeted_emotion/README.md)三轮定向补采累计 125 张，覆盖 23 个地图回合。强烈挫败复核新增 5 张，仍归入同一 G2 回合片段。
+[分类进度与原转播](examples/targeted_emotion/README.md)每类 3,405 张的累计与缺口已列出。定向补采累计 232 张，覆盖 30 个地图回合。强烈挫败共 15 帧，来自同一 G2 回合片段。
 
 公开数据包含 **10,258 条逐图标注**、297 条分回合序列、100 场系列赛和 5,399 个 Demo 回合。全部截图都有具体情绪标签和支持度。可按结算阶段、输赢、落后、口部动作、地图、情绪和标注依据筛选，并导出 CSV。下载包含 JSONL、Parquet、字典和校验清单。
 
