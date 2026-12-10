@@ -1,0 +1,7 @@
+{
+  "new_frozen_queue.jsonl": "981612d51d73549237f04f4b55b1dc07db01e252edd0ced227a525ee3fdaebc6",
+  "demo_sha256": "40aeb0be90551cd30dc574e29169791e94621b076d1a3534b34a6ae4643c0c2b",
+  "rounds": 81,
+  "series": 12,
+  "selection": "Same-series/map/half/side surviving rounds; controls ranked by round distance, then donk kills at equal distance. Selected eligible live-event broadcasts before target camera review. Strict exclusion of all prior labeled series and previous ToG queues."
+}

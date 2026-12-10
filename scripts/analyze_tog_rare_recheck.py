@@ -57,7 +57,7 @@ def comparison_windows(folder, frames):
     } for duration, comparisons in results.items()}
 
 
-def survivor_match_metrics(folder, queue, sequences, rows):
+def survivor_match_metrics(folder, queue, sequences, rows, *, pairs_file="survivor_pairs.jsonl"):
     indexed = {s['window_id']: rows[sid] for sid, s in sequences.items()}
     used_wins = set()
     pairs = []
@@ -77,7 +77,7 @@ def survivor_match_metrics(folder, queue, sequences, rows):
             pairs.append({'loss_window_id': key, 'win_window_id': win, **{k: q[k] for k in match_fields},
                           'loss': loss_row['sequence_id'], 'win': win_row['sequence_id']})
             break
-    write_jsonl(folder / 'survivor_pairs.jsonl', pairs)
+    write_jsonl(folder / pairs_file, pairs)
     groups = {}
     for metric in ('head_change', 'mouth_change', 'any_change'):
         groups[metric] = {}

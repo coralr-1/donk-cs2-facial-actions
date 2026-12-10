@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-10d",
+  "version": "2026-12-10e",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "21fe1cab8df5c60ab34b12bf631ef6b6ce19da9285c573f25b2aeb0fd54fcf52",
-      "bytes": 9318
+      "sha256": "e7ede00ebbeff09354f2382857b0eeabd4598ed49a7d4d600bcbd4ddc19df35d",
+      "bytes": 9537
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1261,8 +1261,8 @@
       "rows": 10
     },
     "scripts/analyze_tog_rare_recheck.py": {
-      "sha256": "4a26cf44e994c1ffd5f8791db65aa343d00e3169358336b7846fe6aa4861293b",
-      "bytes": 8888
+      "sha256": "0335acafb24fa794104e23e567461f726aa0e3d044ca82753ff5788373c8fa09",
+      "bytes": 8914
     },
     "experiments/tog_survivor_alt_2026-12-10/PROTOCOL.md": {
       "sha256": "f31500f69de2446a6c92395c0d44720c44f3eaeda4cfddf483e6b0e7df92a582",
@@ -1387,6 +1387,131 @@
     "scripts/analyze_tog_survivor_alt.py": {
       "sha256": "bca3de9b55a21b8f3941388d22e6d0ed4f317b9bb678f12e0ce7f35354660189",
       "bytes": 6477
+    },
+    "experiments/tog_survivor_readable_2026-12-10/PROTOCOL.md": {
+      "sha256": "41dca78114411a478de2525588654ee3f8b401fd2b770a3f482c8acd83c99f70",
+      "bytes": 2232
+    },
+    "experiments/tog_survivor_readable_2026-12-10/README.md": {
+      "sha256": "79eb3c9d4cce6610300c26e81588ca73719c050326990e4ac1bc5bb88dc48b79",
+      "bytes": 3747
+    },
+    "experiments/tog_survivor_readable_2026-12-10/control_attempts.jsonl": {
+      "sha256": "a1a70ec199d83b989f555aefe81583dad800dbdc5f8f2aae25874ac54ecb688b",
+      "bytes": 4839,
+      "rows": 16
+    },
+    "experiments/tog_survivor_readable_2026-12-10/endpoint_reviews.jsonl": {
+      "sha256": "561533d12e77fcf729d643346307a27c66aa208984d834b023ef712a121b9c9f",
+      "bytes": 2031,
+      "rows": 8
+    },
+    "experiments/tog_survivor_readable_2026-12-10/esl_reserve_freeze.json": {
+      "sha256": "648647abd10e65f2cdcc31da62020251b306f93f01e799acd009a83020e9d564",
+      "bytes": 286
+    },
+    "experiments/tog_survivor_readable_2026-12-10/esl_reserve_frozen_queue.jsonl": {
+      "sha256": "0a1712f3a41c0e412e4838bd1913fda43516531b792b8a50211edab268e90026",
+      "bytes": 2004,
+      "rows": 4
+    },
+    "experiments/tog_survivor_readable_2026-12-10/eternal_fire_freeze.json": {
+      "sha256": "53ad365c98611bab2f4de3cc879323e7f9813e3767561726b70fae6879953bbc",
+      "bytes": 365
+    },
+    "experiments/tog_survivor_readable_2026-12-10/eternal_fire_frozen_queue.jsonl": {
+      "sha256": "2a4e56651318d7ca0f926a307da7775e5be89dbce229b0a02a994f73c59289c3",
+      "bytes": 1439,
+      "rows": 2
+    },
+    "experiments/tog_survivor_readable_2026-12-10/eternal_fire_source_audit.jsonl": {
+      "sha256": "4f0f3cd83c455799a314859a3be02a8dc3a763814fabb8397c1879a9549a85a4",
+      "bytes": 3246,
+      "rows": 2
+    },
+    "experiments/tog_survivor_readable_2026-12-10/external_rounds.jsonl": {
+      "sha256": "c1c21402a51d1c4efd54b47bff548d7db50ab80a9efba7b83627aac4f58029fb",
+      "bytes": 5990,
+      "rows": 8
+    },
+    "experiments/tog_survivor_readable_2026-12-10/frame_key.jsonl": {
+      "sha256": "7fc5248496a7711e474e62c9dc2f7cdfb49209d4a82ee15512bbfab5445953ea",
+      "bytes": 85627,
+      "rows": 214
+    },
+    "experiments/tog_survivor_readable_2026-12-10/frame_reviews.jsonl": {
+      "sha256": "7fbda0c914752493f6b29b5222164928034906f2dde83465cf86ae0352e0d10f",
+      "bytes": 46399,
+      "rows": 214
+    },
+    "experiments/tog_survivor_readable_2026-12-10/new_capture_audit.jsonl": {
+      "sha256": "cb248279833ca64c7ca0bae2af137d908cfec2f8c132f52605247d6a9330b9ac",
+      "bytes": 60129,
+      "rows": 108
+    },
+    "experiments/tog_survivor_readable_2026-12-10/new_frozen_queue.jsonl": {
+      "sha256": "981612d51d73549237f04f4b55b1dc07db01e252edd0ced227a525ee3fdaebc6",
+      "bytes": 38535,
+      "rows": 81
+    },
+    "experiments/tog_survivor_readable_2026-12-10/predictions.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "rows": 0
+    },
+    "experiments/tog_survivor_readable_2026-12-10/queue_freeze.json": {
+      "sha256": "d44c0f092a8a0bbf34631be30870b6e74c1fb89569609dbc6dbedf0e1ea29698",
+      "bytes": 487
+    },
+    "experiments/tog_survivor_readable_2026-12-10/requirements.txt": {
+      "sha256": "1c24f8879fa19619fa264b96eb1d9945577cb779acfc06108090c0dcf4da22a0",
+      "bytes": 97
+    },
+    "experiments/tog_survivor_readable_2026-12-10/results.json": {
+      "sha256": "23f4d24e2b9e6aab541cbccd19f7fa975923c0d8d5068d115b21fe20d8d312a6",
+      "bytes": 36176
+    },
+    "experiments/tog_survivor_readable_2026-12-10/sequence_key.jsonl": {
+      "sha256": "ccc07f7d7a20f74444c0292ac8fa4146b4a441a0a1b40a66145aa240ae2cf4b8",
+      "bytes": 5565,
+      "rows": 8
+    },
+    "experiments/tog_survivor_readable_2026-12-10/source_freeze.json": {
+      "sha256": "fd35057c31e62f3779942d604c34c841244f50200ccbae590eca3d670851d9b4",
+      "bytes": 370
+    },
+    "experiments/tog_survivor_readable_2026-12-10/strict_survivor_pairs.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "rows": 0
+    },
+    "experiments/tog_survivor_readable_2026-12-10/supplement_freeze.json": {
+      "sha256": "65b984b336639ef7828fab39d2558050dc96273eafd0f4714f87c6b160ffc4c5",
+      "bytes": 493
+    },
+    "experiments/tog_survivor_readable_2026-12-10/supplement_frozen_queue.jsonl": {
+      "sha256": "317c13e22b7c30132b327b8ffed468a97b8eaf1b84ae61f6080dcf308dfe5172",
+      "bytes": 11170,
+      "rows": 23
+    },
+    "experiments/tog_survivor_readable_2026-12-10/survivor_pairs.jsonl": {
+      "sha256": "ff53f2ec85e91dad504a8a40d22c2dad5f5ef4fdee7252e6350f40936f35ed1e",
+      "bytes": 489,
+      "rows": 3
+    },
+    "experiments/tog_survivor_readable_2026-12-10/window_key.jsonl": {
+      "sha256": "394b53d1fe8ada488c8d29bacde82516a14a01268258cc4732edd22291a38a52",
+      "bytes": 10221,
+      "rows": 28
+    },
+    "experiments/tog_survivor_readable_2026-12-10/window_reviews.jsonl": {
+      "sha256": "55b861383712cb0acd16b35740103914973358fb3f3c6e150bc6e0712f484d1a",
+      "bytes": 7240,
+      "rows": 28
+    },
+    "scripts/analyze_tog_survivor_readable.py": {
+      "sha256": "c87635a00747143d07e41eaaeb749c72fe8a44b92ca600fae7ca783c168644f4",
+      "bytes": 7926
     }
   }
 }
