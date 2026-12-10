@@ -1,0 +1,6 @@
+{
+  "primary_reference_offsets_s": [1.5, 2.5, 3.5],
+  "fallback_offsets_s": [7.5, 12.5, 17.5, 22.5],
+  "fallback_scope": "BLAST World Final Dust2 win N003. Use the appended ordered offsets only when all three original references fail camera eligibility. Select the first reference with verified continuous named donk camera, unchanged score and killfeed, no replay and matched duration. Camera availability guides reference selection before evaluating visible actions.",
+  "max_duration_difference_s": 0.035
+}

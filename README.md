@@ -16,6 +16,8 @@
 
 [存活输赢配对及头口可读性复验](experiments/tog_survivor_readable_2026-12-10/README.md)收录 Eternal Fire 两个赢分候选复查、3 组新的同半场配对和 214 张遮挡图的逐帧动作标注。
 
+[唇线完整的存活输赢配对](experiments/tog_survivor_lip_2026-12-10/README.md)收录 1 组头部与口部均可判读的严格配对和 120 张逐帧动作标注。
+
 [新赛事采集和延迟窗口复验](experiments/tog_external_capture_2026-12-10/README.md)收录 6 场新比赛的候选审核、7 个回合的逐帧标注、冻结模型预测和两个延迟动作案例。
 
 [采集条件控制复验](experiments/tog_capture_control_2026-12-09/README.md)收录光照与平移检查、按系列赛和赛事分组重跑、半秒窗口分析及输赢差值的敏感性结果。

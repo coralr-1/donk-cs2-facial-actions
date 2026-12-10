@@ -1,0 +1,10 @@
+{
+  "match_id": "2375024",
+  "map": "Nuke",
+  "unpaired_loss_round": 4,
+  "candidate_control_rounds": [2, 3],
+  "status": "no_new_independent_observer_verified",
+  "redecoded_in_this_batch": false,
+  "source_index": "https://www.hltv.org/matches/2375024/spirit-vs-eternal-fire-betboom-dacha-belgrade-season-2",
+  "prior_audit": "../tog_survivor_readable_2026-12-10/eternal_fire_source_audit.jsonl"
+}

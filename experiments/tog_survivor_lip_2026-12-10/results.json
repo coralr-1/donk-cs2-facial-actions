@@ -1,0 +1,875 @@
+{
+  "eternal_fire_nuke_r4": {
+    "match_id": "2375024",
+    "map": "Nuke",
+    "unpaired_loss_round": 4,
+    "candidate_control_rounds": [
+      2,
+      3
+    ],
+    "status": "no_new_independent_observer_verified",
+    "redecoded_in_this_batch": false,
+    "source_index": "https://www.hltv.org/matches/2375024/spirit-vs-eternal-fire-betboom-dacha-belgrade-season-2",
+    "prior_audit": "../tog_survivor_readable_2026-12-10/eternal_fire_source_audit.jsonl"
+  },
+  "candidate_collection": {
+    "unique_candidates": 114,
+    "series": 19,
+    "statuses_by_role": {
+      "survivor_loss": {
+        "no_player_camera": 17,
+        "other_player": 6,
+        "accepted": 3,
+        "no_continuous_donk": 4,
+        "boundary_not_localized": 1
+      },
+      "survivor_win_control": {
+        "control_not_decoded": 73,
+        "other_player": 7,
+        "no_continuous_donk": 1,
+        "screened_without_verified_boundary": 1,
+        "accepted": 1
+      }
+    },
+    "accepted_rounds": 4,
+    "primary_frames": 40,
+    "unique_labeled_source_frames": 120,
+    "distinct_raw_sha256": 120,
+    "fully_readable_new_rounds": 3
+  },
+  "survivor_pairs": {
+    "pairs": 1,
+    "series": 1,
+    "groups": {
+      "head_change": {
+        "loss": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        },
+        "win": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        }
+      },
+      "mouth_change": {
+        "loss": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        },
+        "win": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        }
+      },
+      "any_change": {
+        "loss": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        },
+        "win": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    }
+  },
+  "strict_survivor_pairs": {
+    "pairs": 1,
+    "series": 1,
+    "groups": {
+      "head_change": {
+        "loss": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        },
+        "win": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        }
+      },
+      "mouth_change": {
+        "loss": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        },
+        "win": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        }
+      },
+      "any_change": {
+        "loss": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        },
+        "win": {
+          "counts": {
+            "no_clear_change": 1
+          },
+          "readable": 1,
+          "proportion": 0.0,
+          "exact_binomial_ci95_descriptive": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    }
+  },
+  "exploratory_paired_endpoint_results": {
+    "head_change": {
+      "readable_pairs": 1,
+      "independent_series": 1,
+      "loss": {
+        "changed_rounds": 0,
+        "series_with_at_least_one_change": 0,
+        "series_any_change_exact_ci95": [
+          0.0,
+          0.975
+        ]
+      },
+      "win": {
+        "changed_rounds": 0,
+        "series_with_at_least_one_change": 0,
+        "series_any_change_exact_ci95": [
+          0.0,
+          0.975
+        ]
+      },
+      "equal_series_weighted_paired_difference": 0.0
+    },
+    "mouth_change": {
+      "readable_pairs": 1,
+      "independent_series": 1,
+      "loss": {
+        "changed_rounds": 0,
+        "series_with_at_least_one_change": 0,
+        "series_any_change_exact_ci95": [
+          0.0,
+          0.975
+        ]
+      },
+      "win": {
+        "changed_rounds": 0,
+        "series_with_at_least_one_change": 0,
+        "series_any_change_exact_ci95": [
+          0.0,
+          0.975
+        ]
+      },
+      "equal_series_weighted_paired_difference": 0.0
+    },
+    "any_change": {
+      "readable_pairs": 1,
+      "independent_series": 1,
+      "loss": {
+        "changed_rounds": 0,
+        "series_with_at_least_one_change": 0,
+        "series_any_change_exact_ci95": [
+          0.0,
+          0.975
+        ]
+      },
+      "win": {
+        "changed_rounds": 0,
+        "series_with_at_least_one_change": 0,
+        "series_any_change_exact_ci95": [
+          0.0,
+          0.975
+        ]
+      },
+      "equal_series_weighted_paired_difference": 0.0
+    }
+  },
+  "window_sensitivity": {
+    "0.4": {
+      "settlement_windows": 4,
+      "complete_pairs": 4,
+      "comparisons": [
+        {
+          "sequence_id": "V001",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 6446.569292,
+              "last_s": 6446.987569,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V001_F05",
+            "last": "V001_F10",
+            "all_frames": [
+              "V001_F05",
+              "V001_F06",
+              "V001_F07",
+              "V001_F08",
+              "V001_F09",
+              "V001_F10"
+            ],
+            "gap_s": 0.418277,
+            "first_s": 6448.493366,
+            "last_s": 6448.911643,
+            "control_offset_s": null,
+            "review_id": "A01",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V001_F11",
+            "last": "V001_F16",
+            "all_frames": [
+              "V001_F11",
+              "V001_F12",
+              "V001_F13",
+              "V001_F14",
+              "V001_F15",
+              "V001_F16"
+            ],
+            "gap_s": 0.418277,
+            "first_s": 6446.569292,
+            "last_s": 6446.987569,
+            "control_offset_s": 1.5,
+            "review_id": "A02",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V002",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 5006.930759,
+              "last_s": 5007.348275,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V002_F05",
+            "last": "V002_F10",
+            "all_frames": [
+              "V002_F05",
+              "V002_F06",
+              "V002_F07",
+              "V002_F08",
+              "V002_F09",
+              "V002_F10"
+            ],
+            "gap_s": 0.417516,
+            "first_s": 5008.851331,
+            "last_s": 5009.268847,
+            "control_offset_s": null,
+            "review_id": "A05",
+            "A_is_last": false,
+            "any_change": "unreadable",
+            "head_change": "no_clear_change",
+            "mouth_change": "unreadable"
+          },
+          "non_settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V002_F11",
+            "last": "V002_F16",
+            "all_frames": [
+              "V002_F11",
+              "V002_F12",
+              "V002_F13",
+              "V002_F14",
+              "V002_F15",
+              "V002_F16"
+            ],
+            "gap_s": 0.417516,
+            "first_s": 5006.930759,
+            "last_s": 5007.348275,
+            "control_offset_s": 1.5,
+            "review_id": "A06",
+            "A_is_last": false,
+            "any_change": "unreadable",
+            "head_change": "no_clear_change",
+            "mouth_change": "unreadable"
+          }
+        },
+        {
+          "sequence_id": "V003",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 6003.035181,
+              "last_s": 6003.437636,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V003_F05",
+            "last": "V003_F11",
+            "all_frames": [
+              "V003_F05",
+              "V003_F06",
+              "V003_F07",
+              "V003_F08",
+              "V003_F09",
+              "V003_F10",
+              "V003_F11"
+            ],
+            "gap_s": 0.402455,
+            "first_s": 6004.913304,
+            "last_s": 6005.315759,
+            "control_offset_s": null,
+            "review_id": "A09",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V003_F12",
+            "last": "V003_F18",
+            "all_frames": [
+              "V003_F12",
+              "V003_F13",
+              "V003_F14",
+              "V003_F15",
+              "V003_F16",
+              "V003_F17",
+              "V003_F18"
+            ],
+            "gap_s": 0.402455,
+            "first_s": 6003.035181,
+            "last_s": 6003.437636,
+            "control_offset_s": 1.5,
+            "review_id": "A10",
+            "A_is_last": false,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V004",
+          "target_s": 0.4,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 6742.160512,
+              "last_s": 6742.562967,
+              "outcome": "different_observer"
+            },
+            {
+              "offset_s": 2.5,
+              "first_s": 6741.154375,
+              "last_s": 6741.55683,
+              "outcome": "different_observer"
+            },
+            {
+              "offset_s": 3.5,
+              "first_s": 6740.148238,
+              "last_s": 6740.550693,
+              "outcome": "different_observer"
+            },
+            {
+              "offset_s": 7.5,
+              "first_s": 6736.123688,
+              "last_s": 6736.526143,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V004",
+            "target_s": 0.4,
+            "kind": "settlement",
+            "first": "V004_F05",
+            "last": "V004_F11",
+            "all_frames": [
+              "V004_F05",
+              "V004_F06",
+              "V004_F07",
+              "V004_F08",
+              "V004_F09",
+              "V004_F10",
+              "V004_F11"
+            ],
+            "gap_s": 0.402455,
+            "first_s": 6744.038636,
+            "last_s": 6744.441091,
+            "control_offset_s": null,
+            "review_id": "A13",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V004",
+            "target_s": 0.4,
+            "kind": "non_settlement",
+            "first": "V004_F12",
+            "last": "V004_F18",
+            "all_frames": [
+              "V004_F12",
+              "V004_F13",
+              "V004_F14",
+              "V004_F15",
+              "V004_F16",
+              "V004_F17",
+              "V004_F18"
+            ],
+            "gap_s": 0.402455,
+            "first_s": 6736.123688,
+            "last_s": 6736.526143,
+            "control_offset_s": 7.5,
+            "review_id": "A14",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        }
+      ]
+    },
+    "0.9": {
+      "settlement_windows": 4,
+      "complete_pairs": 4,
+      "comparisons": [
+        {
+          "sequence_id": "V001",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 6446.067359,
+              "last_s": 6446.987569,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V001_F05",
+            "last": "V001_F22",
+            "all_frames": [
+              "V001_F05",
+              "V001_F06",
+              "V001_F07",
+              "V001_F08",
+              "V001_F09",
+              "V001_F10",
+              "V001_F17",
+              "V001_F18",
+              "V001_F19",
+              "V001_F20",
+              "V001_F21",
+              "V001_F22"
+            ],
+            "gap_s": 0.92021,
+            "first_s": 6448.493366,
+            "last_s": 6449.413576,
+            "control_offset_s": null,
+            "review_id": "A03",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V001",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V001_F23",
+            "last": "V001_F16",
+            "all_frames": [
+              "V001_F23",
+              "V001_F24",
+              "V001_F25",
+              "V001_F26",
+              "V001_F27",
+              "V001_F28",
+              "V001_F11",
+              "V001_F12",
+              "V001_F13",
+              "V001_F14",
+              "V001_F15",
+              "V001_F16"
+            ],
+            "gap_s": 0.92021,
+            "first_s": 6446.067359,
+            "last_s": 6446.987569,
+            "control_offset_s": 1.5,
+            "review_id": "A04",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V002",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 5006.42974,
+              "last_s": 5007.348275,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V002_F05",
+            "last": "V002_F22",
+            "all_frames": [
+              "V002_F05",
+              "V002_F06",
+              "V002_F07",
+              "V002_F08",
+              "V002_F09",
+              "V002_F10",
+              "V002_F17",
+              "V002_F18",
+              "V002_F19",
+              "V002_F20",
+              "V002_F21",
+              "V002_F22"
+            ],
+            "gap_s": 0.918534,
+            "first_s": 5008.851331,
+            "last_s": 5009.769865,
+            "control_offset_s": null,
+            "review_id": "A07",
+            "A_is_last": true,
+            "any_change": "unreadable",
+            "head_change": "no_clear_change",
+            "mouth_change": "unreadable"
+          },
+          "non_settlement": {
+            "sequence_id": "V002",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V002_F23",
+            "last": "V002_F16",
+            "all_frames": [
+              "V002_F23",
+              "V002_F24",
+              "V002_F25",
+              "V002_F26",
+              "V002_F27",
+              "V002_F28",
+              "V002_F11",
+              "V002_F12",
+              "V002_F13",
+              "V002_F14",
+              "V002_F15",
+              "V002_F16"
+            ],
+            "gap_s": 0.918535,
+            "first_s": 5006.42974,
+            "last_s": 5007.348275,
+            "control_offset_s": 1.5,
+            "review_id": "A08",
+            "A_is_last": false,
+            "any_change": "unreadable",
+            "head_change": "no_clear_change",
+            "mouth_change": "unreadable"
+          }
+        },
+        {
+          "sequence_id": "V003",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 6002.56565,
+              "last_s": 6003.437636,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V003_F05",
+            "last": "V003_F25",
+            "all_frames": [
+              "V003_F05",
+              "V003_F06",
+              "V003_F07",
+              "V003_F08",
+              "V003_F09",
+              "V003_F10",
+              "V003_F11",
+              "V003_F19",
+              "V003_F20",
+              "V003_F21",
+              "V003_F22",
+              "V003_F23",
+              "V003_F24",
+              "V003_F25"
+            ],
+            "gap_s": 0.871986,
+            "first_s": 6004.913304,
+            "last_s": 6005.78529,
+            "control_offset_s": null,
+            "review_id": "A11",
+            "A_is_last": false,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V003",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V003_F26",
+            "last": "V003_F18",
+            "all_frames": [
+              "V003_F26",
+              "V003_F27",
+              "V003_F28",
+              "V003_F29",
+              "V003_F30",
+              "V003_F31",
+              "V003_F32",
+              "V003_F12",
+              "V003_F13",
+              "V003_F14",
+              "V003_F15",
+              "V003_F16",
+              "V003_F17",
+              "V003_F18"
+            ],
+            "gap_s": 0.871986,
+            "first_s": 6002.56565,
+            "last_s": 6003.437636,
+            "control_offset_s": 1.5,
+            "review_id": "A12",
+            "A_is_last": false,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        },
+        {
+          "sequence_id": "V004",
+          "target_s": 0.9,
+          "settlement_unavailable_reason": null,
+          "non_settlement_attempts": [
+            {
+              "offset_s": 1.5,
+              "first_s": 6741.690982,
+              "last_s": 6742.562967,
+              "outcome": "different_observer"
+            },
+            {
+              "offset_s": 2.5,
+              "first_s": 6740.684844,
+              "last_s": 6741.55683,
+              "outcome": "different_observer"
+            },
+            {
+              "offset_s": 3.5,
+              "first_s": 6739.678707,
+              "last_s": 6740.550693,
+              "outcome": "different_observer"
+            },
+            {
+              "offset_s": 7.5,
+              "first_s": 6735.654157,
+              "last_s": 6736.526143,
+              "outcome": "eligible"
+            }
+          ],
+          "non_settlement_available": true,
+          "settlement": {
+            "sequence_id": "V004",
+            "target_s": 0.9,
+            "kind": "settlement",
+            "first": "V004_F05",
+            "last": "V004_F25",
+            "all_frames": [
+              "V004_F05",
+              "V004_F06",
+              "V004_F07",
+              "V004_F08",
+              "V004_F09",
+              "V004_F10",
+              "V004_F11",
+              "V004_F19",
+              "V004_F20",
+              "V004_F21",
+              "V004_F22",
+              "V004_F23",
+              "V004_F24",
+              "V004_F25"
+            ],
+            "gap_s": 0.871985,
+            "first_s": 6744.038636,
+            "last_s": 6744.910621,
+            "control_offset_s": null,
+            "review_id": "A15",
+            "A_is_last": true,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          },
+          "non_settlement": {
+            "sequence_id": "V004",
+            "target_s": 0.9,
+            "kind": "non_settlement",
+            "first": "V004_F26",
+            "last": "V004_F18",
+            "all_frames": [
+              "V004_F26",
+              "V004_F27",
+              "V004_F28",
+              "V004_F29",
+              "V004_F30",
+              "V004_F31",
+              "V004_F32",
+              "V004_F12",
+              "V004_F13",
+              "V004_F14",
+              "V004_F15",
+              "V004_F16",
+              "V004_F17",
+              "V004_F18"
+            ],
+            "gap_s": 0.871986,
+            "first_s": 6735.654157,
+            "last_s": 6736.526143,
+            "control_offset_s": 7.5,
+            "review_id": "A16",
+            "A_is_last": false,
+            "any_change": "no_clear_change",
+            "head_change": "no_clear_change",
+            "mouth_change": "no_clear_change"
+          }
+        }
+      ]
+    }
+  },
+  "strict_external_model": {
+    "frozen_model_sha256": "ebb939f501186a0dc52a6318452ec59c3fa99dcec3c4d70ec6947fb7bf8bf085",
+    "readable_rounds": 2,
+    "positive_rounds": 0,
+    "series": 1,
+    "rank_metrics_status": "both_classes_required_for_ranking",
+    "metrics": {}
+  }
+}
