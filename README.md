@@ -12,6 +12,8 @@
 
 [阵亡赢分边界复查与存活输赢补采](experiments/tog_rare_recheck_2026-12-10/README.md)收录 26 个边界复查、12 场冻结候选、89 张截图的动作标注索引与独立复算结果。
 
+[独立观战源复查与存活输赢配对](experiments/tog_survivor_alt_2026-12-10/README.md)收录 17 个备用转播复查、12 场冻结队列、新增两组配对和 146 张逐帧动作标注。
+
 [新赛事采集和延迟窗口复验](experiments/tog_external_capture_2026-12-10/README.md)收录 6 场新比赛的候选审核、7 个回合的逐帧标注、冻结模型预测和两个延迟动作案例。
 
 [采集条件控制复验](experiments/tog_capture_control_2026-12-09/README.md)收录光照与平移检查、按系列赛和赛事分组重跑、半秒窗口分析及输赢差值的敏感性结果。

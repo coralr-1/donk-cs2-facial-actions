@@ -1,0 +1,7 @@
+{
+  "new_frozen_queue.jsonl": "7f5993a7d6078a9002bae5091f9fce5270117d6ccda81f3472a9a76225d8660c",
+  "demo_sha256": "40aeb0be90551cd30dc574e29169791e94621b076d1a3534b34a6ae4643c0c2b",
+  "rounds": 52,
+  "series": 11,
+  "selection": "Demo survival, round result and map/half/side only. One or two surviving win controls ranked by round distance, then donk kills at equal distance. This batch excludes all previously labelled main/external action matches and all preceding TOG frozen queues."
+}
