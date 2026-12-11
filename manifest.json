@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11a",
+  "version": "2026-12-11b",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -1631,6 +1631,23 @@
     "scripts/analyze_tog_survivor_lip.py": {
       "sha256": "ef2b0600005d01c0a6fc1e1a65e6364b32c701ad97747e8d16bbd6f3e7840255",
       "bytes": 6999
+    },
+    "experiments/tog_multi_player_2026-12-11/candidates.jsonl": {
+      "sha256": "6f1d9268df66cd741e0142a8da52f015a830d82f191c66c1cc98252932f56d50",
+      "bytes": 836457,
+      "rows": 1935
+    },
+    "experiments/tog_multi_player_2026-12-11/freeze.json": {
+      "sha256": "7d61bac24c6dfb386fc720cab46802150c59ce19a232da86b3f444df6408da40",
+      "bytes": 253
+    },
+    "experiments/tog_multi_player_2026-12-11/PROTOCOL.md": {
+      "sha256": "42d6d42152db99fa961a5e9a5c8cfca7c88864d11c15cd6e695cf8dbab76f8e8",
+      "bytes": 2527
+    },
+    "scripts/freeze_tog_multi_player.py": {
+      "sha256": "4c1c7514edf05a64d066cb52cc234add7dda307fc9c1749f628ac373b084fde5",
+      "bytes": 3239
     }
   }
 }
