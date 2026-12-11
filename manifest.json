@@ -1648,6 +1648,35 @@
     "scripts/freeze_tog_multi_player.py": {
       "sha256": "4c1c7514edf05a64d066cb52cc234add7dda307fc9c1749f628ac373b084fde5",
       "bytes": 3239
+    },
+    "experiments/tog_multi_player_2026-12-11/sequences.jsonl": {
+      "sha256": "384f0c4ae66be856a5549e059b7130252c5df8859af61ad7a8737cda3422dae3",
+      "bytes": 424680,
+      "rows": 1625
+    },
+    "experiments/tog_multi_player_2026-12-11/REVIEW_PLAN.md": {
+      "sha256": "f10e5b8a92ef1f8281ba9fc9aab10b6a40fda6d399adbe2dbb494beff94945ad",
+      "bytes": 1633
+    },
+    "experiments/tog_multi_player_2026-12-11/matched.jsonl": {
+      "sha256": "4a6d0ba5708a956c52c29fd87d098ba2b500a5fe911e867731e5104e594a2958",
+      "bytes": 3686,
+      "rows": 45
+    },
+    "experiments/tog_multi_player_2026-12-11/capture_audit.jsonl": {
+      "sha256": "199da74f523ca95abd4b656d51bb300ee8c41fdbb7feaa72ce87f8dbc45d03f4",
+      "bytes": 116462,
+      "rows": 323
+    },
+    "experiments/tog_multi_player_2026-12-11/source_frames.jsonl": {
+      "sha256": "fbb7ac401895556925197e01a7b82e9467a5d6a6c921376d2c654012aa01b0ab",
+      "bytes": 903750,
+      "rows": 5057
+    },
+    "experiments/tog_multi_player_2026-12-11/panel.jsonl": {
+      "sha256": "010727fd19da45ab356ae31c8b1c814bad2449402fb5b0ecb31f6b11eec9e1c3",
+      "bytes": 23155,
+      "rows": 506
     }
   }
 }
