@@ -1,0 +1,4 @@
+{"id":"2399721_de_ancient_04_sh1ro","train_n":406,"train_pos":51,"test_y":0,"probabilities":{"baseline":0.004663926653377048,"context":6.830444024225552e-19,"visual":1.8630486754669773e-16,"combined":5.105627095395217e-21}}
+{"id":"2399721_de_ancient_07_sh1ro","train_n":406,"train_pos":51,"test_y":1,"probabilities":{"baseline":0.004584863079483407,"context":1.8350771195760564e-18,"visual":2.526336194987999e-14,"combined":4.960912291558038e-19}}
+{"id":"2399721_de_anubis_14_donk","train_n":207,"train_pos":31,"test_y":0,"probabilities":{"baseline":0.005266735838387717,"context":0.0024167299057870494,"visual":0.0018466316573507318,"combined":0.0014701651724929393}}
+{"id":"2384306_de_mirage_10_donk","train_n":207,"train_pos":31,"test_y":0,"probabilities":{"baseline":0.1089893506092832,"context":0.060038773193034044,"visual":0.007091255852736237,"combined":0.006488925431592315}}

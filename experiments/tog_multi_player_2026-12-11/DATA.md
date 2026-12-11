@@ -25,3 +25,9 @@ python3 scripts/analyze_tog_multi_player.py experiments/tog_multi_player_2026-12
 ```
 
 `results.json` 的 `rd_ci` 是基于成对不一致计数的 Bonferroni 保守区间，假设不同选手回合独立。 `by_series` 先聚合回合再等权聚合系列，`bootstrap95` 条件于当前数据，`signflip_p` 基于观察到的系列差在对称假设下翻转。全为零的系列差不给出退化抽样区间。模型区间条件于现有折外预测，按系列整体重抽，未逐次重新训练模型。
+
+## 补充验证文件
+
+- `control_predictions.jsonl` 共 790 条，使用结算段拟合的模型同时预测 `event` 和等时长 `control`。以 `id,kind` 为键。 `control_transfer.json` 给出折内人数与各组结果。运行 `scripts/control_tog_multi_player.py` 复算。
+- `external_probe_frozen.jsonl` 的 `center_s` 是初次推算的取帧时点。实际比对结果以 `external_capture_audit.jsonl` 的 `last_pre` 和 `first_post` 为准。`external_sequences.jsonl` 包含四条外部样本，`candidate_key` 连到实际转播。sh1ro 是在定位后增记，donk 的候选结果仍保留原行。外部控制中 `file_id` 区分同一播流的两次取帧批次。
+- `external_predictions.jsonl` 为四条外部序列的逐条预测，运行 `scripts/external_tog_multi_player.py` 复算。完整样本偏差与结果见 [外部源复核](EXTERNAL_SCREEN.md)。
