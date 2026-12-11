@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11b",
+  "version": "2026-12-12a",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "sha256": "cc0d3ab376002d3e0093344dfa02c4d65be7fd6a7904b576df16ab8ef7778097",
-      "bytes": 9711
+      "sha256": "803692d5d56bc8f659556e092d5b3ec82d81e7c2d0e5b3d591ae19318a17cb4c",
+      "bytes": 9967
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1677,6 +1677,59 @@
       "sha256": "010727fd19da45ab356ae31c8b1c814bad2449402fb5b0ecb31f6b11eec9e1c3",
       "bytes": 23155,
       "rows": 506
+    },
+    "experiments/tog_multi_player_2026-12-11/predictions.jsonl": {
+      "sha256": "a839eef4794eb47e17b4b1140e4d80e59e26c8856acebd19df5c7e01a97f0b50",
+      "bytes": 181177,
+      "rows": 840
+    },
+    "experiments/tog_multi_player_2026-12-11/motion_features.jsonl": {
+      "sha256": "f7c2a53820676e7a000d121ef06d14d4e4712c80428528b9d593b91bb5513588",
+      "bytes": 4777610,
+      "rows": 12993
+    },
+    "experiments/tog_multi_player_2026-12-11/results.json": {
+      "sha256": "0c325029d01fbaa3b1f69c0059422bb2c25ab67b48fc1ab8e790e5bac0914f8c",
+      "bytes": 117437
+    },
+    "experiments/tog_multi_player_2026-12-11/DATA.md": {
+      "sha256": "769c3f7ac9081e8731da8be3f5a27d3dc74a50c43ae05bca4a1c41dc4998d937",
+      "bytes": 3077
+    },
+    "experiments/tog_multi_player_2026-12-11/next_source_screen.jsonl": {
+      "sha256": "4e8e32daaaa02656355241df5d2ffaed6d43a56b8e89e91f69cc3e9db1167496",
+      "bytes": 911,
+      "rows": 3
+    },
+    "experiments/tog_multi_player_2026-12-11/README.md": {
+      "sha256": "072de47ec1fe925d1a21e85d4a7d06badb91a053d6c7c65a32e00fb62bcc6354",
+      "bytes": 8536
+    },
+    "experiments/tog_multi_player_2026-12-11/NEXT_VALIDATION.md": {
+      "sha256": "ea9543dcdc2a110984e8e1d6efc5d9662e2321816e4a0e94e9cdf20e88e352b7",
+      "bytes": 2659
+    },
+    "experiments/tog_multi_player_2026-12-11/review_labels.jsonl": {
+      "sha256": "c1e12bedeb6924d5d152e53c02b0f2e3693220617026d87f3de7e816fbc92a15",
+      "bytes": 444320,
+      "rows": 506
+    },
+    "experiments/tog_multi_player_2026-12-11/pair_results.jsonl": {
+      "sha256": "b90db15bf2278e1f7f006b1dddebdd0c2fd38fd76d5554f52d5647422dfa88db",
+      "bytes": 10389,
+      "rows": 45
+    },
+    "scripts/measure_tog_multi_player.py": {
+      "sha256": "64f3bc3b0463599eed50dda27e7976694b3dc695f2180f823699af5dda475c8a",
+      "bytes": 4707
+    },
+    "scripts/analyze_tog_multi_player.py": {
+      "sha256": "d4ff775f76c94570c2c7849558040a7211b3a3605530074f04517f4907916556",
+      "bytes": 11551
+    },
+    "scripts/verify_tog_multi_player.py": {
+      "sha256": "5403b3287f530d50473ce2c5ed9b93909db5476202fe1e82b5bee10cc11886f8",
+      "bytes": 3649
     }
   }
 }
