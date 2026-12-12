@@ -1,5 +1,7 @@
 # donk CS2 facial-action observations
 
+[独立转播复查与 G2 新配对](experiments/tog_cross_event_alt_2026-12-12/README.md)收录三个备用转播的同源核验、G2 Mirage 双存活输赢配对及新加坡 Major 的延后计分边界。
+
 [跨赛事真人小窗与独立评阅](experiments/tog_cross_event_2026-12-12/README.md)收录 23 个回合、14 名选手、10 项赛事的近端帧及等时长对照。含 3 个新发现的 donk 存活输分回合，独立双人评阅待回收。
 
 [十选手动作与延迟实验](experiments/tog_multi_player_2026-12-11/README.md)收录 277 个不同转播回合、506 条逐帧目视序列、45 组预定存活输赢配对及严格头口子集、等时长参照、跨人和跨系列赛折外验证。

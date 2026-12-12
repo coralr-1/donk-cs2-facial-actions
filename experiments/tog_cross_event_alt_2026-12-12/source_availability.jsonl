@@ -1,0 +1,8 @@
+{"source_key":"ACN","status":"http_412","accepted_frames":0,"url":"https://www.bilibili.com/video/BV1D3NfzmE6X/?p=2"}
+{"source_key":"ECN","status":"http_412","accepted_frames":0,"url":"https://www.bilibili.com/video/BV15S92YeEdP/"}
+{"source_key":"AHL","status":"edited_highlight_metadata_only","accepted_frames":0,"url":"https://www.youtube.com/watch?v=FpKGsAGwC9E"}
+{"source_key":"ERU","status":"edited_highlight_metadata_only","accepted_frames":0,"url":"https://www.youtube.com/watch?v=ZsDc0uKOahs"}
+{"source_key":"PRU","status":"edited_highlight_metadata_only","accepted_frames":0,"url":"https://www.youtube.com/watch?v=mcrCL2k8L20"}
+{"source_key":"SG_DEMO","status":"partial_demo_event_export_429","accepted_frames":0,"url":"https://subtick.gg/pro/events/pgl-major-singapore-2026","comment":"60 round records decoded. Later MOUZ requests returned rate limit. The inspected FURIA rounds come from complete Ancient and Mirage round records."}
+{"source_key":"ESL_CHENGDU_IEM_RIO_EPL24","status":"public_video_metadata_unavailable","accepted_frames":0,"video_ids":["C9VupEj9Qg0","8UuPdGKJACk","-yc_2pKk2M4"]}
+{"source_key":"DALLAS_R07","status":"shorter_window_decode_recovered_no_continuous_donk","accepted_frames":0,"video_id":"mNj0w7l64Aw"}

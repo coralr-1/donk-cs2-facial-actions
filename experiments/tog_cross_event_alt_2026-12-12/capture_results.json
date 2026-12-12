@@ -1,0 +1,48 @@
+{
+  "unique_priority_rounds": 10,
+  "priority_win_controls": 7,
+  "independent_priority_feeds": 0,
+  "decoded_new_candidate_rounds": 39,
+  "decoded_attempts": 70,
+  "sequences": 8,
+  "players": 4,
+  "unique_rounds": 8,
+  "series": 3,
+  "events": 3,
+  "producers": 2,
+  "near_frames": 80,
+  "saved_crops": 317,
+  "nominal_score_sequences": 6,
+  "delayed_reveal_sequences": 2,
+  "new_pairs": 1,
+  "additional_control_clips": 1,
+  "independent_review_packets_completed": 0,
+  "individual_review_tasks": 44,
+  "validation": "waiting_for_independent_labels_and_new_pairs",
+  "all_event_windows": {
+    "0.4": 8,
+    "0.9": 8,
+    "1.5": 5,
+    "2.0": 4,
+    "3.0": 2
+  },
+  "all_nonsettlement_windows": {
+    "0.4": 4,
+    "0.9": 3,
+    "1.5": 1,
+    "2.0": 1
+  },
+  "prompt_score_event_windows": {
+    "0.4": 6,
+    "0.9": 6,
+    "1.5": 4,
+    "2.0": 4,
+    "3.0": 2
+  },
+  "prompt_score_nonsettlement_windows": {
+    "0.4": 4,
+    "0.9": 3,
+    "1.5": 1,
+    "2.0": 1
+  }
+}

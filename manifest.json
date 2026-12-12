@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12d",
+  "version": "2026-12-12e",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "bytes": 10217,
-      "sha256": "06cbd5a47bd6d7513ca6fb161191291147d4a186bf52f2ddb087754ddcb3193d"
+      "bytes": 10425,
+      "sha256": "7ba52a2724e5839f392d76f1646df60701c5ae99d173985092b1cc2b06f028ac"
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1836,6 +1836,97 @@
     "scripts/review_tog_cross_event.py": {
       "bytes": 17467,
       "sha256": "3f2643579db40e1cca2277bf05468d7b22f5f397a618b9a09ad1435f8c9007a4"
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/PROTOCOL.md": {
+      "bytes": 1034,
+      "sha256": "921245f191da064222304f823d38b45bebe379090251bacb0fa1cdb7a085818b"
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/README.md": {
+      "bytes": 5747,
+      "sha256": "af55d7aa1e5188301ed3d97b7ec48aad6d6505b167910cf07b239da597bf6f2d"
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/alternate_sources_frozen.jsonl": {
+      "bytes": 1467,
+      "sha256": "f975f096359600c456c52a0fb39e60192863331d78af25b9ad577fe709fdb8f6",
+      "rows": 8
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/capture_audit.jsonl": {
+      "bytes": 95895,
+      "sha256": "c910fbbc41de8080210eccbb73a595f1bfcc0ad26db90cabac6323fdeb5af742",
+      "rows": 70
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/capture_results.json": {
+      "bytes": 971,
+      "sha256": "82b32d869848f30f16b12fda2ef6bce3e8d4df4b2940881ac88e9dc1e5aa8836"
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/freeze.json": {
+      "bytes": 592,
+      "sha256": "5982452a6fdbc87f2a50949f4584b50a868842ddf098cf4698cc7fef6c8230e0"
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/fresh_pairs_frozen.jsonl": {
+      "bytes": 20877,
+      "sha256": "32ab7e3e1199aacf808b8586509d80e40eb23e3e1cf601a9be357c0f501628fe",
+      "rows": 114
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/fresh_rounds_frozen.jsonl": {
+      "bytes": 69375,
+      "sha256": "5f2303c9c84488f973a6ec867995d759f1ef83d578aa2568ee3d080e79c72eef",
+      "rows": 214
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/fresh_survived_frozen.jsonl": {
+      "bytes": 106009,
+      "sha256": "c875b154ed2c12f29984c22e66b23a43e6dac31c1e3ff39a830d897140e07820",
+      "rows": 743
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/observed_pairs.jsonl": {
+      "bytes": 225,
+      "sha256": "7e73a2ed7926ef0052e5ed7a79f951bc9811eba979ed2ca3da03e0e1837f4f82",
+      "rows": 1
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/pair_alternates.jsonl": {
+      "bytes": 162,
+      "sha256": "bbf4451ac27e4dbb79d3ad505b3b0712a3ebd90c3123c4f6aade278d980d22c2",
+      "rows": 1
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/priority_feed_comparison.jsonl": {
+      "bytes": 13517,
+      "sha256": "e8f486439f12758cc67b888125634f314a874b9b070a1783e585a39717021951",
+      "rows": 10
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/priority_rounds_frozen.jsonl": {
+      "bytes": 4747,
+      "sha256": "a2d6e8f26a9759f3e2d564cc6d48a0f7a5f0b31dd7aa908bb333fe9ada5c1ac4",
+      "rows": 10
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/sequences.jsonl": {
+      "bytes": 36893,
+      "sha256": "8d2fe0035241a90aae0510243a2911ce5f746ff7cce57412e309f94ed81362ee",
+      "rows": 8
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/singapore_pairs_frozen.jsonl": {
+      "bytes": 4140,
+      "sha256": "ce1da34b0df4ce384707a801ff7c5fb3c2d22b0b9039915a6e8a5f2d2f21583c",
+      "rows": 19
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/singapore_rounds_frozen.jsonl": {
+      "bytes": 31226,
+      "sha256": "f98fde2cd90ebc23a6b49931f202a0a4765eac1ac76456d532d7d14d14c8f0f6",
+      "rows": 60
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/singapore_source_index.jsonl": {
+      "bytes": 1721,
+      "sha256": "fb1f8fe6c9c8fb30d69f6450db6573e08f902ffe946c12a4e64d81c29d7c5fba",
+      "rows": 8
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/singapore_survived_frozen.jsonl": {
+      "bytes": 29784,
+      "sha256": "8f8a7c55a4d601a6ffca25d855e41c62fd5094cb167daa31df13839c8cd2dea5",
+      "rows": 197
+    },
+    "experiments/tog_cross_event_alt_2026-12-12/source_availability.jsonl": {
+      "bytes": 1244,
+      "sha256": "f4e0bc1522bc59756ce8c973eb2e1d48209fb2d45d916956b1743da35aededec",
+      "rows": 8
     }
   }
 }
