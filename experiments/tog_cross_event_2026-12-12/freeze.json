@@ -1,0 +1,9 @@
+{
+  "frozen_moscow_date": "2026-12-12",
+  "sha256": {
+    "rounds_frozen.jsonl": "eeb3b9bc8ed7d317ad2e91401c9a7074f06ec47c32e54b1d234ead43b7388e58",
+    "sources_frozen.jsonl": "4e0cc5c6664c0af74d7717ff9cd0218fa6811bc69fe29a9e111cf16940a131f2",
+    "donk_pairs_frozen.jsonl": "2af1806dd43057c6a1074feba9000827b042cad3db885c98fb69bed50837a97d",
+    "PROTOCOL.md": "f16b65129e2472c502f7d47ad70684134b088eb6748c473ffe8d12b5e6b03038"
+  }
+}

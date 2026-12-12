@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12b",
+  "version": "2026-12-12c",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -1771,6 +1771,29 @@
     "scripts/external_tog_multi_player.py": {
       "sha256": "1be21b5ab1a8bd815c763b2672e897b63a9e78688f239dabcd9a55581d593578",
       "bytes": 2078
+    },
+    "experiments/tog_cross_event_2026-12-12/sources_frozen.jsonl": {
+      "sha256": "4e0cc5c6664c0af74d7717ff9cd0218fa6811bc69fe29a9e111cf16940a131f2",
+      "bytes": 4459,
+      "rows": 31
+    },
+    "experiments/tog_cross_event_2026-12-12/rounds_frozen.jsonl": {
+      "sha256": "eeb3b9bc8ed7d317ad2e91401c9a7074f06ec47c32e54b1d234ead43b7388e58",
+      "bytes": 289236,
+      "rows": 655
+    },
+    "experiments/tog_cross_event_2026-12-12/donk_pairs_frozen.jsonl": {
+      "sha256": "2af1806dd43057c6a1074feba9000827b042cad3db885c98fb69bed50837a97d",
+      "bytes": 2931,
+      "rows": 40
+    },
+    "experiments/tog_cross_event_2026-12-12/freeze.json": {
+      "sha256": "68b38d22e91b5c87613a8b7b6ca8ff0638372fe4978c35b2a978137616036a5d",
+      "bytes": 436
+    },
+    "experiments/tog_cross_event_2026-12-12/PROTOCOL.md": {
+      "sha256": "f16b65129e2472c502f7d47ad70684134b088eb6748c473ffe8d12b5e6b03038",
+      "bytes": 2439
     }
   }
 }
