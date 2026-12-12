@@ -1,0 +1,38 @@
+{
+  "frozen_donk_losses": 41,
+  "frozen_donk_win_candidates": 120,
+  "reviewed_donk_loss_windows": 41,
+  "actual_donk_win_windows_audited": 22,
+  "audit_rounds": 65,
+  "attempts": 125,
+  "sequences": 23,
+  "players": 14,
+  "unique_rounds": 23,
+  "producers": 5,
+  "series": 13,
+  "events": 10,
+  "prior_donk_sequences": 4,
+  "near_frames": 230,
+  "saved_crops": 1179,
+  "numeric_sequences": 21,
+  "banner_sequences": 2,
+  "events_per_window": {
+    "0.4": 22,
+    "0.9": 18,
+    "1.5": 13,
+    "2.0": 12,
+    "3.0": 9
+  },
+  "controls_per_window": {
+    "0.4": 17,
+    "0.9": 14,
+    "1.5": 10,
+    "2.0": 8,
+    "3.0": 5
+  },
+  "found_pairs": 1,
+  "new_pairs": 0,
+  "independent_review_packets_completed": 0,
+  "individual_review_tasks": 151,
+  "validation": "waiting_for_independent_labels_and_new_pairs"
+}
