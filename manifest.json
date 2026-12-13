@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13d",
+  "version": "2026-12-14",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "bytes": 11191,
-      "sha256": "0182c4183d261c54ee68c265613aeda0c29ed2c6504427c21bf60df07477d666"
+      "bytes": 11423,
+      "sha256": "8b18ea82f9850242f7b03e9d1b8635c3ea0c33c9672f06895b2755de2e809ebb"
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -2044,6 +2044,135 @@
     "experiments/camera_visibility_2026-12-13/README.md": {
       "bytes": 3545,
       "sha256": "26d23d0c27823cd6a87ec15bc5197964b51aad7a899869b1abeb9be487cc4ff2"
+    },
+    "experiments/camera_transfer_2026-12-14/search_frag.csv": {
+      "bytes": 39545,
+      "sha256": "95723f247827f78237f46105995d8bafc4b51cfdf9c44eb7ec0dcaf15169cf81",
+      "rows": 198
+    },
+    "experiments/camera_transfer_2026-12-14/vision_frames.csv": {
+      "bytes": 33103,
+      "sha256": "52e38f6f48d31ff3f9e9b052449040c931170fd580e0c3eb22d04ddf367d0853",
+      "rows": 445
+    },
+    "experiments/camera_transfer_2026-12-14/vision_boxes.csv": {
+      "bytes": 128738,
+      "sha256": "9f5ba24fc7603056480db7ea1345af0f9277a297da9193b17dbc43c835abe67b",
+      "rows": 4450
+    },
+    "experiments/camera_transfer_2026-12-14/transfer_bounds.csv": {
+      "bytes": 1562,
+      "sha256": "dc5a82be2f6d9c82c5c3209088b43cc4a4d3461298a49c579726eee5aba26d37",
+      "rows": 8
+    },
+    "experiments/camera_transfer_2026-12-14/transfer_omissions.csv": {
+      "bytes": 4490,
+      "sha256": "8cf33b79ad62dfb8078662c028d11253b09a7f49ee89296b8ab21d2d914fd89f",
+      "rows": 112
+    },
+    "experiments/camera_transfer_2026-12-14/frag_candidates.csv": {
+      "bytes": 31311,
+      "sha256": "8b162dd1022a1c8b84a12e5ba7a0d86fb9c6beef9fe5469a6e5a67976907f1e0",
+      "rows": 228
+    },
+    "experiments/camera_transfer_2026-12-14/frag_eligible.csv": {
+      "bytes": 14453,
+      "sha256": "f132575a26f4dbe1e3fb65000f33aedc6d56a137f762696e575f15d78038d42a",
+      "rows": 228
+    },
+    "experiments/camera_transfer_2026-12-14/frag_digits.csv": {
+      "bytes": 610783,
+      "sha256": "2423424e71cd033b7961d9f00f8d44229daa332b3bebb214730df0a4bb8d4b7b",
+      "rows": 1930
+    },
+    "experiments/camera_transfer_2026-12-14/frag_sequence.csv": {
+      "bytes": 361219,
+      "sha256": "909f889909a540e146aea901fd70a306cfbefb69f550dde8f115db696fc80264",
+      "rows": 1930
+    },
+    "experiments/camera_transfer_2026-12-14/frag_tiles.csv": {
+      "bytes": 41713,
+      "sha256": "e9736dbd01c853ac79301e0ccc1d0ae4d901eb010fa08be1c8be5f007e4b75ed",
+      "rows": 1370
+    },
+    "experiments/camera_transfer_2026-12-14/frag_repeated.csv": {
+      "bytes": 256269,
+      "sha256": "6ec5da09301cb2e83a8dda8d84409133d91e4131cff80c8dcb33937694a6a01b",
+      "rows": 13700
+    },
+    "experiments/camera_transfer_2026-12-14/frag_predictions.csv": {
+      "bytes": 167845,
+      "sha256": "155889c24b09aee1e0097247ca916932c079137ef0831bc44607173b4676d368",
+      "rows": 1507
+    },
+    "experiments/camera_transfer_2026-12-14/frag_summary.csv": {
+      "bytes": 8785,
+      "sha256": "6df712ddb2aa02033302a086d55698467872f296c2bd6d6133872e588027e183",
+      "rows": 77
+    },
+    "experiments/camera_transfer_2026-12-14/frag_coverage.csv": {
+      "bytes": 242,
+      "sha256": "c11b3711e5ec78c73197cd6ed9cbe148ce9a7b2a62c490de958e639bc7055959",
+      "rows": 11
+    },
+    "experiments/camera_transfer_2026-12-14/frag_stability.csv": {
+      "bytes": 1261,
+      "sha256": "75f4b7f04fcea430755f2d29a570397df1f4d6c11bb088f12b7d65217bee6400",
+      "rows": 30
+    },
+    "experiments/camera_transfer_2026-12-14/vision_summary.csv": {
+      "bytes": 5111,
+      "sha256": "399ad47400e95115339c43d4b2a8bce64aab4780c505061b5d1877253b83822b",
+      "rows": 57
+    },
+    "experiments/camera_transfer_2026-12-14/vision_predictions.csv": {
+      "bytes": 1438106,
+      "sha256": "f5b7e92df362fb96f1081a98e302eb734b553549401d058c7e7a7be6aca4b729",
+      "rows": 8455
+    },
+    "experiments/camera_transfer_2026-12-14/vision_endings.csv": {
+      "bytes": 20593,
+      "sha256": "a4fec8a20e801ffe39090d20e465aacdb2d3cf6d5a9aa6167819217a8db6378c",
+      "rows": 209
+    },
+    "experiments/camera_transfer_2026-12-14/vision_series.csv": {
+      "bytes": 17025,
+      "sha256": "e3620cf04e5ddde84882251873f15e2f9dc1f386c24b30908adf0a9aadb37c81",
+      "rows": 190
+    },
+    "experiments/camera_transfer_2026-12-14/vision_regularization.csv": {
+      "bytes": 5506,
+      "sha256": "fd1d489014e77602ea6bf377fdcbc0fec1495919996e7fb7ec8d7bf7a9a666bd",
+      "rows": 90
+    },
+    "experiments/camera_transfer_2026-12-14/vision_scrambled.csv": {
+      "bytes": 622,
+      "sha256": "fce6b1702ed20322135b642abde74434ee4e960c302d540db24ba1e5de1ae851",
+      "rows": 12
+    },
+    "experiments/camera_transfer_2026-12-14/vision_scrambled_predictions.csv": {
+      "bytes": 108261,
+      "sha256": "3711904da7db3cd99aa604f180052aa7c480d60a7751ba25cfbdb8d18982c413",
+      "rows": 1008
+    },
+    "experiments/camera_transfer_2026-12-14/vision_focal_events.csv": {
+      "bytes": 10128,
+      "sha256": "3d7ffa60880916d594821d7a4ec15354e024409c9868dd0fe34422ab68e33d5d",
+      "rows": 308
+    },
+    "experiments/camera_transfer_2026-12-14/vision_focal_summary.csv": {
+      "bytes": 960,
+      "sha256": "be0bf2dfc0997c9b73f6b409bf5b864d8fd94fb150b3a094777c2c3059b18bb5",
+      "rows": 14
+    },
+    "experiments/camera_transfer_2026-12-14/vision_focal_projections.csv": {
+      "bytes": 26529,
+      "sha256": "c7fc7def80db3817dad9219b4690df6d35a703ed5ae93e2dd6b3bc858f10324f",
+      "rows": 441
+    },
+    "experiments/camera_transfer_2026-12-14/README.md": {
+      "bytes": 5686,
+      "sha256": "f6e454d655982ce739b83a7458d3f1532e91c59fd385e2ecd141a44ffd40def8"
     }
   }
 }
