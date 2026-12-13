@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-12e",
+  "version": "2026-12-13a",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "bytes": 10425,
-      "sha256": "7ba52a2724e5839f392d76f1646df60701c5ae99d173985092b1cc2b06f028ac"
+      "bytes": 10627,
+      "sha256": "45f311ed6c71221756e7e3294ef8b6f0fd8cf3114bd2ebcdcd4df192ec46e91d"
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1927,6 +1927,35 @@
       "bytes": 1244,
       "sha256": "f4e0bc1522bc59756ce8c973eb2e1d48209fb2d45d916956b1743da35aededec",
       "rows": 8
+    },
+    "experiments/camera_index_2026-12-13/corrections.csv": {
+      "bytes": 316,
+      "sha256": "8e39ccfe1209ce8c624cd3b5f437834cd2f51a7f42112f8f131d6b595332d1aa",
+      "rows": 7
+    },
+    "experiments/camera_index_2026-12-13/transfer_frozen.csv": {
+      "bytes": 7613,
+      "sha256": "cdd185afb1d48c0b791e1efd2be3b8d82b3cc4d63f3b281bc7a935083dd20cac",
+      "rows": 92
+    },
+    "experiments/camera_index_2026-12-13/transfer.csv": {
+      "bytes": 7532,
+      "sha256": "a198aaba769597bc958a71a3e4d7940e748ed10fce410fc039ff9a8d4a588a77",
+      "rows": 92
+    },
+    "experiments/camera_index_2026-12-13/validation_frames.csv": {
+      "bytes": 78826,
+      "sha256": "582e518df297859fc0ff45506ef0ac55ccde3c3f2e5275c4ba55a4a23c4ad97b",
+      "rows": 916
+    },
+    "experiments/camera_index_2026-12-13/transfer_tiles.csv": {
+      "bytes": 54199,
+      "sha256": "115b96dac5bb26cae2d3b9dc1b7718d03b6349ccaa90f7fdedbc58d6ce51b0c7",
+      "rows": 650
+    },
+    "experiments/camera_index_2026-12-13/README.md": {
+      "bytes": 2398,
+      "sha256": "ac61b7b599ef8059123f112faf70da20a70fe2f00d771cafbcb1e01a2cc40222"
     }
   }
 }

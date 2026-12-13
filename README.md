@@ -1,5 +1,7 @@
 # donk CS2 facial-action observations
 
+[新增两场同屏相机索引和历史回合更正](experiments/camera_index_2026-12-13/README.md)收录 92 个回合的边界筛查结果、通过回合的小窗数值和七条 Demo 差量更正。
+
 [独立转播复查与 G2 新配对](experiments/tog_cross_event_alt_2026-12-12/README.md)收录三个备用转播的同源核验、G2 Mirage 双存活输赢配对及新加坡 Major 的延后计分边界。
 
 [跨赛事真人小窗与独立评阅](experiments/tog_cross_event_2026-12-12/README.md)收录 23 个回合、14 名选手、10 项赛事的近端帧及等时长对照。含 3 个新发现的 donk 存活输分回合，独立双人评阅待回收。
