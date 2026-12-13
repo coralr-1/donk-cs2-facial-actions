@@ -1,0 +1,78 @@
+key,source,video_id,fraction,origin,pts,sha256,channel,status
+L00_0,EWC 2025 final,0KXWINERkwc,0.21,initial,1797.400855,0d9c1093dd2dc1fd5f0b80ff80c0442c71bd29592989b656b4d9e2a6b8f6a86f,EWC Extra,two_banks
+L00_1,EWC 2025 final,0KXWINERkwc,0.53,initial,4536.279031,c7252392207dd5b6aaeeef2db2423c71a1d49155b9afd60107f441e7a5e15060,EWC Extra,layout_not_observed
+L00_2,EWC 2025 final,0KXWINERkwc,0.78,initial,6676.029177,12bc2307ee1e410b35c9377ffd58d6220642ad9a036a49aefa8d83e6245cee1a,EWC Extra,two_banks
+L01_0,EWC 2025 semifinal,hQLYsPTPWJg,0.21,initial,1692.397994,cf5cdb397bf86d87d7ebe89245ed656e48cfedf97d64dd3fcc163e47a785406c,EWC Extra,layout_not_observed
+L01_1,EWC 2025 semifinal,hQLYsPTPWJg,0.53,initial,4271.277399,91b7ed64f43ef7eab1c5ac46a88f5b506a61df11374b8e00fb3d316e299a8923,EWC Extra,two_banks
+L01_2,EWC 2025 semifinal,hQLYsPTPWJg,0.78,initial,6286.035318,25a84a4ce66b9f5665253a2b072f819747bbee159892eb31583fe149e4ac7a87,EWC Extra,layout_not_observed
+L02_0,EWC 2024,DisD2sL_CQY,0.21,initial,6953.313033,6f942ab722bef2b32e87ff43804b2490513ab0caaed412d5f0e90a7606089613,Esports World Cup,layout_not_observed
+L02_1,EWC 2024,DisD2sL_CQY,0.53,initial,17548.8313,6b436b9b6ee1e222c497d54507aaebc243e1f153b765e6ea8a31555124544f6d,Esports World Cup,layout_not_observed
+L02_2,EWC 2024,DisD2sL_CQY,0.78,initial,25826.584117,16eed32d4a5d223831b70f7b646a25d87c80374aaafa07baca0f52acac02d2d0,Esports World Cup,layout_not_observed
+L03_0,BetBoom Dacha Belgrade 2024,dOaZ4mjJmG4,0.21,initial,2992.5,ee0bc91611afe0dcb261d660f948f434cc17e8cd213e3765686c199400fadc4e,FISS CS2 EN,layout_not_observed
+L03_1,BetBoom Dacha Belgrade 2024,dOaZ4mjJmG4,0.53,initial,7552.5,0e30f29f6e9b574f5ff4d0f231f95deb06c221365ae5b106d782760b70e0d978,FISS CS2 EN,layout_not_observed
+L03_2,BetBoom Dacha Belgrade 2024,dOaZ4mjJmG4,0.78,initial,11115.0,cdcb51ab6a7830490a57bd87913e5f42f257763696cb095a24fdbda696b0fc91,FISS CS2 EN,layout_not_observed
+L04_0,FISSURE Playground 2,l4i-uIIEOrU,0.21,initial,,,,metadata_unavailable
+L04_1,FISSURE Playground 2,l4i-uIIEOrU,0.53,initial,,,,metadata_unavailable
+L04_2,FISSURE Playground 2,l4i-uIIEOrU,0.78,initial,,,,metadata_unavailable
+L05_0,FISSURE Playground 3,XBEMMaqv71M,0.21,initial,6880.233333,e7fd6c7987045aa99e9808f86a8dc62b6bc216e7af3d3714c4a09fc9b0716ddf,BETBOOM ESPORTS,layout_not_observed
+L05_1,FISSURE Playground 3,XBEMMaqv71M,0.53,initial,17364.4,65e59c038b873385654ae9206896b7ca2cdff97a783d3ed04e4b36c2a7c11d43,BETBOOM ESPORTS,layout_not_observed
+L05_2,FISSURE Playground 3,XBEMMaqv71M,0.78,initial,25555.15,cf7b188af1e59b2f8618ae2ef5b625b4f775acf1b2c69657734c003c669ec74e,BETBOOM ESPORTS,layout_not_observed
+L05_3,FISSURE Playground 3,XBEMMaqv71M,0.34,followup,11139.433333,e8064fde966f5e54dc1b2a0e414faa1a19e6978675070350fda913b0063cd3e5,BETBOOM ESPORTS,layout_not_observed
+L05_4,FISSURE Playground 3,XBEMMaqv71M,0.69,followup,22606.483333,4e21e1109ea6814b9e474d99812a82aea592cd4c6bc80ab0f6e7b0bf4a8eac23,BETBOOM ESPORTS,layout_not_observed
+L06_0,Nomadic Masters Spring 2025,7zsIYHh9qIA,0.21,initial,8185.183333,8b41a9bf5ae84f88ba47940775b87c1f760031ab49438a1ab9a8bdd885797135,MESA TV,layout_not_observed
+L06_1,Nomadic Masters Spring 2025,7zsIYHh9qIA,0.53,initial,20657.816667,e42102542a636b97bf26fa812bfa3e1d2d69690c9e1d055341c9246cf95fa8d8,MESA TV,layout_not_observed
+L06_2,Nomadic Masters Spring 2025,7zsIYHh9qIA,0.78,initial,30402.066667,a37f68e4252d32863b34ef13d0dfe45f6350eb09d204daea8fd273a2c7ea314a,MESA TV,layout_not_observed
+L06_3,Nomadic Masters Spring 2025,7zsIYHh9qIA,0.34,followup,,,,decode_unavailable
+L06_4,Nomadic Masters Spring 2025,7zsIYHh9qIA,0.69,followup,,,,decode_unavailable
+L07_0,MPS Summer 2026,tiLxHWBcwj8,0.21,initial,4051.333333,fedf98ad8a40e065be856101996890d1e8529fad3fed2ad0b6e5e56df00f1bc1,MESA TV,layout_not_observed
+L07_1,MPS Summer 2026,tiLxHWBcwj8,0.53,initial,10224.766667,a4474d080bfc324c633f00aa739d0e0c58afbb4d58a1dc7740cf407afbc49d53,MESA TV,layout_not_observed
+L07_2,MPS Summer 2026,tiLxHWBcwj8,0.78,initial,15047.766667,3adbf70f6803053eb74db183ba263bb25cc66d18c4b30423de439d0c8b708663,MESA TV,layout_not_observed
+L08_0,IESF European Championship,kkG_I3Wv1j8,0.21,initial,5149.833333,d58008d9d941829ee922d444085f2c4247a00e8076d8d529e0aae28d5a2e4cab,IESF - International Esports Federation,layout_not_observed
+L08_1,IESF European Championship,kkG_I3Wv1j8,0.53,initial,12997.2,cd98f5bed258283cb5be29c4cfe1207018f6fbbfce16445e646aae4ef19489a1,IESF - International Esports Federation,layout_not_observed
+L08_2,IESF European Championship,kkG_I3Wv1j8,0.78,initial,19127.95,f19f8a38f058d10e896891ec5bc77b6b00b149205416a24b7f52ee27031210ce,IESF - International Esports Federation,layout_not_observed
+L09_0,YaLLa Compass 2024,mA8wMKEehLY,0.21,initial,2496.483333,72e3c1e2fcd590f917abe0b50845818b34b78417e5d2fef410893ff70dc61eec,Meta,layout_not_observed
+L09_1,YaLLa Compass 2024,mA8wMKEehLY,0.53,initial,6300.65,a99a7c807636463593daeac10f1ea8138c9fb8db878119eea60cec6b7e7332e8,Meta,layout_not_observed
+L09_2,YaLLa Compass 2024,mA8wMKEehLY,0.78,initial,9272.65,85bf98b6b80fc5916ec9e6e12985a50bb86bda967781a1481777a85ec5368ac6,Meta,layout_not_observed
+L10_0,CS Asia Championships 2026,oZa9vImgqYs,0.21,initial,719.67736,b6b45fa046bca9bb5a6abf79feeae3db98b4d6cdc4fcccc34799a7b2c61279ba,PGL VOD's,layout_not_observed
+L10_1,CS Asia Championships 2026,oZa9vImgqYs,0.53,initial,1816.319033,66f54af0bbe6f2bda28b4e414dca1aebe6e07bff85cb03aff397321887c8d77f,PGL VOD's,layout_not_observed
+L10_2,CS Asia Championships 2026,oZa9vImgqYs,0.78,initial,2673.068252,c8384eb2e9494c96831f353f39988d95ccd6b43ac5a6c392454d14626b50f82d,PGL VOD's,layout_not_observed
+L11_0,Thunderpick 2025,S_KLX1NcSuw,0.21,initial,7531.866667,fbf6208e78e9173b4980edf6fa3444be801a06cbff3812837dd92b59553cd488,Paragon CS2 Highlights KZ,layout_not_observed
+L11_1,Thunderpick 2025,S_KLX1NcSuw,0.53,initial,19008.983333,825a2c9bdfa5edfe40a70c85ae24f84f34399bc48ee6a0b21472c1608693e46d,Paragon CS2 Highlights KZ,layout_not_observed
+L11_2,Thunderpick 2025,S_KLX1NcSuw,0.78,initial,27975.483333,deb448882560e3b8eb5197003d11e7087816a3028f90b60e4618e64b946e8869,Paragon CS2 Highlights KZ,layout_not_observed
+L12_0,StarSeries Fall 2026,edHKRIU5BUU,0.21,initial,1008.217065,a72d171615e84999141a454b2acd16e602819e35df9a38ced77480a484ece26f,StarLadder CS2,layout_not_observed
+L12_1,StarSeries Fall 2026,edHKRIU5BUU,0.53,initial,2544.539844,2841339da343d3f12413489ecf6e8361b9ef78815935fe7dd889d4dd8f99769c,StarLadder CS2,layout_not_observed
+L12_2,StarSeries Fall 2026,edHKRIU5BUU,0.78,initial,3744.784679,ca86dc154165ef6a8806e39a40f03fa410bb070f1da7297ca34124e21c7a20c7,StarLadder CS2,layout_not_observed
+L13_0,ESL Pro League 24,LcMDVOtgvdk,0.21,initial,8462.583333,beec89325f2d3e319fb2d8ac7d334b3d82c2ac848aaf6bce3eb60071f8a8e17f,ESL Counter-Strike,layout_not_observed
+L13_1,ESL Pro League 24,LcMDVOtgvdk,0.53,initial,21357.95,52711153dcebb6d8ca105073f152c04c552c8246f6f4922785d1c28e12c6d606,ESL Counter-Strike,layout_not_observed
+L13_2,ESL Pro League 24,LcMDVOtgvdk,0.78,initial,31432.45,52b4bfad842cb73bfcbb0ed2027b70bbe44f2f047a5ad08fdb6eafa5e8317f19,ESL Counter-Strike,layout_not_observed
+L13_3,ESL Pro League 24,LcMDVOtgvdk,0.34,followup,13701.333333,885222219ce1e0d9bc7a3616ca6d98d36f8902413a35e58bf5a89b87f58ac721,ESL Counter-Strike,layout_not_observed
+L13_4,ESL Pro League 24,LcMDVOtgvdk,0.69,followup,27805.633333,d70d94eed0cb96979c7183eafdbfd69c62b3f80dfdb9e9d913aad1c2dfb0606c,ESL Counter-Strike,layout_not_observed
+L14_0,BLAST Bounty Summer 2026,5XRoifLuVvQ,0.21,initial,4269.1,416bffe8f1d392aedb9e3dc6a347828d15d4137b71e11c8c0aaf428ce8042fec,BLAST Premier,layout_not_observed
+L14_1,BLAST Bounty Summer 2026,5XRoifLuVvQ,0.53,initial,10774.383333,1d7dc6e173af18a1a5bd42d636cee1e543d5df4e49fd0746aa471589fe2b840d,BLAST Premier,layout_not_observed
+L14_2,BLAST Bounty Summer 2026,5XRoifLuVvQ,0.78,initial,15856.633333,0ab2048dd52040f71d2da599b6116ac5e506138251f811e0c2a93cd2c60a0150,BLAST Premier,layout_not_observed
+L15_0,CS Asia Championships 2025,-94NuZ7Y5z4,0.21,initial,4101.514083,0f0a0f10c63f5a50b88831622d817314bca592acbc88ff04eee9dde90f2249da,Focus Fire,layout_not_observed
+L15_1,CS Asia Championships 2025,-94NuZ7Y5z4,0.53,initial,10351.4411,3c85d36755f3cd2794e2181f6601760b84121d12c99dc5edd1b04bb4c6f0fc83,Focus Fire,layout_not_observed
+L15_2,CS Asia Championships 2025,-94NuZ7Y5z4,0.78,initial,15234.200868,7f9a7b88846364d27b28a950b3b6522daeff75baa9b4718e7795e7e780d211ac,Focus Fire,layout_not_observed
+L16_0,Thunderpick 2026,ZExvPvaJg7I,0.21,initial,8284.509567,d242c778b2a4bee52348c9716bd329e7af9652def5a652e0d0a03aa53bf6c6a4,Thunderpick,layout_not_observed
+L16_1,Thunderpick 2026,ZExvPvaJg7I,0.53,initial,20908.525108,1e7865596d18fe57b0304e0888b359c02711e897791cb898b58198f15f7ad33b,Thunderpick,layout_not_observed
+L16_2,Thunderpick 2026,ZExvPvaJg7I,0.78,initial,30771.006933,7f266873bea41e9d6a5a17883ff717f705fe8826ff7791dc63eeab028f1f1e2b,Thunderpick,layout_not_observed
+L17_0,IEM Beijing 2026,-dUpUx4AGns,0.21,initial,,,,decode_unavailable
+L17_1,IEM Beijing 2026,-dUpUx4AGns,0.53,initial,3855.7519,9b50378b460b0565c5e05d235f8effd115c2ae4a5d77b1e523de59a9b6dae95b,ESL Archives,layout_not_observed
+L17_2,IEM Beijing 2026,-dUpUx4AGns,0.78,initial,5674.502167,71932f2f5d29c7e4e4595e6af18885754e33e526004d55ec324b1b234072a338,ESL Archives,layout_not_observed
+L17_3,IEM Beijing 2026,-dUpUx4AGns,0.34,followup,2473.504367,7ea76b9c8e9d9e8a2e4ae607deeaac4129e5bb839d9285b3f14a64a938849202,ESL Archives,layout_not_observed
+L17_4,IEM Beijing 2026,-dUpUx4AGns,0.69,followup,5019.76475,0ac9b003941753761f5fd02edb47ce3f5c484079d872703c16f81aab8e6ffc94,ESL Archives,layout_not_observed
+L18_0,PGL Singapore 2026,cCP74Fpo9Qg,0.21,initial,1626.459793,36900b1680773fe4a1399bbc3a979a8b595dc076d1061623541408692d1e156a,PGL VOD's,layout_not_observed
+L18_1,PGL Singapore 2026,cCP74Fpo9Qg,0.53,initial,4104.871538,c3a078f5186a8f3a831c614af1f0bf4ffef97894f647d91d9fdf26c390aeefdf,PGL VOD's,layout_not_observed
+L18_2,PGL Singapore 2026,cCP74Fpo9Qg,0.78,initial,6041.107774,3b3fa8a3f3ab0672a2e6e0800c1ce00b60d01039bfa1f574d6b3352b9c3f5b1f,PGL VOD's,layout_not_observed
+L19_0,DraculaN Season 7 highlights,sF4Hl_fAe0M,0.21,initial,581.1,0622dd73ad47a6a354a407e6ebf9842d8703acf043503b8e6943cf3c70f330ba,CS2 by Ra,layout_not_observed
+L19_1,DraculaN Season 7 highlights,sF4Hl_fAe0M,0.53,initial,1466.516667,975d7be8f4159447aa90448c56ec9b1ad2c0fd618b441ca157ff89857a833c96,CS2 by Ra,layout_not_observed
+L19_2,DraculaN Season 7 highlights,sF4Hl_fAe0M,0.78,initial,2158.266667,5433b5fdf65693bba53fbd7a7556d47f433b27e5fa534d5dd5d71453e80d69bb,CS2 by Ra,layout_not_observed
+L20_0,Copenhagen Gaming Week 2026 highlights,BQ99NOxSaAM,0.21,initial,418.333333,ce27c0204288b8302035a2ab57fd2ca8cb98b295405ea981f0113df2244057fa,ZumZik,layout_not_observed
+L20_1,Copenhagen Gaming Week 2026 highlights,BQ99NOxSaAM,0.53,initial,1055.766667,a9872c7184b4c1881582cafa1e8476603d16f7d0339fd5b936bbd26e87772a51,ZumZik,layout_not_observed
+L20_2,Copenhagen Gaming Week 2026 highlights,BQ99NOxSaAM,0.78,initial,1553.766667,67e78097468c452e698e6d36cf9996adb9644204c2439a389d9b7e8a50c76b88,ZumZik,layout_not_observed
+L21_0,Skyesports Championship 2024 highlights,kj1tjFvklWY,0.21,initial,327.4,55df59c3cf6c92af3d68cddb3baadfb488a156723c6eb2c83aa2fa96902b4679,ReplaysCS2,layout_not_observed
+L21_1,Skyesports Championship 2024 highlights,kj1tjFvklWY,0.53,initial,826.3,6049a1188eef73cd1c4a91f71ad6ceddfc7232798771f97cddaf25a7202b852b,ReplaysCS2,layout_not_observed
+L21_2,Skyesports Championship 2024 highlights,kj1tjFvklWY,0.78,initial,1216.033333,247a38e5f401ae553039134fe448f419a80824aba0c835e29d62242b119b0519,ReplaysCS2,layout_not_observed
+L22_0,FISSURE Playground 2,LJ658QL1Kio,0.21,initial,5512.083333,0faf7827e3373c134e594beb5c1ff2f8be268f2e113be4216f29869fed289974,FISSURE CS2,layout_not_observed
+L22_1,FISSURE Playground 2,LJ658QL1Kio,0.53,initial,13911.45,320c6ecd997a52a64ed306a8abfb7240db8079429630f6d20d9fd82c868bf44d,FISSURE CS2,layout_not_observed
+L22_2,FISSURE Playground 2,LJ658QL1Kio,0.78,initial,20473.45,6de293656e76662ba3dd57f08f21eb4c88294b6614fe7c9bf3c16cf675e7bb7a,FISSURE CS2,layout_not_observed

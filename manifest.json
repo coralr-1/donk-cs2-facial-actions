@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13b",
+  "version": "2026-12-13c",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "bytes": 10798,
-      "sha256": "b7f5e56a93b2cae7a623c98173c47037a1b9ea040e574d91627861f9e3f2cc90"
+      "bytes": 10976,
+      "sha256": "d52bcf13ef16ba8c7a5734878887442ad5959fdf2cc123534d792eba7c2c0423"
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -1976,6 +1976,45 @@
       "bytes": 15167,
       "sha256": "d415f3e85801699ef16cce2ce352271a7ea05c71ee2354ece388526228418dcc",
       "rows": 870
+    },
+    "experiments/camera_edition_2026-12-13/search_log.csv": {
+      "bytes": 12091,
+      "sha256": "e0ac30ba9246dbd27826575d89132c4e9b34535a1824eb70f08d21c00203875c",
+      "rows": 77
+    },
+    "experiments/camera_edition_2026-12-13/edition_frozen.csv": {
+      "bytes": 11279,
+      "sha256": "81e5f0317e6559ab56c53cbd68f03aabc8d3b28a6b18b7a2f7c75a9d8fe29547",
+      "rows": 126
+    },
+    "experiments/camera_edition_2026-12-13/edition.csv": {
+      "bytes": 10157,
+      "sha256": "073c64df8dd14592fa1cc11dc1e293c30862888dd82bd508ac970fb29b918e2a",
+      "rows": 126
+    },
+    "experiments/camera_edition_2026-12-13/edition_frames.csv": {
+      "bytes": 107138,
+      "sha256": "5e0ad736e23ee1cf092e36d36874e9ed97c3fabc31788b704982bfb145a9ce77",
+      "rows": 1260
+    },
+    "experiments/camera_edition_2026-12-13/edition_ticks.csv": {
+      "bytes": 8872,
+      "sha256": "25f197d3e2fe2026f142495757d550e39d6d7df006b64bbd89c8090afe9751a3",
+      "rows": 859
+    },
+    "experiments/camera_edition_2026-12-13/edition_tiles.csv": {
+      "bytes": 85743,
+      "sha256": "6bd5c469476356cc69bf2b8e475bc7feee1f41935e24d95010626716e8b1a1f7",
+      "rows": 1030
+    },
+    "experiments/camera_edition_2026-12-13/edition_sequence.csv": {
+      "bytes": 287712,
+      "sha256": "ddf126fc27ca7c543a7eef54e0fb42ceb929810923a38e943bac194a5c1ffcf4",
+      "rows": 10300
+    },
+    "experiments/camera_edition_2026-12-13/README.md": {
+      "bytes": 3604,
+      "sha256": "31b1fc1050e888db6b6cec95a0d1c0aae7d30d840a34d4c97f5a225ac9788df9"
     }
   }
 }
