@@ -1,5 +1,7 @@
 # donk CS2 facial-action observations
 
+[补充时间点与 14 项赛事的布局筛查](experiments/camera_index_2026-12-13/README.md)包括额外小窗测量和 375 张抽样画面的定位与布局记录。
+
 [新增两场同屏相机索引和历史回合更正](experiments/camera_index_2026-12-13/README.md)收录 92 个回合的边界筛查结果、通过回合的小窗数值和七条 Demo 差量更正。
 
 [独立转播复查与 G2 新配对](experiments/tog_cross_event_alt_2026-12-12/README.md)收录三个备用转播的同源核验、G2 Mirage 双存活输赢配对及新加坡 Major 的延后计分边界。
