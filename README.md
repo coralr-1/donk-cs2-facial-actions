@@ -1,5 +1,7 @@
 # donk CS2 facial-action observations
 
+[EWC 以外的转播筛查和单选手对照](experiments/camera_visibility_2026-12-13/README.md)收录 58 个视频的筛查记录、78 个历史回合的单人小窗测量和 62 项赛事的 Demo 人数汇总。
+
 [EWC 2025 十人同屏相机与逐帧数据](experiments/camera_edition_2026-12-13/README.md)收录 126 个候选回合、103 个通过回合及 10,300 条连续小窗测量。
 
 [补充时间点与 14 项赛事的布局筛查](experiments/camera_index_2026-12-13/README.md)包括额外小窗测量和 375 张抽样画面的定位与布局记录。

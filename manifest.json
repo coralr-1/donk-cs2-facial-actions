@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13c",
+  "version": "2026-12-13d",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "bytes": 10976,
-      "sha256": "d52bcf13ef16ba8c7a5734878887442ad5959fdf2cc123534d792eba7c2c0423"
+      "bytes": 11191,
+      "sha256": "0182c4183d261c54ee68c265613aeda0c29ed2c6504427c21bf60df07477d666"
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -2015,6 +2015,35 @@
     "experiments/camera_edition_2026-12-13/README.md": {
       "bytes": 3604,
       "sha256": "31b1fc1050e888db6b6cec95a0d1c0aae7d30d840a34d4c97f5a225ac9788df9"
+    },
+    "experiments/camera_visibility_2026-12-13/search_expanded.csv": {
+      "bytes": 33783,
+      "sha256": "ddfbcb392b2af1eaae7ecbb1b95b50d99910d5b9206b6c2367acaf75060ff194",
+      "rows": 174
+    },
+    "experiments/camera_visibility_2026-12-13/external_frozen.csv": {
+      "bytes": 29667,
+      "sha256": "f9314a865b71a68f746958e0d059ab71c241f6455e0fab3ad146ccb08430a251",
+      "rows": 156
+    },
+    "experiments/camera_visibility_2026-12-13/external_layout.csv": {
+      "bytes": 5821,
+      "sha256": "d6dee2d0ad30d2ca793db3138dd774e185a3bf84ddb2c04defc09653b7e89730",
+      "rows": 78
+    },
+    "experiments/camera_visibility_2026-12-13/external_tiles.csv": {
+      "bytes": 7921,
+      "sha256": "131017e9b86b2c8d5969a95f2fb7a96b2cae9581a52b03ff34c8bad10c82e464",
+      "rows": 156
+    },
+    "experiments/camera_visibility_2026-12-13/replay_times.csv": {
+      "bytes": 476923,
+      "sha256": "6aadea5e2a40867052ee04aaed12110ff9662b62612319d40cf12dc70b03e85c",
+      "rows": 10841
+    },
+    "experiments/camera_visibility_2026-12-13/README.md": {
+      "bytes": 3545,
+      "sha256": "26d23d0c27823cd6a87ec15bc5197964b51aad7a899869b1abeb9be487cc4ff2"
     }
   }
 }
