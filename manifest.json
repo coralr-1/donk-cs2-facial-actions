@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-14b",
   "files": {
     ".gitignore": {
       "sha256": "af225f0f180f66f8405c8451c6f54ff656465bcbec14ed49f466535fa1eec8a0",
@@ -10,8 +10,8 @@
       "bytes": 7768
     },
     "README.md": {
-      "bytes": 11423,
-      "sha256": "8b18ea82f9850242f7b03e9d1b8635c3ea0c33c9672f06895b2755de2e809ebb"
+      "bytes": 11622,
+      "sha256": "d41c16d06b7cb927ef3f82ee14e47e7c34a89dabaabd68b165382b360dfa3e2e"
     },
     "data/face_event_pairs.parquet": {
       "sha256": "5206411664ebbce09293ccc42ed3cf4a1bd723851a8c33a8d51773743918c92c",
@@ -2173,6 +2173,124 @@
     "experiments/camera_transfer_2026-12-14/README.md": {
       "bytes": 5686,
       "sha256": "f6e454d655982ce739b83a7458d3f1532e91c59fd385e2ecd141a44ffd40def8"
+    },
+    "experiments/camera_timing_2026-12-14/archive_frozen.csv": {
+      "bytes": 72721,
+      "sha256": "66b941c7caedaa542893d877c4dc296a4efbd091a7fdb76399837a95a3d644a0",
+      "rows": 221
+    },
+    "experiments/camera_timing_2026-12-14/archive_checks.csv": {
+      "bytes": 5134,
+      "sha256": "b976927286be79ba8e2022ca3a5abd385e216c7ef41e1bb5fd209028b624d53d",
+      "rows": 221
+    },
+    "experiments/camera_timing_2026-12-14/archive_clock.csv": {
+      "bytes": 25216,
+      "sha256": "ddf363d135f7bb83816b9491940d4c42dbace06cdf634605964bfe5484192d36",
+      "rows": 221
+    },
+    "experiments/camera_timing_2026-12-14/archive_rounds.csv": {
+      "bytes": 323170,
+      "sha256": "ac3dcb284d74d9d91d8d0b8c3fb951144aad0b1a66c8d698cee8b3fb7958a3a9",
+      "rows": 4478
+    },
+    "experiments/camera_timing_2026-12-14/frag_clock.csv": {
+      "bytes": 533449,
+      "sha256": "c58180047ea42b60125ef6c404c2a4a559d11cf7294e3d5a0ed095504d2fc980",
+      "rows": 4110
+    },
+    "experiments/camera_timing_2026-12-14/frag_replay.csv": {
+      "bytes": 14119,
+      "sha256": "538d8131aa61ccf3c6dfe4a63ed542e2d4d60df4c3908075e6d3f4473901aae8",
+      "rows": 125
+    },
+    "experiments/camera_timing_2026-12-14/replay_sources.csv": {
+      "bytes": 2544,
+      "sha256": "c4e72ad5d38546f5af22efc499c7449ad7e82bf67fd2b59aa8adf573611ab567",
+      "rows": 11
+    },
+    "experiments/camera_timing_2026-12-14/replay_mirror.csv": {
+      "bytes": 1487,
+      "sha256": "296cbf56435cc73644fb7fbb8e3b17a45f01d3c9a4c5cf4de6b7d6fcbe787850",
+      "rows": 6
+    },
+    "experiments/camera_timing_2026-12-14/search_timing.csv": {
+      "bytes": 26594,
+      "sha256": "111613cb03d5831b49cc15f20e07b21b4dbef448e499bf7721934a8545ea548d",
+      "rows": 141
+    },
+    "experiments/camera_timing_2026-12-14/search_follow.csv": {
+      "bytes": 10876,
+      "sha256": "358940db149670c1c664f402405db79ceb44ed7420d2b52671c096737e7b839c",
+      "rows": 54
+    },
+    "experiments/camera_timing_2026-12-14/archive_summary.csv": {
+      "bytes": 3356,
+      "sha256": "c0929c339c074d11eecb7e80236f84f8924d352d216cf8beb8306ea9893e1603",
+      "rows": 25
+    },
+    "experiments/camera_timing_2026-12-14/archive_series.csv": {
+      "bytes": 33485,
+      "sha256": "1bf9129223c76bc41fd155287ef428578ae5078738242f2538757e3fc33e3eb7",
+      "rows": 475
+    },
+    "experiments/camera_timing_2026-12-14/clock_frames.csv": {
+      "bytes": 42645,
+      "sha256": "96261c794e368cabd3b3b5f0c689e76358804dbfb10c5043c3c0c9fbadcb0b08",
+      "rows": 411
+    },
+    "experiments/camera_timing_2026-12-14/clock_summary.csv": {
+      "bytes": 2864,
+      "sha256": "d6b169a6b72b4e564b22baaba78bb5af5684426fef8386261ed2e0f6cc160b69",
+      "rows": 30
+    },
+    "experiments/camera_timing_2026-12-14/frag_replay_rounds.csv": {
+      "bytes": 36259,
+      "sha256": "150726c1b12a35111beae85dd534675f9b030c9ca1711d72a4093fdc50ec3887",
+      "rows": 395
+    },
+    "experiments/camera_timing_2026-12-14/frag_replay_summary.csv": {
+      "bytes": 879,
+      "sha256": "7cfa487e6df1328c21d1eeadfea68c787d4dc5a6f254be5e8d6afb2dd0b315a2",
+      "rows": 10
+    },
+    "experiments/camera_timing_2026-12-14/paired_timing.csv": {
+      "bytes": 11119,
+      "sha256": "ef90539bdb7cabadd3c41d6df42f0f00032e471f45ddfdba3a15b1c024c3476e",
+      "rows": 79
+    },
+    "experiments/camera_timing_2026-12-14/paired_offsets.csv": {
+      "bytes": 3353,
+      "sha256": "0433d2bb7add7ec7f06bb7422dac65e6a94895b939307b3fb2105e4936c30315",
+      "rows": 60
+    },
+    "experiments/camera_timing_2026-12-14/map_offsets.csv": {
+      "bytes": 371,
+      "sha256": "4324bcc67b2ce6aaa102900afa2dcb5afb3a5a910b3fbc1be0085351e7ab8081",
+      "rows": 6
+    },
+    "experiments/camera_timing_2026-12-14/timing_sensitivity.csv": {
+      "bytes": 353,
+      "sha256": "ccce8008dfb6be5e05dc0200baa913a169b7fed86c6d616a6b0fc329d206f4ba",
+      "rows": 5
+    },
+    "experiments/camera_timing_2026-12-14/replay_coverage.csv": {
+      "bytes": 274,
+      "sha256": "95b2983b5bfc1bd41b63c413a7466b8fcf76f234fea3c85e9a8574463a610667",
+      "rows": 11
+    },
+    "experiments/camera_timing_2026-12-14/timing_bounds.csv": {
+      "bytes": 329,
+      "sha256": "58ed11e4e09947679a60efae8f51df2c7e07efec3689ee7bfc8cd2adf11f50e7",
+      "rows": 3
+    },
+    "experiments/camera_timing_2026-12-14/check_counts.py": {
+      "bytes": 1863,
+      "sha256": "1e48d40cbb395e7605b880b26a73850eff1fb3fdb4e4ecc7c86f9cf64a6fab28"
+    },
+    "experiments/camera_timing_2026-12-14/README.md": {
+      "bytes": 7086,
+      "sha256": "2b90395e2fe28bab9c8cfd5fd34301fde470ee6a746e6d0cc4cb029fe01e6020"
     }
   }
 }

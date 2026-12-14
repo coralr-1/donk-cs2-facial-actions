@@ -1,5 +1,7 @@
 # donk CS2 facial-action observations
 
+[半秒回放验证与转播时间对照](experiments/camera_timing_2026-12-14/README.md)按完整 Demo、可用画面和两者交集分别计数，另列 4 项赛事的 4,478 个纯回放回合。
+
 [十人小窗跨赛事测试与消融实验](experiments/camera_transfer_2026-12-14/README.md)新增 Fragadelphia 19 的 137 个有效回合，列出 EWC 训练的 HOG、ResNet-18、ViT-B/16 在不同转播上的逐回合结果。
 
 [EWC 以外的转播筛查和单选手对照](experiments/camera_visibility_2026-12-13/README.md)收录 58 个视频的筛查记录、78 个历史回合的单人小窗测量和 62 项赛事的 Demo 人数汇总。

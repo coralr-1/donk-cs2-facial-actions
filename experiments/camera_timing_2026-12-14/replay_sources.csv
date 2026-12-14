@@ -1,0 +1,12 @@
+series,match_id,demo_id,page,download,map,candidates,status,parsed,member,expected_bytes,crc32,decoded_bytes,sha256
+11,2383881,98516,https://www.hltv.org/matches/2383881/bluejays-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98516,Nuke,19,complete,19,bluejays-vs-kolesie-m1-nuke.dem,359331082,4cf2c883,359331082,6222015151cb5ef45ffd15295d141eb8b44a6cf64c6f29508b46b2fe9a0c398d
+11,2383881,98516,https://www.hltv.org/matches/2383881/bluejays-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98516,Mirage,17,complete,17,bluejays-vs-kolesie-m2-mirage.dem,299181870,4bdca7a0,299181870,c481c9d4b2240fc8a7b906dbadb8b1a32c438c33090aeb0716ed092c2b13c7ef
+12,2383883,98536,https://www.hltv.org/matches/2383883/m80-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98536,Train,24,unavailable,0,,,,,
+12,2383883,98536,https://www.hltv.org/matches/2383883/m80-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98536,Dust2,17,unavailable,0,,,,,
+12,2383883,98536,https://www.hltv.org/matches/2383883/m80-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98536,Ancient,21,unavailable,0,,,,,
+12,2383883,98536,https://www.hltv.org/matches/2383883/m80-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98536,Overpass,22,unavailable,0,,,,,
+12,2383883,98536,https://www.hltv.org/matches/2383883/m80-vs-kolesie-fragadelphia-19,https://www.hltv.org/download/demo/98536,Mirage,19,unavailable,0,,,,,
+13,2383880,98515,https://www.hltv.org/matches/2383880/m80-vs-fluxo-fragadelphia-19,https://www.hltv.org/download/demo/98515,Mirage,22,complete,22,m80-vs-fluxo-m1-mirage.dem,410159753,f8d6f08b,410159753,3f34f163646450324ba060a9a686c23d8095be7e5bd6f9580475ee5f13d38ed4
+13,2383880,98515,https://www.hltv.org/matches/2383880/m80-vs-fluxo-fragadelphia-19,https://www.hltv.org/download/demo/98515,Inferno,24,complete,24,m80-vs-fluxo-m2-inferno.dem,691436926,cfd5a158,691436926,50170679038a575a492695dc791d74e8f6478d59532fd7b2faa09a9fd9c9de3c
+14,2383879,98509,https://www.hltv.org/matches/2383879/fluxo-vs-marsborne-fragadelphia-19,https://www.hltv.org/download/demo/98509,Train,22,complete,22,marsborne-vs-fluxo-m1-train.dem,397546807,7c62c535,397546807,34bcc77fd752c3a8ec32b6302bf197be138b4542f7e26d8ab0a34c60e535da82
+14,2383879,98509,https://www.hltv.org/matches/2383879/fluxo-vs-marsborne-fragadelphia-19,https://www.hltv.org/download/demo/98509,Ancient,21,complete,21,marsborne-vs-fluxo-m2-ancient.dem,428869886,bcef9246,428869886,8babb9ceb9a939952cfb1ac5174f5dba9f2842d7b14935648fce80c4f0f69adc

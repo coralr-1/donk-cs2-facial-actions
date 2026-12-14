@@ -1,0 +1,7 @@
+series,member,size,sha256,source
+11,bluejays-vs-kolesie-m1-nuke.dem,359331082,6222015151cb5ef45ffd15295d141eb8b44a6cf64c6f29508b46b2fe9a0c398d,https://huggingface.co/datasets/aldigobbler/cs2demos/resolve/3369c77e9674d6b30b9466e2b37fc7d936b3ba34/bluejays-vs-kolesie-m1-nuke.dem
+11,bluejays-vs-kolesie-m2-mirage.dem,299181870,c481c9d4b2240fc8a7b906dbadb8b1a32c438c33090aeb0716ed092c2b13c7ef,https://huggingface.co/datasets/aldigobbler/cs2demos/resolve/3369c77e9674d6b30b9466e2b37fc7d936b3ba34/bluejays-vs-kolesie-m2-mirage.dem
+13,m80-vs-fluxo-m1-mirage.dem,410159753,3f34f163646450324ba060a9a686c23d8095be7e5bd6f9580475ee5f13d38ed4,https://huggingface.co/datasets/aldigobbler/cs2demos/resolve/3369c77e9674d6b30b9466e2b37fc7d936b3ba34/m80-vs-fluxo-m1-mirage.dem
+13,m80-vs-fluxo-m2-inferno.dem,691436926,50170679038a575a492695dc791d74e8f6478d59532fd7b2faa09a9fd9c9de3c,https://huggingface.co/datasets/aldigobbler/cs2demos/resolve/3369c77e9674d6b30b9466e2b37fc7d936b3ba34/m80-vs-fluxo-m2-inferno.dem
+14,marsborne-vs-fluxo-m1-train.dem,397546807,34bcc77fd752c3a8ec32b6302bf197be138b4542f7e26d8ab0a34c60e535da82,https://huggingface.co/datasets/aldigobbler/cs2demos/resolve/3369c77e9674d6b30b9466e2b37fc7d936b3ba34/marsborne-vs-fluxo-m1-train.dem
+14,marsborne-vs-fluxo-m2-ancient.dem,428869886,8babb9ceb9a939952cfb1ac5174f5dba9f2842d7b14935648fce80c4f0f69adc,https://huggingface.co/datasets/aldigobbler/cs2demos/resolve/3369c77e9674d6b30b9466e2b37fc7d936b3ba34/marsborne-vs-fluxo-m2-ancient.dem
